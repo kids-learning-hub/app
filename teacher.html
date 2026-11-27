@@ -54,6 +54,13 @@ tr.warn td{background:rgba(239,159,39,.10)}
   table{min-width:0;font-size:11px}
   .tablewrap{overflow:visible;border:0}
 }
+.errall{margin:0 0 12px}
+.errall h3{font-size:16px;margin:4px 0 8px}
+.errall .err{border:1px solid #f1d3a8;background:#fff8ee;color:#2c2c2a;border-radius:12px;padding:8px 12px;margin:0 0 8px}
+.errall .err b{color:#8a4b08}
+.errall .err small{display:block;color:#5f5e5a;margin-top:2px}
+.errall .who{display:block;margin-top:4px;font-size:13px;color:#185fa5;font-weight:700}
+.tag.e{background:#fff1dc;color:#8a4b08}
 </style>
 <script src="/analytics.js" defer></script>
 </head>
@@ -112,6 +119,7 @@ tr.warn td{background:rgba(239,159,39,.10)}
     <h2 id="className"></h2>
     <div class="kpis" id="kpis"></div>
     <div id="weakAll" class="note" style="margin-bottom:10px"></div>
+    <div id="errAll" class="errall"></div>
     <div class="tablewrap"><table>
       <thead><tr>
         <th data-sort="name" data-t="cPupil">Pupil</th>
@@ -122,6 +130,7 @@ tr.warn td{background:rgba(239,159,39,.10)}
         <th data-t="cStrong">Strong</th>
         <th data-t="cWeak">Needs work</th>
         <th data-t="cReview">To review</th>
+        <th data-t="cErr">Typical errors</th>
         <th data-sort="date" data-t="cDate">Shared</th>
         <th class="noprint"></th>
       </tr></thead>
@@ -135,11 +144,56 @@ tr.warn td{background:rgba(239,159,39,.10)}
 const APP_NAMES = {mathokids:'MathoKids',englokids:'EngloKids',francokids:'FrancoKids',spanokids:'SpanoKids',arabikids:'ArabiKids',chinokids:'ChinoKids',germokids:'GermoKids',scienkids:'ScienKids',codokids:'CodoKids',geokids:'GeoKids'};
 const KEY = 'klh_teacher_v1';
 
+
+/* 🔎 Erreurs typiques reconnues par MathoKids (identifiants de l'appli) :
+   libellé court et piste de remédiation, d'après le référentiel des erreurs
+   fréquentes du primaire. */
+const ERR = {
+  addNoCarry:{en:['Forgotten carry','Show 10 units as 1 ten (blocks, place-value table).'],fr:['Retenue oubliée','Représenter 10 unités par 1 dizaine (cubes, tableau des rangs).'],es:['Llevada olvidada','Representar 10 unidades como 1 decena (bloques, tabla de órdenes).'],ar:['نسيان الاحتفاظ','تمثيل 10 وحدات بعشرة واحدة (مكعبات، جدول المراتب).']},
+  subUpsideDown:{en:['Subtraction “upside down”','Exchange 1 ten for 10 units with manipulatives.'],fr:['Soustraction « à l’envers »','Échanger 1 dizaine contre 10 unités avec du matériel.'],es:['Resta “al revés”','Cambiar 1 decena por 10 unidades con material.'],ar:['الطرح بالمقلوب','استبدال عشرة بـ 10 وحدات بالمحسوس.']},
+  subBorrowForgot:{en:['Borrow not taken off','Write the borrowed ten above the next column.'],fr:['Emprunt non retranché','Noter la dizaine empruntée au-dessus de la colonne suivante.'],es:['Préstamo no restado','Anotar la decena prestada sobre la columna siguiente.'],ar:['عدم إنقاص ما تم استلافه','تدوين العشرة المستلفة فوق العمود الموالي.']},
+  wrongOperation:{en:['Wrong operation chosen','Identify data and question, then draw the situation.'],fr:['Mauvaise opération choisie','Repérer données et question, puis schématiser la situation.'],es:['Operación equivocada','Identificar datos y pregunta, luego dibujar la situación.'],ar:['اختيار عملية غير مناسبة','تحديد المعطيات والمطلوب ثم تمثيل الوضعية.']},
+  copiedData:{en:['Copying a number from the problem','Underline the question before calculating.'],fr:['Nombre recopié de l’énoncé','Souligner la question avant de calculer.'],es:['Número copiado del enunciado','Subrayar la pregunta antes de calcular.'],ar:['نقل عدد من النص','تسطير السؤال قبل الحساب.']},
+  mulAsAdd:{en:['+ instead of ×','Arrays and equal groups: 3 × 4 = 4 + 4 + 4.'],fr:['Addition au lieu de ×','Quadrillages et groupes égaux : 3 × 4 = 4 + 4 + 4.'],es:['Suma en vez de ×','Matrices y grupos iguales: 3 × 4 = 4 + 4 + 4.'],ar:['الجمع بدل الضرب','المصفوفات والمجموعات المتساوية: 3 × 4 = 4 + 4 + 4.']},
+  mulNoShift:{en:['No shift in long multiplication','Split into partial products (× units, × tens).'],fr:['Décalage oublié (×)','Décomposer en produits partiels (× unités, × dizaines).'],es:['Sin desplazar (×)','Descomponer en productos parciales.'],ar:['نسيان الإزاحة في الضرب','تفكيك الضرب إلى جداءات جزئية.']},
+  tableSlip:{en:['Times-table slips','Short daily table practice, skip counting.'],fr:['Erreurs de tables','Entraînement court et régulier, comptage par bonds.'],es:['Errores de tablas','Práctica corta y diaria, contar de n en n.'],ar:['أخطاء في جداول الضرب','تدريب قصير ومنتظم، العد بالقفز.']},
+  missingNumber:{en:['Missing-number problems','Link + and −, × and ÷ (inverse operations).'],fr:['Nombre manquant','Relier + et −, × et ÷ (opérations inverses).'],es:['Número que falta','Relacionar + y −, × y ÷ (operaciones inversas).'],ar:['العدد الناقص','ربط الجمع بالطرح والضرب بالقسمة (العمليات العكسية).']},
+  remainderTooBig:{en:['Remainder ≥ divisor','Check: remainder < divisor, else the quotient goes up.'],fr:['Reste ≥ diviseur','Vérifier : reste < diviseur, sinon le quotient augmente.'],es:['Resto ≥ divisor','Comprobar: resto < divisor.'],ar:['باقٍ أكبر من القاسم','التحقق: الباقي أصغر من القاسم.']},
+  decimalAlign:{en:['Decimal commas not aligned','Place-value table with decimals; add zeros.'],fr:['Virgules non alignées','Tableau des rangs avec décimales ; compléter par des zéros.'],es:['Comas no alineadas','Tabla de órdenes con decimales; añadir ceros.'],ar:['عدم محاذاة الفواصل','جدول المراتب للأعداد العشرية وإضافة أصفار.']},
+  decimalLonger:{en:['“More digits = bigger” (decimals)','Compare 2.5 = 2.50 with 2.45 by rank.'],fr:['« Plus de chiffres = plus grand »','Comparer 2,5 = 2,50 et 2,45 rang par rang.'],es:['“Más cifras = mayor”','Comparar 2,5 = 2,50 y 2,45 por órdenes.'],ar:['«أرقام أكثر = عدد أكبر»','مقارنة 2,5 = 2,50 و2,45 مرتبة بمرتبة.']},
+  decimalPlace:{en:['Comma in the wrong place','Count decimal places; estimate first.'],fr:['Virgule mal placée','Compter les décimales ; estimer avant.'],es:['Coma mal colocada','Contar los decimales; estimar antes.'],ar:['موضع الفاصلة','عدّ الأرقام العشرية والتقدير قبل الحساب.']},
+  fracAddDen:{en:['Adding denominators','Fraction strips; common denominator first.'],fr:['Dénominateurs additionnés','Bandes de fractions ; dénominateur commun d’abord.'],es:['Sumar denominadores','Tiras de fracciones; denominador común primero.'],ar:['جمع المقامات','شرائط الكسور وتوحيد المقامات أولا.']},
+  fracInverted:{en:['Numerator/denominator swapped','Whole → bottom, parts taken → top, with drawings.'],fr:['Numérateur et dénominateur inversés','Le tout en bas, les parts prises en haut, avec dessins.'],es:['Numerador y denominador al revés','El todo abajo, las partes tomadas arriba.'],ar:['قلب البسط والمقام','الكل في المقام والأجزاء المأخوذة في البسط بالرسم.']},
+  fracComplement:{en:['Counting the uncoloured parts','Count the coloured parts aloud.'],fr:['Parts non coloriées comptées','Compter à voix haute les parts coloriées.'],es:['Contar las partes no coloreadas','Contar en voz alta las partes coloreadas.'],ar:['عدّ الأجزاء غير الملوّنة','عدّ الأجزاء الملوّنة بصوت مرتفع.']},
+  fracEquivAdd:{en:['Equivalence by adding','× numerator and denominator by the same number.'],fr:['Équivalence par addition','× numérateur et dénominateur par le même nombre.'],es:['Equivalencia sumando','× numerador y denominador por el mismo número.'],ar:['التكافؤ بالجمع','ضرب البسط والمقام في نفس العدد.']},
+  fracOfQuantity:{en:['Fraction of a quantity','÷ by the denominator, then × by the numerator.'],fr:['Fraction d’une quantité','÷ par le dénominateur, puis × par le numérateur.'],es:['Fracción de una cantidad','÷ el denominador y × el numerador.'],ar:['كسر من كمية','القسمة على المقام ثم الضرب في البسط.']},
+  fracBiggerDen:{en:['“Bigger denominator = bigger”','Compare 1/4 and 1/8 with drawings.'],fr:['« Plus grand dénominateur = plus grand »','Comparer 1/4 et 1/8 avec des dessins.'],es:['“Denominador mayor = mayor”','Comparar 1/4 y 1/8 con dibujos.'],ar:['«مقام أكبر = كسر أكبر»','مقارنة 1/4 و1/8 بالرسم.']},
+  placeZero:{en:['Zero in an empty rank','Place-value table: write the 0 in the empty rank.'],fr:['Zéro d’un rang vide','Tableau des rangs : écrire le 0 du rang vide.'],es:['Cero de un orden vacío','Tabla de órdenes: escribir el 0.'],ar:['الصفر في المرتبة الفارغة','جدول المراتب: كتابة 0 في المرتبة الفارغة.']},
+  rankConfusion:{en:['Ranks confused','Place-value table, read from the right.'],fr:['Rangs confondus','Tableau des rangs, lire depuis la droite.'],es:['Órdenes confundidos','Tabla de órdenes, leer desde la derecha.'],ar:['الخلط بين المراتب','جدول المراتب والقراءة من اليمين.']},
+  convRank:{en:['Conversion: one column off','Conversion table, one column per unit.'],fr:['Conversion : une colonne de trop/moins','Tableau de conversion, une colonne par unité.'],es:['Conversión: una columna de más/menos','Tabla de conversión, una columna por unidad.'],ar:['التحويل: عمود زائد أو ناقص','جدول التحويل، عمود لكل وحدة.']},
+  convDirection:{en:['Conversion direction','Smaller unit → bigger number.'],fr:['Sens de la conversion','Plus petite unité → plus grand nombre.'],es:['Sentido de la conversión','Unidad menor → número mayor.'],ar:['اتجاه التحويل','وحدة أصغر ← عدد أكبر.']},
+  convJoined:{en:['Numbers side by side, not converted','Convert the big unit first, then add.'],fr:['Nombres collés sans convertir','Convertir d’abord la grande unité, puis additionner.'],es:['Números pegados sin convertir','Convertir primero la unidad grande.'],ar:['أعداد متجاورة دون تحويل','تحويل الوحدة الكبيرة أولا ثم الجمع.']},
+  convAdded:{en:['Adding different units','Same unit before adding.'],fr:['Unités différentes additionnées','Même unité avant d’additionner.'],es:['Sumar unidades distintas','Misma unidad antes de sumar.'],ar:['جمع وحدات مختلفة','توحيد الوحدة قبل الجمع.']},
+  time100:{en:['“1 h = 100 min”','Clock and timelines: 1 h = 60 min.'],fr:['« 1 h = 100 min »','Horloge et frise : 1 h = 60 min.'],es:['“1 h = 100 min”','Reloj y línea de tiempo: 1 h = 60 min.'],ar:['«الساعة = 100 دقيقة»','الساعة والخط الزمني: 1 h = 60 min.']},
+  perimAsArea:{en:['Area instead of perimeter','Colour the border vs. the inside.'],fr:['Aire au lieu du périmètre','Colorier le contour d’une couleur, l’intérieur d’une autre.'],es:['Área en vez de perímetro','Colorear el borde y el interior.'],ar:['المساحة بدل المحيط','تلوين المحيط بلون والداخل بلون آخر.']},
+  areaAsPerim:{en:['Perimeter instead of area','Squared paper: count the squares inside.'],fr:['Périmètre au lieu de l’aire','Quadrillage : compter les carreaux à l’intérieur.'],es:['Perímetro en vez de área','Cuadrícula: contar los cuadros de dentro.'],ar:['المحيط بدل المساحة','الشبكة: عدّ المربعات داخل الشكل.']},
+  volumeMissing:{en:['Volume with 2 dimensions','Build with cubes: length × width × height.'],fr:['Volume avec 2 dimensions','Construire avec des cubes : L × l × h.'],es:['Volumen con 2 dimensiones','Construir con cubos: largo × ancho × alto.'],ar:['الحجم ببعدين','البناء بالمكعبات: الطول × العرض × الارتفاع.']},
+  propAdditive:{en:['Additive instead of proportional','Proportionality table: find the value for 1.'],fr:['Additif au lieu de proportionnel','Tableau de proportionnalité : chercher la valeur pour 1.'],es:['Aditivo en vez de proporcional','Tabla de proporcionalidad: valor de 1.'],ar:['الجمع بدل التناسب','جدول التناسب والبحث عن قيمة الوحدة.']},
+  percentWrong:{en:['Percentages','Tables: p % of n = n × p ÷ 100.'],fr:['Pourcentages','Tableaux : p % de n = n × p ÷ 100.'],es:['Porcentajes','Tablas: p % de n = n × p ÷ 100.'],ar:['النسبة المئوية','الجداول: p % من n = n × p ÷ 100.']},
+  clockHands:{en:['Clock hands swapped','Short hand = hours, long = minutes.'],fr:['Aiguilles inversées','Petite aiguille = heures, grande = minutes.'],es:['Agujas cambiadas','Corta = horas, larga = minutos.'],ar:['الخلط بين العقربين','القصير للساعات والطويل للدقائق.']},
+  powerAsMul:{en:['Powers (4³ ≠ 12)','4³ = 4 × 4 × 4, with cubes.'],fr:['Puissances (4³ ≠ 12)','4³ = 4 × 4 × 4, avec des cubes.'],es:['Potencias (4³ ≠ 12)','4³ = 4 × 4 × 4, con cubos.'],ar:['القوى (4³ ≠ 12)','4³ = 4 × 4 × 4 بالمكعبات.']},
+  rulerZero:{en:['Ruler: starting at 1','Line up the 0 of the ruler.'],fr:['Règle : départ à 1','Placer le 0 de la règle au début.'],es:['Regla: empezar en 1','Alinear el 0 de la regla.'],ar:['المسطرة: البدء من 1','وضع 0 المسطرة عند البداية.']},
+  angleType:{en:['Kinds of angles','Compare with a square corner (set square).'],fr:['Types d’angles','Comparer avec l’angle droit de l’équerre.'],es:['Tipos de ángulos','Comparar con la escuadra.'],ar:['أنواع الزوايا','المقارنة بزاوية الكوس.']},
+  orderOps:{en:['Order of operations','Brackets, then × ÷, then + −; calculate step by step.'],fr:['Priorités opératoires','Parenthèses, puis × ÷, puis + − ; calculer étape par étape.'],es:['Prioridad de operaciones','Paréntesis, luego × ÷, luego + −.'],ar:['أولويات العمليات','الأقواس ثم × ÷ ثم + −، والحساب خطوة خطوة.']},
+};
+const errLabel = (id, lang) => ((ERR[id] || {})[lang] || (ERR[id] || {}).en || [id])[0];
+const errFix = (id, lang) => ((ERR[id] || {})[lang] || (ERR[id] || {}).en || ['', ''])[1];
+
 const STR = {
-  en:{home:'Home',schools:'For schools',crumb:'Teacher dashboard',title:'🧑‍🏫 Teacher dashboard',sub:'Follow your class in the 10 Kids Learning Hub apps. Free, no accounts, nothing stored on a server.',howT:'How to add pupils',s1:'In the app, a parent opens Settings › Parents space › Share with the teacher.',s2:'Scan the QR code with your phone camera: this page opens and the pupil is added.',s3:'Or paste the links or codes received by WhatsApp or e-mail below (several at once is fine).',pastePh:'Paste links or KLH1-… codes here',add:'Add to class',privacy:'🔒 Data stays in this browser only.',classLbl:'Class',newClass:'+ New class',rename:'Rename',print:'Print',csv:'Export CSV',clear:'Empty class',cPupil:'Pupil',cApp:'App',cWeek:'This week',cStreak:'Streak',cProg:'Progress',cStrong:'Strong',cWeak:'Needs work',cReview:'To review',cDate:'Shared',kPupils:'pupils',kAvg:'avg. minutes / week',kActive:'practised this week',kOld:'not shared for 8+ days',weakAll:'Topics to revise with the class: ',none:'No pupils yet. Scan a QR code or paste codes above.',added:'Added: {n}',updated:'Updated: {n}',bad:'{k} code(s) could not be read (damaged or incomplete).',nothing:'No code found in the text.',min:'min',days:'days',words:'words',lessons:'lessons',mastery:'mastery',noName:'(no name)',confirmClear:'Remove all pupils from this class?',classPrompt:'Class name',defaultClass:'My class',remove:'Remove',daysAgo:'{d} d ago',today:'today'},
-  fr:{home:'Accueil',schools:'Écoles',crumb:'Tableau enseignant',title:'🧑‍🏫 Tableau de bord enseignant',sub:'Suivez votre classe dans les 10 applis Kids Learning Hub. Gratuit, sans compte, rien n’est stocké sur un serveur.',howT:'Ajouter des élèves',s1:'Dans l’appli, un parent ouvre Réglages › Espace parents › Partager avec l’enseignant.',s2:'Scannez le QR code avec l’appareil photo de votre téléphone : cette page s’ouvre et l’élève est ajouté.',s3:'Ou collez ci-dessous les liens ou codes reçus par WhatsApp ou e-mail (plusieurs à la fois, c’est possible).',pastePh:'Collez ici les liens ou codes KLH1-…',add:'Ajouter à la classe',privacy:'🔒 Les données restent dans ce navigateur.',classLbl:'Classe',newClass:'+ Nouvelle classe',rename:'Renommer',print:'Imprimer',csv:'Exporter CSV',clear:'Vider la classe',cPupil:'Élève',cApp:'Appli',cWeek:'Cette semaine',cStreak:'Série',cProg:'Progression',cStrong:'Points forts',cWeak:'À travailler',cReview:'À revoir',cDate:'Partagé',kPupils:'élèves',kAvg:'minutes / semaine en moyenne',kActive:'ont pratiqué cette semaine',kOld:'pas de partage depuis 8 j ou plus',weakAll:'Thèmes à revoir en classe : ',none:'Aucun élève pour l’instant. Scannez un QR code ou collez des codes ci-dessus.',added:'Ajouté : {n}',updated:'Mis à jour : {n}',bad:'{k} code(s) illisible(s) (abîmé ou incomplet).',nothing:'Aucun code trouvé dans le texte.',min:'min',days:'j',words:'mots',lessons:'leçons',mastery:'maîtrise',noName:'(sans prénom)',confirmClear:'Retirer tous les élèves de cette classe ?',classPrompt:'Nom de la classe',defaultClass:'Ma classe',remove:'Retirer',daysAgo:'il y a {d} j',today:'aujourd’hui'},
-  es:{home:'Inicio',schools:'Escuelas',crumb:'Panel docente',title:'🧑‍🏫 Panel del docente',sub:'Sigue a tu clase en las 10 apps de Kids Learning Hub. Gratis, sin cuentas, nada se guarda en un servidor.',howT:'Cómo añadir alumnos',s1:'En la app, un padre abre Ajustes › Zona de padres › Compartir con el docente.',s2:'Escanea el código QR con la cámara de tu teléfono: se abre esta página y se añade el alumno.',s3:'O pega abajo los enlaces o códigos recibidos por WhatsApp o correo (varios a la vez está bien).',pastePh:'Pega aquí enlaces o códigos KLH1-…',add:'Añadir a la clase',privacy:'🔒 Los datos se quedan en este navegador.',classLbl:'Clase',newClass:'+ Nueva clase',rename:'Renombrar',print:'Imprimir',csv:'Exportar CSV',clear:'Vaciar clase',cPupil:'Alumno',cApp:'App',cWeek:'Esta semana',cStreak:'Racha',cProg:'Progreso',cStrong:'Fuerte en',cWeak:'Por reforzar',cReview:'Repasar',cDate:'Compartido',kPupils:'alumnos',kAvg:'minutos / semana de media',kActive:'practicaron esta semana',kOld:'sin compartir desde hace 8+ días',weakAll:'Temas para repasar en clase: ',none:'Aún no hay alumnos. Escanea un QR o pega códigos arriba.',added:'Añadido: {n}',updated:'Actualizado: {n}',bad:'{k} código(s) ilegible(s) (dañado o incompleto).',nothing:'No se encontró ningún código en el texto.',min:'min',days:'días',words:'palabras',lessons:'lecciones',mastery:'dominio',noName:'(sin nombre)',confirmClear:'¿Quitar a todos los alumnos de esta clase?',classPrompt:'Nombre de la clase',defaultClass:'Mi clase',remove:'Quitar',daysAgo:'hace {d} d',today:'hoy'},
-  ar:{home:'الرئيسية',schools:'للمدارس',crumb:'لوحة المعلّم',title:'🧑‍🏫 لوحة المعلّم',sub:'تابع قسمك في تطبيقات Kids Learning Hub العشرة. مجاناً، دون حسابات، ولا يُخزَّن شيء على خادم.',howT:'كيف تضيف التلاميذ',s1:'في التطبيق، يفتح الوالد الإعدادات › ركن الآباء › شارك مع المعلّم.',s2:'امسح رمز QR بكاميرا هاتفك: تُفتح هذه الصفحة ويُضاف التلميذ.',s3:'أو الصق أدناه الروابط أو الرموز التي وصلتك عبر واتساب أو البريد (يمكن لصق عدة رموز معاً).',pastePh:'الصق هنا الروابط أو رموز KLH1-…',add:'أضف إلى القسم',privacy:'🔒 تبقى البيانات في هذا المتصفح فقط.',classLbl:'القسم',newClass:'+ قسم جديد',rename:'إعادة التسمية',print:'طباعة',csv:'تصدير CSV',clear:'إفراغ القسم',cPupil:'التلميذ',cApp:'التطبيق',cWeek:'هذا الأسبوع',cStreak:'السلسلة',cProg:'التقدّم',cStrong:'نقاط القوة',cWeak:'يحتاج دعماً',cReview:'للمراجعة',cDate:'تاريخ المشاركة',kPupils:'تلميذ',kAvg:'متوسط الدقائق في الأسبوع',kActive:'تدرّبوا هذا الأسبوع',kOld:'لم يشاركوا منذ 8 أيام أو أكثر',weakAll:'مواضيع للمراجعة مع القسم: ',none:'لا تلاميذ بعد. امسح رمز QR أو الصق الرموز أعلاه.',added:'أُضيف: {n}',updated:'حُدِّث: {n}',bad:'تعذّرت قراءة {k} رمز (تالف أو ناقص).',nothing:'لم يُعثر على أي رمز في النص.',min:'د',days:'أيام',words:'كلمة',lessons:'درس',mastery:'إتقان',noName:'(دون اسم)',confirmClear:'إزالة كل التلاميذ من هذا القسم؟',classPrompt:'اسم القسم',defaultClass:'قسمي',remove:'إزالة',daysAgo:'منذ {d} أيام',today:'اليوم'}
+  en:{home:'Home',schools:'For schools',crumb:'Teacher dashboard',title:'🧑‍🏫 Teacher dashboard',sub:'Follow your class in the 10 Kids Learning Hub apps. Free, no accounts, nothing stored on a server.',howT:'How to add pupils',s1:'In the app, a parent opens Settings › Parents space › Share with the teacher.',s2:'Scan the QR code with your phone camera: this page opens and the pupil is added.',s3:'Or paste the links or codes received by WhatsApp or e-mail below (several at once is fine).',pastePh:'Paste links or KLH1-… codes here',add:'Add to class',privacy:'🔒 Data stays in this browser only.',classLbl:'Class',newClass:'+ New class',rename:'Rename',print:'Print',csv:'Export CSV',clear:'Empty class',cPupil:'Pupil',cApp:'App',cWeek:'This week',cStreak:'Streak',cProg:'Progress',cStrong:'Strong',cWeak:'Needs work',cReview:'To review',cErr:'Typical errors',errAll:'Most frequent errors in the class',errPupils:'pupils',cDate:'Shared',kPupils:'pupils',kAvg:'avg. minutes / week',kActive:'practised this week',kOld:'not shared for 8+ days',weakAll:'Topics to revise with the class: ',none:'No pupils yet. Scan a QR code or paste codes above.',added:'Added: {n}',updated:'Updated: {n}',bad:'{k} code(s) could not be read (damaged or incomplete).',nothing:'No code found in the text.',min:'min',days:'days',words:'words',lessons:'lessons',mastery:'mastery',noName:'(no name)',confirmClear:'Remove all pupils from this class?',classPrompt:'Class name',defaultClass:'My class',remove:'Remove',daysAgo:'{d} d ago',today:'today'},
+  fr:{home:'Accueil',schools:'Écoles',crumb:'Tableau enseignant',title:'🧑‍🏫 Tableau de bord enseignant',sub:'Suivez votre classe dans les 10 applis Kids Learning Hub. Gratuit, sans compte, rien n’est stocké sur un serveur.',howT:'Ajouter des élèves',s1:'Dans l’appli, un parent ouvre Réglages › Espace parents › Partager avec l’enseignant.',s2:'Scannez le QR code avec l’appareil photo de votre téléphone : cette page s’ouvre et l’élève est ajouté.',s3:'Ou collez ci-dessous les liens ou codes reçus par WhatsApp ou e-mail (plusieurs à la fois, c’est possible).',pastePh:'Collez ici les liens ou codes KLH1-…',add:'Ajouter à la classe',privacy:'🔒 Les données restent dans ce navigateur.',classLbl:'Classe',newClass:'+ Nouvelle classe',rename:'Renommer',print:'Imprimer',csv:'Exporter CSV',clear:'Vider la classe',cPupil:'Élève',cApp:'Appli',cWeek:'Cette semaine',cStreak:'Série',cProg:'Progression',cStrong:'Points forts',cWeak:'À travailler',cReview:'À revoir',cErr:'Erreurs typiques',errAll:'Erreurs les plus fréquentes dans la classe',errPupils:'élèves',cDate:'Partagé',kPupils:'élèves',kAvg:'minutes / semaine en moyenne',kActive:'ont pratiqué cette semaine',kOld:'pas de partage depuis 8 j ou plus',weakAll:'Thèmes à revoir en classe : ',none:'Aucun élève pour l’instant. Scannez un QR code ou collez des codes ci-dessus.',added:'Ajouté : {n}',updated:'Mis à jour : {n}',bad:'{k} code(s) illisible(s) (abîmé ou incomplet).',nothing:'Aucun code trouvé dans le texte.',min:'min',days:'j',words:'mots',lessons:'leçons',mastery:'maîtrise',noName:'(sans prénom)',confirmClear:'Retirer tous les élèves de cette classe ?',classPrompt:'Nom de la classe',defaultClass:'Ma classe',remove:'Retirer',daysAgo:'il y a {d} j',today:'aujourd’hui'},
+  es:{home:'Inicio',schools:'Escuelas',crumb:'Panel docente',title:'🧑‍🏫 Panel del docente',sub:'Sigue a tu clase en las 10 apps de Kids Learning Hub. Gratis, sin cuentas, nada se guarda en un servidor.',howT:'Cómo añadir alumnos',s1:'En la app, un padre abre Ajustes › Zona de padres › Compartir con el docente.',s2:'Escanea el código QR con la cámara de tu teléfono: se abre esta página y se añade el alumno.',s3:'O pega abajo los enlaces o códigos recibidos por WhatsApp o correo (varios a la vez está bien).',pastePh:'Pega aquí enlaces o códigos KLH1-…',add:'Añadir a la clase',privacy:'🔒 Los datos se quedan en este navegador.',classLbl:'Clase',newClass:'+ Nueva clase',rename:'Renombrar',print:'Imprimir',csv:'Exportar CSV',clear:'Vaciar clase',cPupil:'Alumno',cApp:'App',cWeek:'Esta semana',cStreak:'Racha',cProg:'Progreso',cStrong:'Fuerte en',cWeak:'Por reforzar',cReview:'Repasar',cErr:'Errores típicos',errAll:'Errores más frecuentes en la clase',errPupils:'alumnos',cDate:'Compartido',kPupils:'alumnos',kAvg:'minutos / semana de media',kActive:'practicaron esta semana',kOld:'sin compartir desde hace 8+ días',weakAll:'Temas para repasar en clase: ',none:'Aún no hay alumnos. Escanea un QR o pega códigos arriba.',added:'Añadido: {n}',updated:'Actualizado: {n}',bad:'{k} código(s) ilegible(s) (dañado o incompleto).',nothing:'No se encontró ningún código en el texto.',min:'min',days:'días',words:'palabras',lessons:'lecciones',mastery:'dominio',noName:'(sin nombre)',confirmClear:'¿Quitar a todos los alumnos de esta clase?',classPrompt:'Nombre de la clase',defaultClass:'Mi clase',remove:'Quitar',daysAgo:'hace {d} d',today:'hoy'},
+  ar:{home:'الرئيسية',schools:'للمدارس',crumb:'لوحة المعلّم',title:'🧑‍🏫 لوحة المعلّم',sub:'تابع قسمك في تطبيقات Kids Learning Hub العشرة. مجاناً، دون حسابات، ولا يُخزَّن شيء على خادم.',howT:'كيف تضيف التلاميذ',s1:'في التطبيق، يفتح الوالد الإعدادات › ركن الآباء › شارك مع المعلّم.',s2:'امسح رمز QR بكاميرا هاتفك: تُفتح هذه الصفحة ويُضاف التلميذ.',s3:'أو الصق أدناه الروابط أو الرموز التي وصلتك عبر واتساب أو البريد (يمكن لصق عدة رموز معاً).',pastePh:'الصق هنا الروابط أو رموز KLH1-…',add:'أضف إلى القسم',privacy:'🔒 تبقى البيانات في هذا المتصفح فقط.',classLbl:'القسم',newClass:'+ قسم جديد',rename:'إعادة التسمية',print:'طباعة',csv:'تصدير CSV',clear:'إفراغ القسم',cPupil:'التلميذ',cApp:'التطبيق',cWeek:'هذا الأسبوع',cStreak:'السلسلة',cProg:'التقدّم',cStrong:'نقاط القوة',cWeak:'يحتاج دعماً',cReview:'للمراجعة',cErr:'الأخطاء النموذجية',errAll:'أكثر الأخطاء تكرارا في القسم',errPupils:'تلاميذ',cDate:'تاريخ المشاركة',kPupils:'تلميذ',kAvg:'متوسط الدقائق في الأسبوع',kActive:'تدرّبوا هذا الأسبوع',kOld:'لم يشاركوا منذ 8 أيام أو أكثر',weakAll:'مواضيع للمراجعة مع القسم: ',none:'لا تلاميذ بعد. امسح رمز QR أو الصق الرموز أعلاه.',added:'أُضيف: {n}',updated:'حُدِّث: {n}',bad:'تعذّرت قراءة {k} رمز (تالف أو ناقص).',nothing:'لم يُعثر على أي رمز في النص.',min:'د',days:'أيام',words:'كلمة',lessons:'درس',mastery:'إتقان',noName:'(دون اسم)',confirmClear:'إزالة كل التلاميذ من هذا القسم؟',classPrompt:'اسم القسم',defaultClass:'قسمي',remove:'إزالة',daysAgo:'منذ {d} أيام',today:'اليوم'}
 };
 let lang = 'en', sortBy = 'name';
 const S = () => STR[lang] || STR.en;
@@ -246,8 +300,24 @@ function render(){
   document.getElementById('weakAll').innerHTML = top.length
     ? esc(s.weakAll) + top.map(([t, k]) => `<span class="tag">${esc(t)} × ${k}</span>`).join('') : '';
 
+  // 🔎 Erreurs typiques de la classe : combien d'élèves, lesquels (groupe de
+  // soutien) et une piste de remédiation. Plusieurs élèves = signal plus sûr
+  // qu'une seule réponse.
+  const errs = {};
+  pupils.forEach(p => (p.d.k || []).forEach(([id, times]) => {
+    (errs[id] = errs[id] || {n: 0, who: []}).n += 1;
+    errs[id].who.push(p.d.n || s.noName);
+  }));
+  const topErr = Object.entries(errs).sort((a, b) => b[1].n - a[1].n).slice(0, 3);
+  document.getElementById('errAll').innerHTML = topErr.length
+    ? `<h3>🔎 ${esc(s.errAll)}</h3>` + topErr.map(([id, e]) =>
+        `<div class="err"><b>${esc(errLabel(id, lang))}</b> — ${e.n} ${esc(s.errPupils)}`
+        + `<small>💡 ${esc(errFix(id, lang))}</small>`
+        + `<span class="who">👥 ${e.who.map(esc).join(', ')}</span></div>`).join('')
+    : '';
+
   const rows = document.getElementById('rows');
-  if (!n){ rows.innerHTML = `<tr><td colspan="10" class="empty">${esc(s.none)}</td></tr>`; return; }
+  if (!n){ rows.innerHTML = `<tr><td colspan="11" class="empty">${esc(s.none)}</td></tr>`; return; }
   rows.innerHTML = pupils.map(({k, d}) => {
     const mx = Math.max(1, ...d.m);
     const spark = d.m.map(v => `<i style="height:${2 + 20 * v / mx}px"></i>`).join('');
@@ -260,10 +330,11 @@ function render(){
       <td><img src="/logos/${esc(d.a)}.png" alt=""> ${esc(APP_NAMES[d.a] || d.a)}</td>
       <td><b>${sumMin(d)} ${esc(s.min)}</b><br><span class="spark">${spark}</span></td>
       <td>🔥 ${esc(d.s || 0)} ${esc(s.days)}</td>
-      <td>${prog}<div class="bar"><i style="width:${pct(d)}%"></i></div><small>⭐ ${esc(d.x || 0)}</small></td>
+      <td>${prog}<div class="bar"><i style="width:${pct(d)}%"></i></div><small>⭐ ${esc(d.x || 0)}</small>${d.w ? `<br><small class="wk">📅 ${esc(d.w[0])} : ${esc(d.w[1])}/${esc(d.w[2])}</small>` : ''}</td>
       <td>${tags(d.g)}</td>
       <td>${tags(d.b)}</td>
       <td>${tags(d.e)}</td>
+      <td>${(d.k || []).map(([id, n]) => `<span class="tag e">${esc(errLabel(id, lang))} ×${esc(n)}</span>`).join('')}</td>
       <td>${esc(d.d)}<small>${esc(age <= 0 ? s.today : s.daysAgo.replace('{d}', age))}</small></td>
       <td class="noprint"><button class="x" title="${esc(s.remove)}" data-del="${esc(k)}">✕</button></td>
     </tr>`;
@@ -275,13 +346,15 @@ function render(){
 
 function exportCsv(){
   const s = S(), q = v => '"' + String(v ?? '').replace(/"/g, '""') + '"';
-  const lines = [[s.cPupil, s.cApp, s.cDate, s.cWeek + ' (' + s.min + ')', s.cStreak, s.cProg, '%', '⭐', s.cStrong, s.cWeak, s.cReview].map(q).join(',')];
+  const lines = [[s.cPupil, s.cApp, s.cDate, s.cWeek + ' (' + s.min + ')', s.cStreak, s.cProg, '%', '⭐', s.cStrong, s.cWeak, s.cReview, s.cErr, '📅'].map(q).join(',')];
   Object.values(cls().pupils).forEach(d => lines.push([
     d.n || s.noName, APP_NAMES[d.a] || d.a, d.d, sumMin(d), d.s || 0,
     (d.p ? d.p[0] + '/' + d.p[1] : ''), pct(d), d.x || 0,
     (d.g || []).map(t => t[0] + ' ' + t[1] + '%').join('; '),
     (d.b || []).map(t => t[0] + ' ' + t[1] + '%').join('; '),
-    (d.e || []).join('; ')
+    (d.e || []).join('; '),
+    (d.k || []).map(([id, n]) => errLabel(id, lang) + ' ×' + n).join('; '),
+    d.w ? d.w[0] + ' ' + d.w[1] + '/' + d.w[2] : ''
   ].map(q).join(',')));
   const blob = new Blob(['﻿' + lines.join('\r\n')], {type: 'text/csv;charset=utf-8'});
   const a = document.createElement('a');
