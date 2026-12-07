@@ -161,23 +161,23 @@ form textarea{min-height:80px}
 <script src="/play/play.js?v=6"></script>
 <script>
 /* ══════════════════════════════════════════════════════════════════
-   Paiement en ligne : lien « Checkout » Lemon Squeezy de chaque variante
+   Paiement en ligne : vide = « Demander un devis » (Lemon Squeezy refusé ; Paddle à venir) pour chaque variante
    du produit « Kids Learning Hub School Pass ». Vide → « Demander un devis ».
    ══════════════════════════════════════════════════════════════════ */
 const CHECKOUT = {
-  class:  'https://kids-learning-hub.lemonsqueezy.com/checkout/buy/e2d64dd0-1778-4a43-a28c-8f6e3981bef3?enabled=2255732',
-  small:  'https://kids-learning-hub.lemonsqueezy.com/checkout/buy/3ad3dfa1-f2c9-422c-86ea-659957643659?enabled=2255755',
-  medium: 'https://kids-learning-hub.lemonsqueezy.com/checkout/buy/b837e4e1-5c33-403b-92b6-0909ccc4485e?enabled=2255758',
-  large:  'https://kids-learning-hub.lemonsqueezy.com/checkout/buy/4eb6f623-3512-4f0f-8de7-de8911a38e16?enabled=2255761',
+  class:  '',
+  small:  '',
+  medium: '',
+  large:  '',
 };
 const MAIL = 'vs.media.ste@gmail.com';
 
 /* Paliers (max = nombre d'élèves couverts). Prix annuels. */
 const TIERS = [
-  { id: 'class',  max: 99,   usd: 49,  mad: 990 },
-  { id: 'small',  max: 299,  usd: 149, mad: 2990 },
-  { id: 'medium', max: 599,  usd: 299, mad: 5990 },
-  { id: 'large',  max: 999, usd: 499, mad: 9990 },
+  { id: 'class',  max: 35,   usd: 49,  mad: 490 },
+  { id: 'small',  max: 150,  usd: 149, mad: 1490 },
+  { id: 'medium', max: 400,  usd: 299, mad: 2990 },
+  { id: 'large',  max: 1000, usd: 499, mad: 4990 },
 ];
 const APPS = ['mathokids']; // licence école : MathoKids seul
 
