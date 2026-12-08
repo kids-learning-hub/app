@@ -199,7 +199,8 @@ const STR = {
 };
 
 const WEB = { mathokids: '/mathokids/' };
-const WIN = { mathokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/MathoKids-Setup.exe' };
+// Installateurs Windows (GitHub Releases, tag apk-latest).
+const WIN = Object.fromEntries(Object.entries({ mathokids: 'MathoKids', francokids: 'FrancoKids', arabikids: 'ArabiKids', englokids: 'EngloKids', spanokids: 'SpanoKids', germokids: 'GermoKids', chinokids: 'ChinoKids', scienkids: 'ScienKids', codokids: 'CodoKids', geokids: 'GeoKids' }).map(([a, n]) => [a, `https://github.com/kids-learning-hub/app/releases/download/apk-latest/${n}-Setup.exe`]));
 let lang = 'en';
 const cur = 'usd';
 let app = new URLSearchParams(location.search).get('app');
