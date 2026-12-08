@@ -120,12 +120,12 @@ const PAGES = [
     url: l => `${BASE}/${l}/refund.html`,
     urlEn: `${BASE}/refund.html`,
     meta: {
-      fr: { title: 'Politique de remboursement — garantie de 14 jours | Kids Learning Hub',
-            desc: 'Politique de remboursement Kids Learning Hub : garantie satisfait ou remboursé de 14 jours sur les codes Premium et licences écoles, et comment la demander.' },
-      es: { title: 'Política de reembolsos — garantía de 14 días | Kids Learning Hub',
-            desc: 'Política de reembolsos de Kids Learning Hub: garantía de devolución de 14 días en códigos Premium y licencias escolares, y cómo solicitarla.' },
-      ar: { title: 'سياسة الاسترجاع — ضمان 14 يومًا | Kids Learning Hub',
-            desc: 'سياسة الاسترجاع في Kids Learning Hub: ضمان استرجاع المال خلال 14 يومًا على أكواد Premium وتراخيص المدارس، وكيفية طلبه.' },
+      fr: { title: 'Politique de remboursement — garantie de 30 jours | Kids Learning Hub',
+            desc: 'Politique de remboursement Kids Learning Hub : garantie satisfait ou remboursé de 30 jours sur les codes Premium et licences écoles, et comment la demander.' },
+      es: { title: 'Política de reembolsos — garantía de 30 días | Kids Learning Hub',
+            desc: 'Política de reembolsos de Kids Learning Hub: garantía de devolución de 30 días en códigos Premium y licencias escolares, y cómo solicitarla.' },
+      ar: { title: 'سياسة الاسترجاع — ضمان 30 يومًا | Kids Learning Hub',
+            desc: 'سياسة الاسترجاع في Kids Learning Hub: ضمان استرجاع المال خلال 30 يومًا على أكواد Premium وتراخيص المدارس، وكيفية طلبه.' },
     },
   },
   {
