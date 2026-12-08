@@ -97,7 +97,7 @@ button.buy{font-family:"Nunito",sans-serif}
     <h1 data-t="title">Premium ✨</h1>
     <p data-t="sub">Unlock everything — in one app, or in all of them.</p>
     <div class="cur" role="group" aria-label="Currency">
-      <button data-cur="usd" aria-pressed="true">USD $</button>
+      <button data-cur="usd" aria-pressed="true">USD $ · 💳</button>
       <button data-cur="mad" aria-pressed="false">MAD (Maroc)</button>
     </div>
     <p class="note madnote" id="madNote" data-t="madNote" hidden>Morocco: order on WhatsApp, pay by bank transfer or CashPlus — we send your code as soon as payment arrives.</p>
@@ -179,15 +179,16 @@ const WHATSAPP = '212705702205';
 /* Applis Premium téléchargeables (APK du site, s'ouvrent avec un code). */
 const APK = { mathokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/mathokids.apk', francokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/francokids.apk', arabikids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/arabikids.apk', englokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/englokids.apk', spanokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/spanokids.apk', germokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/germokids.apk', chinokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/chinokids.apk', scienkids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/scienkids.apk', codokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/codokids.apk', geokids: 'https://github.com/kids-learning-hub/app/releases/download/apk-latest/geokids.apk' };
 
-/* Appareil à l'heure du Maroc → MAD uniquement (sélecteur de devise masqué).
-   Ailleurs : USD par défaut, choix manuel mémorisé (klh_cur). Aucune requête réseau. */
+/* Devise : ?cur=usd|mad dans l'URL (mémorisé) > choix manuel mémorisé (klh_cur)
+   > fuseau horaire de l'appareil (Maroc → MAD, sinon USD). Le sélecteur reste
+   toujours visible : au Maroc on peut aussi payer par carte (USD, Paddle). */
 const IN_MOROCCO = /^Africa\/(Casablanca|El_Aaiun)$/.test(Intl.DateTimeFormat().resolvedOptions().timeZone || '');
 function defaultCur() {
-  if (IN_MOROCCO) return 'mad';
+  const q = new URLSearchParams(location.search).get('cur');
+  if (q === 'usd' || q === 'mad') { try { localStorage.setItem('klh_cur', q); } catch (e) {} return q; }
   try { const c = localStorage.getItem('klh_cur'); if (c === 'usd' || c === 'mad') return c; } catch (e) {}
-  return 'usd';
+  return IN_MOROCCO ? 'mad' : 'usd';
 }
-if (IN_MOROCCO) document.querySelector('.cur').hidden = true;
 
 const APPS = ['mathokids','englokids','francokids','spanokids','arabikids','chinokids','germokids','scienkids','codokids','geokids'];
 const NAMES = {mathokids:'MathoKids',englokids:'EngloKids',francokids:'FrancoKids',spanokids:'SpanoKids',arabikids:'ArabiKids',chinokids:'ChinoKids',germokids:'GermoKids',scienkids:'ScienKids',codokids:'CodoKids',geokids:'GeoKids'};
