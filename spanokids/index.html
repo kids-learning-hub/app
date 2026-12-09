@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <base href="/spanokids/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="SpanoKids — Spanish for kids aged 4 to 12: words, reading, stories and games. Works on iPhone, iPad, Mac and PC.">
+
+  <!-- iPhone / iPad : « Partager → Sur l'écran d'accueil » = appli plein écran -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="SpanoKids">
+  <meta name="theme-color" content="#594701">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+  <link rel="manifest" href="manifest.json">
+  <title>SpanoKids</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap" rel="stylesheet">
+
+  <style>
+    html, body { margin: 0; height: 100%; overflow: hidden; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #EEF4FF;
+    }
+    /* ── Téléphone / appli installée : plein écran ── */
+    #app { position: fixed; inset: 0; }
+    #bar, #hint { display: none; }
+
+    /* ── Ordinateur, grande tablette en paysage : appareil au centre ── */
+    @media (min-width: 760px) and (min-height: 600px) {
+      body.framed {
+        background:
+          radial-gradient(circle at 12% 18%, #FDE68A 0 90px, transparent 91px),
+          radial-gradient(circle at 88% 78%, #BBF7D0 0 120px, transparent 121px),
+          radial-gradient(circle at 82% 14%, #FBCFE8 0 60px, transparent 61px),
+          linear-gradient(160deg, #DBEAFE, #EEF4FF 60%, #E0E7FF);
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+      }
+      body.framed #bar {
+        display: flex; gap: 8px; align-items: center; margin-bottom: 12px;
+      }
+      body.framed #hint {
+        display: block; margin-top: 10px; font-size: 13px; color: #475569; text-align: center; max-width: 560px;
+      }
+      body.framed #device {
+        position: relative; box-sizing: content-box;
+        background: #111827; padding: 14px;
+        border-radius: 46px;
+        box-shadow: 0 30px 60px -20px rgba(30, 58, 138, .45), inset 0 0 0 2px #374151;
+      }
+      body.framed #app {
+        position: relative; inset: auto; overflow: hidden;
+        border-radius: 34px; background: #fff;
+      }
+      /* Téléphone : 9 × 19,5 */
+      body.framed.phone #app {
+        height: min(calc(100vh - 190px), 820px);
+        width: max(360px, calc(min(calc(100vh - 190px), 820px) * 0.5));
+      }
+      body.framed.phone #device { padding: 34px 12px 30px; }
+      body.framed.phone #device::before {     /* haut-parleur, au-dessus de l'écran */
+        content: ""; position: absolute; top: 13px; left: 50%; transform: translateX(-50%);
+        width: 64px; height: 8px; border-radius: 8px; background: #374151;
+      }
+      body.framed.phone #device::after {      /* bouton d'accueil */
+        content: ""; position: absolute; bottom: 11px; left: 50%; transform: translateX(-50%);
+        width: 70px; height: 5px; border-radius: 5px; background: #4B5563;
+      }
+      body.framed.phone #app { border-radius: 22px; }
+      /* Tablette : 3 × 4 */
+      body.framed.tablet #device { border-radius: 34px; padding: 22px; }
+      body.framed.tablet #app {
+        border-radius: 14px;
+        height: min(calc(100vh - 180px), 1000px);
+        width: min(calc(min(calc(100vh - 180px), 1000px) * 0.75), calc(100vw - 120px));
+      }
+    }
+    #bar a, #bar button {
+      font: 700 14px/1 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      border: 0; border-radius: 999px; padding: 9px 14px; cursor: pointer;
+      background: #fff; color: #1E3A8A; text-decoration: none;
+      box-shadow: 0 2px 0 #C7D2FE;
+    }
+    #bar button[aria-pressed="true"] { background: #594701; color: #fff; box-shadow: 0 2px 0 #1E3A8A; }
+    #bar .sep { width: 12px; }
+  </style>
+</head>
+<body class="framed tablet">
+  <div id="bar">
+    <a href="/" id="home">← Kids Learning Hub</a>
+    <span class="sep"></span>
+    <button type="button" data-mode="phone" aria-pressed="false">📱 <span>Phone</span></button>
+    <button type="button" data-mode="tablet" aria-pressed="true">📲 <span>Tablet</span></button>
+  </div>
+  <div id="device"><div id="app"></div></div>
+  <p id="hint"></p>
+
+  <script>
+  (function () {
+    var b = document.body;
+    // Appli installée sur l'écran d'accueil : jamais de cadre.
+    var standalone = window.navigator.standalone === true ||
+      (window.matchMedia && matchMedia('(display-mode: standalone)').matches);
+    if (standalone) b.classList.remove('framed');
+
+    var L = (navigator.language || 'en').slice(0, 2);
+    var T = {
+      en: { phone: 'Phone', tablet: 'Tablet', hint: 'On iPhone or iPad: open this page in Safari → Share → “Add to Home Screen” — SpanoKids then opens like an app.' },
+      fr: { phone: 'Téléphone', tablet: 'Tablette', hint: 'Sur iPhone ou iPad : ouvrez cette page dans Safari → Partager → « Sur l’écran d’accueil » — SpanoKids s’ouvre alors comme une appli.' },
+      es: { phone: 'Teléfono', tablet: 'Tableta', hint: 'En iPhone o iPad: abre esta página en Safari → Compartir → «Añadir a pantalla de inicio» y SpanoKids se abrirá como una app.' },
+      ar: { phone: 'هاتف', tablet: 'لوحة', hint: 'على iPhone أو iPad: افتح هذه الصفحة في Safari ← مشاركة ← «إضافة إلى الشاشة الرئيسية»، فيفتح SpanoKids كتطبيق.' }
+    }[L] || null;
+    if (!T) T = { phone: 'Phone', tablet: 'Tablet', hint: '' };
+    document.querySelector('[data-mode=phone] span').textContent = T.phone;
+    document.querySelector('[data-mode=tablet] span').textContent = T.tablet;
+    document.getElementById('hint').textContent = T.hint;
+    if (L === 'ar') document.getElementById('hint').dir = 'rtl';
+
+    function setMode(m) {
+      b.classList.remove('phone', 'tablet');
+      b.classList.add(m);
+      document.querySelectorAll('#bar button').forEach(function (x) {
+        x.setAttribute('aria-pressed', String(x.dataset.mode === m));
+      });
+      try { localStorage.setItem('klh_frame', m); } catch (e) {}
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('klh_frame'); } catch (e) {}
+    setMode(saved === 'phone' ? 'phone' : 'tablet');
+    document.querySelectorAll('#bar button').forEach(function (x) {
+      x.addEventListener('click', function () { setMode(x.dataset.mode); });
+    });
+  })();
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
