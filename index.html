@@ -376,6 +376,14 @@ body::before{
 
 /* ─────────── Our apps ─────────── */
 .apps-card{padding:24px}
+.web-strip{display:flex;align-items:center;gap:12px;margin:0 0 16px;padding:12px 16px;border-radius:16px;background:linear-gradient(90deg,#EFF6FF,#E0F2FE);border:2px solid #BFDBFE;color:#1E3A8A;font-size:14.5px;line-height:1.4}
+.web-strip:hover{border-color:#2563EB}
+.web-strip .wb-ico{font-size:26px;flex:none}
+.web-strip .wb-txt{flex:1}
+.web-strip .wb-go{flex:none;background:#2563EB;color:#fff;font-weight:800;padding:7px 14px;border-radius:999px;box-shadow:0 3px 0 #1E40AF;white-space:nowrap}
+[data-theme="dark"] .web-strip{background:linear-gradient(90deg,rgba(37,99,235,.18),rgba(14,165,233,.14));border-color:#1E40AF;color:#DBEAFE}
+@media(max-width:600px){.web-strip{flex-wrap:wrap}.web-strip .wb-go{width:100%;text-align:center}}
+
 .apps-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
 .app-chip{
   display:flex;flex-direction:column;align-items:center;gap:10px;padding:16px 10px;border-radius:20px;
@@ -913,6 +921,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,[
           <h2 data-i="ourApps">Our Educational Apps</h2>
           <a class="link" href="/apps/" id="allAppsLink" data-i="viewAllApps">View All Apps →</a>
         </div>
+        <a class="web-strip" href="/premium.html"><span class="wb-ico">🌐</span><span class="wb-txt"><b data-i="webTitle">Every app also plays in your browser</b> <span data-i="webDesc">iPhone, iPad, Mac or PC — no install, with a Premium code.</span></span><span class="wb-go" data-i="webGo">See how →</span></a>
         <div class="apps-row" id="appsRow"><!--pr--><a class="app-chip" href="/apps/mathokids.html" aria-label="MathoKids — Maths">
       <div class="ico" style="background:#3B82F6"><img src="/logos/mathokids.png" alt="MathoKids" loading="lazy" onerror="this.remove()"></div>
       <b>MathoKids</b>
@@ -1507,6 +1516,7 @@ const T = {
     heroPara:'Maths, science, coding, geography and six languages — in 10 free Android apps, printable worksheets and browser games. Offline, safe, no sign-up.',
     exploreApps:'Explore Apps', freeSheets:'Free Worksheets', freeGames:'Play Free Games',
     cats:{math:'Math',science:'Science',coding:'Coding',geography:'Geography',english:'English',french:'French',german:'German',arabic:'Arabic',games:'Games',work:'Worksheets'},
+    webTitle:'Every app also plays in your browser', webDesc:'iPhone, iPad, Mac or PC — no install, with a Premium code.', webGo:'See how →',
     ourApps:'Our Educational Apps', viewAllApps:'View All Apps →', viewAll:'View All →', download:'GET IT ON', adLabel:'Advertisement',
     blogEyebrow:'From the blog', blogTitle:'Latest articles & guides', blogAll:'View all →', readMore:'Read more',
     videoEyebrow:'Watch', videoTitle:'See Kids Learning Hub in action',
@@ -1553,6 +1563,7 @@ const T = {
     heroPara:'Maths, sciences, codage, géographie et six langues — dans 10 applis Android gratuites, des fiches à imprimer et des jeux en ligne. Hors ligne, sûr, sans inscription.',
     exploreApps:'Voir les applis', freeSheets:'Fiches gratuites', freeGames:'Jouer gratuitement',
     cats:{math:'Maths',science:'Sciences',coding:'Codage',geography:'Géographie',english:'Anglais',french:'Français',german:'Allemand',arabic:'Arabe',games:'Jeux',work:'Fiches'},
+    webTitle:'Chaque appli se joue aussi dans le navigateur', webDesc:'iPhone, iPad, Mac ou PC — sans installation, avec un code Premium.', webGo:'Comment ça marche →',
     ourApps:'Nos applications éducatives', viewAllApps:'Toutes les applis →', viewAll:'Tout voir →', download:'DISPONIBLE SUR', adLabel:'Publicité',
     blogEyebrow:'Le blog', blogTitle:'Derniers articles & guides', blogAll:'Voir tout →', readMore:'Lire la suite',
     videoEyebrow:'En vidéo', videoTitle:'Kids Learning Hub en action',
@@ -1599,6 +1610,7 @@ const T = {
     heroPara:'Matemáticas, ciencias, programación, geografía y seis idiomas — en 10 apps Android gratuitas, fichas imprimibles y juegos en el navegador. Sin conexión, seguro, sin registro.',
     exploreApps:'Ver apps', freeSheets:'Fichas gratis', freeGames:'Juega gratis',
     cats:{math:'Matemáticas',science:'Ciencias',coding:'Programación',geography:'Geografía',english:'Inglés',french:'Francés',german:'Alemán',arabic:'Árabe',games:'Juegos',work:'Fichas'},
+    webTitle:'Cada app también se juega en el navegador', webDesc:'iPhone, iPad, Mac o PC — sin instalar, con un código Premium.', webGo:'Cómo funciona →',
     ourApps:'Nuestras apps educativas', viewAllApps:'Ver todas →', viewAll:'Ver todo →', download:'DISPONIBLE EN', adLabel:'Publicidad',
     blogEyebrow:'El blog', blogTitle:'Últimos artículos y guías', blogAll:'Ver todo →', readMore:'Leer más',
     videoEyebrow:'En vídeo', videoTitle:'Kids Learning Hub en acción',
@@ -1645,6 +1657,7 @@ const T = {
     heroPara:'رياضيات وعلوم وبرمجة وجغرافيا وستّ لغات — في 10 تطبيقات أندرويد مجانية وأوراق عمل للطباعة وألعاب في المتصفّح. دون إنترنت، وبأمان، وبلا تسجيل.',
     exploreApps:'استكشف التطبيقات', freeSheets:'أوراق عمل مجانية', freeGames:'العب مجانًا',
     cats:{math:'رياضيات',science:'علوم',english:'إنجليزية',french:'فرنسية',german:'ألمانية',arabic:'عربية',games:'ألعاب',work:'أوراق عمل'},
+    webTitle:'كل تطبيقاتنا تعمل أيضًا في المتصفح', webDesc:'آيفون أو آيباد أو ماك أو حاسوب — بدون تثبيت، بكود Premium.', webGo:'كيف يعمل ←',
     ourApps:'تطبيقاتنا التعليمية', viewAllApps:'كل التطبيقات ←', viewAll:'عرض الكل ←', download:'حمّله على', adLabel:'إعلان',
     blogEyebrow:'من المدوّنة', blogTitle:'أحدث المقالات والأدلّة', blogAll:'عرض الكل ←', readMore:'اقرأ المزيد',
     videoEyebrow:'شاهد', videoTitle:'Kids Learning Hub في العمل',
