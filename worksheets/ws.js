@@ -105,7 +105,9 @@
     seedWith(WS.seed);                       // same seed → same sheet, whatever the language
     const items = WS.cfg.generate(WS.level).map(p => (p && typeof p === 'object') ? p : { q: p });
     grid.innerHTML = items.map((p, i) =>
-      `<div class="prob${WS.cfg.itemClass ? ' ' + WS.cfg.itemClass : ''}"><span class="pn">${i + 1})</span> ${p.q}</div>`).join('');
+      /* dir="auto": a sentence takes the direction of its first letter (Arabic → right-to-left,
+         number on the right); an operation such as "3 + 4 = __" has no letter and keeps the sheet's layout */
+      `<div class="prob${WS.cfg.itemClass ? ' ' + WS.cfg.itemClass : ''}" dir="auto"><span class="pn">${i + 1})</span> ${p.q}</div>`).join('');
     const T = WS.cfg.strings[WS.lang] || WS.cfg.strings.en;
     const U = UI[WS.lang] || UI.en;
     const title = T.title + (WS.cfg.levelInTitle !== false && WS.cfg.levels ? ' — ' + levelLabel() : '');
@@ -127,7 +129,7 @@
       if (!hasKey) ks.hidden = true;
       document.getElementById('keyTitle').textContent = title + ' — ' + U.keyT + '  (' + U.sheet + ' #' + WS.seed + ')';
       document.getElementById('keyGrid').innerHTML = items.map((p, i) =>
-        `<div class="k"><b>${i + 1})</b> ${p.a === undefined ? '—' : p.a}</div>`).join('');
+        `<div class="k" dir="auto"><b>${i + 1})</b> ${p.a === undefined ? '—' : p.a}</div>`).join('');
     }
   }
   function levelLabel(){
