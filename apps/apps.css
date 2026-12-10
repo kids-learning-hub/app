@@ -89,6 +89,15 @@
   font-weight:900;text-decoration:none;box-shadow:0 5px 0 #BA7517;transition:transform .1s}
 .prem-btn:active{transform:translateY(4px);box-shadow:0 1px 0 #BA7517}
 
+/* Version web (navigateur) — 2026-12 */
+.web-btn{display:inline-flex;align-items:center;gap:6px;padding:12px 18px;border-radius:14px;background:#2563EB;color:#fff;
+  font-weight:900;text-decoration:none;box-shadow:0 5px 0 #1E40AF;transition:transform .1s}
+.web-btn:active{transform:translateY(4px);box-shadow:0 1px 0 #1E40AF}
+.app-actions .web-btn{margin-inline-start:4px}
+.web-note{margin:-6px 0 18px;font-weight:700;color:#1E40AF}
+:root[data-theme="dark"] .web-note{color:#93C5FD}
+@media(max-width:700px){.app-actions .web-btn{width:100%;justify-content:center;margin-inline-start:0}}
+
 /* MathoKids promo video in a phone frame + Premium card (2026-10) */
 .promo{display:grid;grid-template-columns:minmax(220px,300px) 1fr;gap:28px;align-items:center;margin:26px 0 8px;
   background:linear-gradient(135deg,#EAF2FF,#FFF4E0);border:1px solid var(--line);border-radius:26px;padding:22px}
