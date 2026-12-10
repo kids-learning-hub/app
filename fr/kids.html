@@ -70,7 +70,7 @@
 
 <header class="top">
   <div class="top-in">
-    <a class="brand" href="/"><img src="/logos/hub-logo.png" alt="Kids Learning Hub"><span><i>Kids</i> Learning Hub</span></a>
+    <a class="brand" href="/fr/"><img src="/logos/hub-logo.png" alt="Kids Learning Hub"><span><i>Kids</i> Learning Hub</span></a>
     <div class="top-actions">
       <div class="langsw" role="group" aria-label="Language">
         <button data-l="en">EN</button><button data-l="fr">FR</button><button data-l="es">ES</button><button data-l="ar">AR</button>
@@ -83,25 +83,25 @@
 </header>
 
 <div class="wrap" style="max-width:860px">
-  <p class="crumbs"><a href="/" data-t="home">Home</a> › <span data-t="title">Kids Corner</span></p>
+  <p class="crumbs"><a href="/fr/" data-t="home">Accueil</a> › <span data-t="title">Coin des enfants</span></p>
   <div class="kc-hello">
     <img src="/logos/owl.svg" alt="" width="96" height="106">
-    <div><h1 data-t="hi">Hello, friend!</h1><p data-t="sub">What do you want to do today?</p></div>
+    <div><h1 data-t="hi">Bonjour, mon ami !</h1><p data-t="sub">Que veux-tu faire aujourd’hui ?</p></div>
   </div>
   <div class="kc-grid">
-    <a class="kc-tile" id="t-challenge" href="#" style="background:linear-gradient(135deg,#FFB300,#FF6F00)"><span class="e">🌟</span><span data-t="challenge">challenge</span></a>
-    <a class="kc-tile" id="t-games" href="#" style="background:linear-gradient(135deg,#42C85A,#0E9F6E)"><span class="e">🎮</span><span data-t="games">games</span></a>
-    <a class="kc-tile" id="t-stories" href="#" style="background:linear-gradient(135deg,#5B6CFF,#3A2BB8)"><span class="e">📖</span><span data-t="stories">stories</span></a>
-    <a class="kc-tile" id="t-color" href="#" style="background:linear-gradient(135deg,#FF7AB8,#E0367A)"><span class="e">🎨</span><span data-t="color">color</span></a>
-    <a class="kc-tile" id="t-letters" href="#" style="background:linear-gradient(135deg,#49B6FF,#1E5BFF)"><span class="e">✍️</span><span data-t="letters">letters</span></a>
-    <a class="kc-tile" id="t-stars" href="#" style="background:linear-gradient(135deg,#9B7BFF,#6A3DE8)"><span class="e">🏅</span><span data-t="stars">stars</span></a>
+    <a class="kc-tile" id="t-challenge" href="#" style="background:linear-gradient(135deg,#FFB300,#FF6F00)"><span class="e">🌟</span><span data-t="challenge">Défi du jour</span></a>
+    <a class="kc-tile" id="t-games" href="#" style="background:linear-gradient(135deg,#42C85A,#0E9F6E)"><span class="e">🎮</span><span data-t="games">Jeux</span></a>
+    <a class="kc-tile" id="t-stories" href="#" style="background:linear-gradient(135deg,#5B6CFF,#3A2BB8)"><span class="e">📖</span><span data-t="stories">Histoires</span></a>
+    <a class="kc-tile" id="t-color" href="#" style="background:linear-gradient(135deg,#FF7AB8,#E0367A)"><span class="e">🎨</span><span data-t="color">Coloriage</span></a>
+    <a class="kc-tile" id="t-letters" href="#" style="background:linear-gradient(135deg,#49B6FF,#1E5BFF)"><span class="e">✍️</span><span data-t="letters">Lettres</span></a>
+    <a class="kc-tile" id="t-stars" href="#" style="background:linear-gradient(135deg,#9B7BFF,#6A3DE8)"><span class="e">🏅</span><span data-t="stars">Mes étoiles</span></a>
   </div>
   <div id="myStars"></div>
 </div>
 
 <footer class="foot">
   <div class="fb">Kids Learning Hub</div>
-  <div style="opacity:.8">by VS MEDIA · <a href="/" data-t="home">Home</a> · <a href="/blog" data-t="blog">Blog</a> · <a href="/privacy.html">Privacy</a></div>
+  <div style="opacity:.8">by VS MEDIA · <a href="/fr/" data-t="home">Accueil</a> · <a href="/blog" data-t="blog">Blog</a> · <a href="/privacy.html">Privacy</a></div>
   <div style="opacity:.6;margin-top:6px">© 2026 Kids Learning Hub · VS MEDIA</div>
 </footer>
 
@@ -122,5 +122,6 @@ PLAY.init(l=>{
   Object.keys(links).forEach(k=>{ document.getElementById('t-'+k).href = links[k]; });
 });
 </script>
+<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.langsw [data-l]');if(!b)return;var u={"en":"/kids.html","fr":"/fr/kids.html","es":"/es/kids.html","ar":"/ar/kids.html"}[b.getAttribute('data-l')];if(!u||u===location.pathname)return;e.preventDefault();e.stopImmediatePropagation();try{localStorage.setItem('vsm_lang',b.getAttribute('data-l'))}catch(x){}location.href=u;},true);</script>
 </body>
 </html>

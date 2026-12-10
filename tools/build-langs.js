@@ -200,6 +200,45 @@ function hreflangBlock(page) {
   return out;
 }
 
+const PRERENDER = require('./prerender-strings.js').prerender;
+
+/* Pages that hold all four languages as <div data-lang="xx"> (about, terms, contact, refund) or
+   <div class="acc-l" data-l="xx"> (privacy) blocks: a language copy keeps only its own block,
+   so /fr/about.html is French text and not a duplicate of /about.html.                       */
+function keepOnlyLang(html, lang) {
+  const re = /<div\b[^>]*\b(?:data-lang|class="acc-l" data-l)="(en|fr|es|ar)"[^>]*>/g;
+  let out = '', last = 0, m, kept = 0;
+  while ((m = re.exec(html))) {
+    /* find the matching </div> */
+    let depth = 0, i = m.index, end = -1;
+    const tag = /<div\b[^>]*>|<\/div>/g; tag.lastIndex = i;
+    let t;
+    while ((t = tag.exec(html))) {
+      if (t[0].startsWith('</')) { if (--depth === 0) { end = t.index + t[0].length; break; } }
+      else depth++;
+    }
+    if (end < 0) return html;                          // unbalanced: leave the page untouched
+    if (m[1] === lang) {
+      out += html.slice(last, m.index) + m[0].replace(/\s+hidden(?=[\s>])/, '');
+      last = m.index + m[0].length; kept++;
+    } else {
+      out += html.slice(last, m.index); last = end;
+    }
+    re.lastIndex = end;
+  }
+  return kept ? out + html.slice(last) : html;
+}
+
+/* On a language copy the EN/FR/ES/AR buttons open the matching copy instead of switching
+   text in place (the other languages are no longer in the page).                          */
+function langLinks(page) {
+  const map = {};
+  for (const l of LANGS) map[l] = (l === 'en' ? page.urlEn : page.url(l)).replace(BASE, '');
+  return `<script>document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('.langsw [data-l]');` +
+    `if(!b)return;var u=${JSON.stringify(map)}[b.getAttribute('data-l')];if(!u||u===location.pathname)return;` +
+    `e.preventDefault();e.stopImmediatePropagation();try{localStorage.setItem('vsm_lang',b.getAttribute('data-l'))}catch(x){}location.href=u;},true);</script>`;
+}
+
 /* Replace an existing tag, or insert before </head> if absent. */
 function upsert(html, re, tag) {
   return re.test(html) ? html.replace(re, tag) : html.replace('</head>', tag + '\n</head>');
@@ -256,6 +295,10 @@ for (const page of PAGES) {
     /* Force the client-side renderer into this language, before it runs,
        without disturbing a visitor's own saved preference on other pages. */
     if (lang !== 'en') {
+      html = keepOnlyLang(html, lang);
+      html = PRERENDER(html, lang).html;
+      html = html.replace(/href="\/"/g, `href="/${lang}/"`);           // logo + Home crumb: same-language home
+      html = html.replace('</body>', langLinks(page) + '\n</body>');
       html = html.replace('</head>',
         `<script>try{localStorage.setItem('vsm_lang',${JSON.stringify(lang)})}catch(e){}` +
         `document.documentElement.lang=${JSON.stringify(lang)};` +
