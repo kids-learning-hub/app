@@ -20,6 +20,7 @@
    Topics with no entry in worksheets-data.js are left untouched.
    ═══════════════════════════════════════════════════════════════════════ */
 'use strict';
+const PRERENDER = require('./prerender-strings.js').prerender;
 const fs = require('fs');
 const path = require('path');
 
@@ -178,6 +179,8 @@ for (const topic of TOPICS) {
     html = html.replace('</head>', schemaFor(topic, lang) + '\n</head>');
 
     if (lang !== 'en') {
+      /* headings, labels, buttons: the page's own lang strings, written into the static HTML */
+      html = PRERENDER(html, lang).html;
       /* crumbs/footer/logo: home and worksheets hub in the same language */
       html = html.replace(/href="\/worksheets\/"/g, `href="/worksheets/${lang}/"`).replace(/href="\/"/g, `href="/${lang}/"`);
       html = html.replace('</head>',

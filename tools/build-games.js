@@ -23,6 +23,7 @@
    copies live one folder deeper.
    ═══════════════════════════════════════════════════════════════════════ */
 'use strict';
+const PRERENDER = require('./prerender-strings.js').prerender;
 const fs = require('fs');
 const path = require('path');
 
@@ -123,6 +124,8 @@ for (const g of GAMES) {
     html = html.replace('</head>', schemaFor(g, lang) + '\n</head>');
 
     if (lang !== 'en') {
+      /* headings, labels, buttons: the page's own lang strings, written into the static HTML */
+      html = PRERENDER(html, lang).html;
       /* crumbs/footer: home and games hub in the same language */
       html = html.replace(/href="\/play\/"/g, `href="/play/${lang}/"`).replace(/href="\/"/g, `href="/${lang}/"`);
       html = html.replace('</head>',
