@@ -12,6 +12,7 @@ const TEXT = {
   ar: require('./en-sheets-data-ar.js'),
 };
 
+const EXTEND = require('./en-sheets-extend.js');
 const META = {
   'column-addition': { emoji: '➕',
     en: ['Free Printable Column Addition & Subtraction Worksheets | Kids Learning Hub', 'Print unlimited column (vertical) addition and subtraction worksheets: 2 and 3-digit sums stacked for carrying and borrowing. A fresh A4 sheet every click — free.'],
@@ -117,6 +118,6 @@ module.exports = Object.keys(TEXT.en).map(slug => {
     lede: per('lede'),
     how: per('how'),
     faq: per('faq'),
-    deep: { learn: per('learn'), mistakes: per('mistakes'), offline: per('offline') },
+    deep: { learn: per('learn'), mistakes: per('mistakes'), offline: per('offline'), extend: EXTEND[slug] },
   };
 });

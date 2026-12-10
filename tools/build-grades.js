@@ -25,7 +25,7 @@ const HREFLANG = { us: 'en-US', uk: 'en-GB', fr: 'fr', es: 'es', ar: 'ar' };
 const AGE0 = { us: 0, uk: 0, fr: 1, es: 1, ar: 1 };
 
 /* worksheets that have real /worksheets/<lang>/ copies */
-const WS_COPIES = new Set(require('./worksheets-data.js').map(t => t.slug));
+const WS_COPIES = new Set([...require('./worksheets-data.js'), ...require('./worksheets-data-extra.js')].map(t => t.slug));
 const wsUrl = (slug, lang, level) => {
   const q = level === null || level === undefined ? '' : `level=${encodeURIComponent(level)}`;
   if (lang === 'en') return `/worksheets/${slug}.html${q ? '?' + q : ''}`;
@@ -50,6 +50,49 @@ const UI = {
   ar: { home: 'الرئيسية', ws: 'أوراق العمل', grades: 'حسب الصف', sheetsH: n => `أوراق عمل للطباعة — ${n}`, gamesH: 'ألعاب على الإنترنت', tipsH: 'نصائح للآباء', faqH: 'أسئلة شائعة', other: 'صفوف أخرى', systems: 'أنظمة دراسية أخرى', open: 'افتح ←', play: 'العب ←', ages: 'الأعمار', ctaT: 'MathoKids — مغامرة الرياضيات', ctaD: 'برنامج رياضيات الابتدائي كاملًا في لعبة، دون إنترنت ومجانًا على Google Play.', ad: 'إعلان' },
 };
 const PACKS = require('./packs-config.js');
+const GOALS = require('./grades-goals.js');
+/* "end of year" goals + a 5-day plan built from the page's own sheets and games */
+const PLAN_T = {
+  en: { goalsH: n => `What children learn in ${n}`, goalsP: 'By the end of the year, most children can:', planH: 'A week of practice in 15 minutes a day',
+    days: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    day: (s, g) => `${s}: one sheet at the table (10 minutes), then a round of ${g} online.`,
+    fri: 'Review: redo the sheet that felt hardest this week, then a game your child chooses.',
+    note: 'Next week, keep the days but move each sheet up a level when it is right first time.' },
+  fr: { goalsH: n => `Ce que l’on apprend en ${n}`, goalsP: 'À la fin de l’année, la plupart des enfants savent :', planH: 'Une semaine d’entraînement en 15 minutes par jour',
+    days: ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi'],
+    day: (s, g) => `${s} : une fiche à table (10 minutes), puis une partie de « ${g} » en ligne.`,
+    fri: 'Révision : refaire la fiche qui a été la plus difficile, puis un jeu au choix de l’enfant.',
+    note: 'La semaine suivante, gardez les mêmes jours mais passez au niveau au-dessus dès qu’une fiche est réussie du premier coup.' },
+  es: { goalsH: n => `Qué se aprende en ${n}`, goalsP: 'Al final del curso, la mayoría de los niños saben:', planH: 'Una semana de práctica en 15 minutos al día',
+    days: ['Lunes', 'Martes', 'Miércoles', 'Jueves', 'Viernes'],
+    day: (s, g) => `${s}: una ficha en la mesa (10 minutos) y luego una partida de «${g}» en línea.`,
+    fri: 'Repaso: repetir la ficha que más ha costado y después un juego que elija el niño.',
+    note: 'La semana siguiente, mantén los días pero sube de nivel cada ficha que salga bien a la primera.' },
+  ar: { goalsH: n => `ماذا يتعلّم الطفل في ${n}`, goalsP: 'في نهاية السنة، يستطيع أغلب الأطفال:', planH: 'أسبوع من التمرين في 15 دقيقة يوميًا',
+    days: ['الإثنين', 'الثلاثاء', 'الأربعاء', 'الخميس', 'الجمعة'],
+    day: (s, g) => `${s}: ورقة واحدة على الطاولة (10 دقائق)، ثم جولة من لعبة «${g}» على الإنترنت.`,
+    fri: 'مراجعة: إعادة الورقة التي كانت الأصعب هذا الأسبوع، ثم لعبة يختارها الطفل.',
+    note: 'في الأسبوع الموالي، احتفظوا بنفس الأيام، وانتقلوا إلى المستوى الأعلى في كل ورقة يُنجزها الطفل صحيحة من أول مرة.' },
+};
+function goalsAndPlan(sys, g) {
+  const T = PLAN_T[sys.lang], goals = GOALS[`${sys.sys}/${g.slug}`];
+  if (!goals) throw new Error('grades-goals.js: missing ' + sys.sys + '/' + g.slug);
+  const sheets = g.sheets.map(x => x[2]).filter((v, i, a) => a.indexOf(v) === i);
+  const lines = T.days.slice(0, 4).map((d, i) =>
+    `      <li><strong>${esc(d)}</strong> — ${esc(T.day(sheets[i % sheets.length], gameName(g.games[i % g.games.length], sys.lang)))}</li>`);
+  lines.push(`      <li><strong>${esc(T.days[4])}</strong> — ${esc(T.fri)}</li>`);
+  return `    <h2>${esc(T.goalsH(g.label))}</h2>
+    <p class="ws-lede">${esc(T.goalsP)}</p>
+    <ul class="ws-tips">
+${goals.map(x => `      <li>${esc(x)}</li>`).join('\n')}
+    </ul>
+    <h2>${esc(T.planH)}</h2>
+    <ul class="ws-tips">
+${lines.join('\n')}
+    </ul>
+    <p class="ws-lede">${esc(T.note)}</p>
+`;
+}
 const PACK_T = {
   en: { h: 'Get the complete printable pack', d: n => `About 85 pages for ${n}: several different sheets for every skill on this page, each with its answer key, plus a times tables poster or game and a certificate. One PDF, ready to print — no ads, nothing to generate.`, buy: 'Buy with PayPal', note: 'Instant download after payment · cards accepted · 14-day refund guarantee', terms: 'Terms', refund: 'Refunds' },
   fr: { h: 'Le cahier complet à imprimer', d: n => `Environ 85 pages pour le ${n} : plusieurs fiches différentes pour chaque compétence de cette page, chacune avec son corrigé, plus un poster ou un jeu et un diplôme. Un seul PDF prêt à imprimer, sans publicité.`, buy: 'Acheter avec PayPal', note: 'Téléchargement immédiat après paiement · cartes acceptées · remboursement sous 14 jours', terms: 'Conditions', refund: 'Remboursements' },
@@ -236,7 +279,7 @@ ${games}
   </div>
 
   <section class="ws-guide">
-    <h2>${t.tipsH}</h2>
+${goalsAndPlan(sys, g)}    <h2>${t.tipsH}</h2>
     <ul class="ws-tips">
 ${g.tips.map(x => `      <li>${esc(x)}</li>`).join('\n')}
     </ul>
