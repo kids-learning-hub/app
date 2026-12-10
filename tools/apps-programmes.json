@@ -1,0 +1,4500 @@
+{
+ "francokids": {
+  "kind": "years",
+  "years": {
+   "1": [
+    {
+     "e": "👨‍👩‍👦",
+     "t": {
+      "en": "The family",
+      "fr": "La famille",
+      "es": "La familia",
+      "ar": "العائلة"
+     },
+     "c": {
+      "en": "Introduce your family",
+      "fr": "Présenter les membres de sa famille",
+      "es": "Presentar a su familia",
+      "ar": "تقديم أفراد العائلة"
+     },
+     "x": "Voici ma famille. Papa est grand. Maman est gentille. Mon petit frère s'appelle Rayane."
+    },
+    {
+     "e": "🏫",
+     "t": {
+      "en": "School",
+      "fr": "L'école",
+      "es": "La escuela",
+      "ar": "المدرسة"
+     },
+     "c": {
+      "en": "Greet, thank, introduce yourself",
+      "fr": "Saluer, remercier, se présenter",
+      "es": "Saludar, agradecer, presentarse",
+      "ar": "التحية والشكر والتعريف بالنفس"
+     },
+     "x": "Bonjour ! Je m'appelle Amine. J'ai six ans. Dans mon cartable, il y a un livre et une trousse. Ma maîtresse s'appelle Madame Nora."
+    },
+    {
+     "e": "🧼",
+     "t": {
+      "en": "Clothes and hygiene",
+      "fr": "La tenue vestimentaire et l'hygiène",
+      "es": "La ropa y la higiene",
+      "ar": "اللباس والنظافة"
+     },
+     "c": {
+      "en": "Name body parts and clothes",
+      "fr": "Nommer les parties du corps et les vêtements",
+      "es": "Nombrar el cuerpo y la ropa",
+      "ar": "تسمية أعضاء الجسم والملابس"
+     },
+     "x": "Le matin, je lave mon visage et mes mains. Je brosse mes dents. Je mets mon pantalon et mes chaussures. Je suis propre !"
+    },
+    {
+     "e": "🏘️",
+     "t": {
+      "en": "My neighbourhood",
+      "fr": "Le quartier, le village",
+      "es": "El barrio, el pueblo",
+      "ar": "الحي والقرية"
+     },
+     "c": {
+      "en": "Tell what you did, describe your village",
+      "fr": "Raconter un événement vécu, décrire son village",
+      "es": "Contar lo vivido, describir su pueblo",
+      "ar": "حكي حدث معيش ووصف القرية"
+     },
+     "x": "J'habite dans un petit village. Il y a une école, une mosquée et un marché. Le samedi, je vais au marché avec papa."
+    },
+    {
+     "e": "🌳",
+     "t": {
+      "en": "The environment",
+      "fr": "L'environnement",
+      "es": "El medio ambiente",
+      "ar": "البيئة"
+     },
+     "c": {
+      "en": "Describe a place",
+      "fr": "Raconter, décrire un lieu",
+      "es": "Describir un lugar",
+      "ar": "وصف مكان"
+     },
+     "x": "Dans le jardin, il y a des fleurs et des arbres. Je ne jette pas les papiers par terre. J'arrose les plantes avec maman."
+    },
+    {
+     "e": "⚽",
+     "t": {
+      "en": "Games",
+      "fr": "Les jeux",
+      "es": "Los juegos",
+      "ar": "الألعاب"
+     },
+     "c": {
+      "en": "Give instructions, forbid",
+      "fr": "Donner des consignes, interdire",
+      "es": "Dar instrucciones, prohibir",
+      "ar": "إعطاء التعليمات والمنع"
+     },
+     "x": "Dans la cour, nous jouons au ballon. Le maître dit : « Ne poussez pas vos camarades ! » Sara saute à la corde."
+    }
+   ],
+   "2": [
+    {
+     "e": "👪",
+     "t": {
+      "en": "The extended family",
+      "fr": "La grande famille",
+      "es": "La familia extensa",
+      "ar": "العائلة الكبيرة"
+     },
+     "c": {
+      "en": "Introduce your extended family",
+      "fr": "Présenter les membres de sa grande famille",
+      "es": "Presentar a su familia extensa",
+      "ar": "تقديم أفراد العائلة الكبيرة"
+     },
+     "x": "Le dimanche, toute ma grande famille vient chez nous. Mon oncle Ali arrive avec ma tante et mes cousins. Grand-mère prépare du thé. Nous sommes très contents."
+    },
+    {
+     "e": "🎒",
+     "t": {
+      "en": "School life",
+      "fr": "La vie scolaire",
+      "es": "La vida escolar",
+      "ar": "الحياة المدرسية"
+     },
+     "c": {
+      "en": "Present your school things",
+      "fr": "Présenter ses fournitures, sa classe, son école",
+      "es": "Presentar su material y su clase",
+      "ar": "تقديم الأدوات والقسم والمدرسة"
+     },
+     "x": "C'est la rentrée. Yasmine porte un cartable bleu. Dans la classe, les élèves disent bonjour à la maîtresse. Ils sont contents."
+    },
+    {
+     "e": "🥗",
+     "t": {
+      "en": "Food and health",
+      "fr": "La nourriture et la santé",
+      "es": "La comida y la salud",
+      "ar": "التغذية والصحة"
+     },
+     "c": {
+      "en": "Advise, recommend, forbid",
+      "fr": "Conseiller, recommander, interdire",
+      "es": "Aconsejar, recomendar, prohibir",
+      "ar": "النصح والتوصية والمنع"
+     },
+     "x": "Le matin, Salma mange du pain et des œufs. Elle boit un verre de lait. Le docteur lui dit : « Mange des fruits et des légumes. Ne mange pas trop de bonbons ! »"
+    },
+    {
+     "e": "🏙️",
+     "t": {
+      "en": "Town and village",
+      "fr": "La ville, le village",
+      "es": "La ciudad, el pueblo",
+      "ar": "المدينة والقرية"
+     },
+     "c": {
+      "en": "Tell what you did, describe a place",
+      "fr": "Raconter un événement vécu, décrire un lieu",
+      "es": "Contar lo vivido, describir un lugar",
+      "ar": "حكي حدث معيش ووصف مكان"
+     },
+     "x": "Hier, je suis allé en ville avec papa. Nous avons pris le bus. J'ai vu un grand jardin, une poste et une pharmacie. La ville est belle, mais il y a du bruit."
+    },
+    {
+     "e": "🦁",
+     "t": {
+      "en": "The animal world",
+      "fr": "Le monde des animaux",
+      "es": "El mundo animal",
+      "ar": "عالم الحيوانات"
+     },
+     "c": {
+      "en": "Describe an animal",
+      "fr": "S'informer sur les animaux, décrire un animal",
+      "es": "Describir un animal",
+      "ar": "وصف حيوان"
+     },
+     "x": "Le lion est un animal sauvage. Il vit dans la savane. Il est fort et il a une grande crinière. Le chat est un animal domestique : il vit avec nous à la maison."
+    },
+    {
+     "e": "🎉",
+     "t": {
+      "en": "Celebrations",
+      "fr": "Les fêtes",
+      "es": "Las fiestas",
+      "ar": "الأعياد"
+     },
+     "c": {
+      "en": "Tell about and describe a celebration",
+      "fr": "Raconter un événement vécu, décrire",
+      "es": "Contar y describir una fiesta",
+      "ar": "حكي ووصف حفل"
+     },
+     "x": "Aujourd'hui, c'est l'anniversaire de Mehdi. Il a huit ans. Ses amis chantent et mangent du gâteau. Mehdi ouvre ses cadeaux : un ballon et un livre."
+    }
+   ],
+   "3": [
+    {
+     "e": "🤝",
+     "t": {
+      "en": "The world of friends",
+      "fr": "Le monde des amis",
+      "es": "El mundo de los amigos",
+      "ar": "عالم الأصدقاء"
+     },
+     "c": {
+      "en": "Introduce yourself and your friends",
+      "fr": "Se présenter, présenter ses amis",
+      "es": "Presentarse y presentar a sus amigos",
+      "ar": "التعريف بالنفس وبالأصدقاء"
+     },
+     "x": "Je m'appelle Ilyas. Mon meilleur ami s'appelle Youssef. Nous sommes dans la même classe. Youssef est gentil et drôle. Le week-end, nous jouons au football ensemble."
+    },
+    {
+     "e": "🤲",
+     "t": {
+      "en": "Community life",
+      "fr": "La vie associative",
+      "es": "La vida asociativa",
+      "ar": "الحياة الجمعوية"
+     },
+     "c": {
+      "en": "Talk about associations",
+      "fr": "Parler des associations, raconter un événement social",
+      "es": "Hablar de las asociaciones",
+      "ar": "الحديث عن الجمعيات"
+     },
+     "x": "Dans notre école, il y a une coopérative scolaire. Les élèves vendent des cahiers et des stylos. Avec l'argent, ils achètent des livres pour la bibliothèque. Samedi, l'association du quartier a organisé une journée de propreté."
+    },
+    {
+     "e": "⚠️",
+     "t": {
+      "en": "Staying safe",
+      "fr": "La protection contre les dangers",
+      "es": "Protegerse de los peligros",
+      "ar": "الوقاية من الأخطار"
+     },
+     "c": {
+      "en": "Advise, forbid",
+      "fr": "Conseiller, interdire",
+      "es": "Aconsejar, prohibir",
+      "ar": "النصح والمنع"
+     },
+     "x": "Pour traverser la rue, je regarde à gauche et à droite. Je ne joue pas avec le feu ni avec les prises électriques. Je ne prends jamais de médicaments sans mes parents."
+    },
+    {
+     "e": "👩‍⚕️",
+     "t": {
+      "en": "Jobs",
+      "fr": "Métiers et professions",
+      "es": "Oficios y profesiones",
+      "ar": "الحرف والمهن"
+     },
+     "c": {
+      "en": "Describe a job and a workplace",
+      "fr": "Décrire un métier, un lieu de travail",
+      "es": "Describir un oficio y un lugar de trabajo",
+      "ar": "وصف مهنة ومكان عمل"
+     },
+     "x": "Le boulanger se lève très tôt pour faire le pain. Le médecin soigne les malades à l'hôpital. Le facteur distribue les lettres. Moi, plus tard, je serai pilote pour voyager dans le monde."
+    },
+    {
+     "e": "💧",
+     "t": {
+      "en": "Water and life",
+      "fr": "L'eau et la vie",
+      "es": "El agua y la vida",
+      "ar": "الماء والحياة"
+     },
+     "c": {
+      "en": "Explain why water matters, give orders",
+      "fr": "Informer sur l'importance de l'eau, recommander",
+      "es": "Informar sobre el agua, recomendar",
+      "ar": "التعريف بأهمية الماء والتوصية"
+     },
+     "x": "L'eau est précieuse. Sans eau, les plantes et les animaux ne peuvent pas vivre. À la maison, je ferme bien le robinet. Je ne laisse pas couler l'eau quand je me brosse les dents."
+    },
+    {
+     "e": "🚌",
+     "t": {
+      "en": "Trips and outings",
+      "fr": "Les voyages et les excursions",
+      "es": "Viajes y excursiones",
+      "ar": "الأسفار والرحلات"
+     },
+     "c": {
+      "en": "Tell a travel memory, describe an outing",
+      "fr": "Raconter un souvenir de voyage, décrire une excursion",
+      "es": "Contar un viaje, describir una excursión",
+      "ar": "حكي ذكرى سفر ووصف رحلة"
+     },
+     "x": "Pendant les vacances, notre classe a fait une excursion à Ifrane. Nous avons pris le car le matin. Nous avons vu le lion de pierre et une grande forêt de cèdres. Le soir, nous sommes rentrés fatigués mais heureux."
+    }
+   ],
+   "4": [
+    {
+     "e": "🕌",
+     "t": {
+      "en": "Moroccan civilisation",
+      "fr": "La civilisation marocaine",
+      "es": "La civilización marroquí",
+      "ar": "الحضارة المغربية"
+     },
+     "c": {
+      "en": "Present your region and your country",
+      "fr": "Présenter sa région, son pays",
+      "es": "Presentar su región y su país",
+      "ar": "تقديم الجهة والبلد"
+     },
+     "x": "Le Maroc est un pays d'Afrique du Nord. Sa capitale est Rabat. Ses villes impériales, comme Fès et Meknès, gardent de beaux monuments. Les Marocains parlent l'arabe et l'amazighe."
+    },
+    {
+     "e": "🎭",
+     "t": {
+      "en": "Cultural and artistic life",
+      "fr": "La vie culturelle et artistique",
+      "es": "La vida cultural y artística",
+      "ar": "الحياة الثقافية والفنية"
+     },
+     "c": {
+      "en": "Describe festivals, tell a cultural event",
+      "fr": "Décrire des festivités, raconter un événement culturel",
+      "es": "Describir fiestas, contar un evento cultural",
+      "ar": "وصف المهرجانات وحكي حدث ثقافي"
+     },
+     "x": "Chaque année, la ville d'Essaouira organise un festival de musique gnaoua. Des musiciens du monde entier jouent sur la place. Le public danse et chante. Les artisans exposent aussi leurs objets en bois de thuya."
+    },
+    {
+     "e": "🚲",
+     "t": {
+      "en": "Leisure",
+      "fr": "Les loisirs",
+      "es": "El tiempo libre",
+      "ar": "الترفيه"
+     },
+     "c": {
+      "en": "Inform about leisure, advise",
+      "fr": "Informer sur les loisirs, conseiller",
+      "es": "Informar sobre el ocio, aconsejar",
+      "ar": "الإخبار عن الهوايات والنصح"
+     },
+     "x": "Le mercredi après-midi, Youssef ne va pas à l'école. Il fait du vélo avec son frère. Sa sœur dessine et joue du piano. Le soir, toute la famille regarde un film."
+    },
+    {
+     "e": "🚜",
+     "t": {
+      "en": "Farming, industry, trade",
+      "fr": "L'agriculture, l'industrie et le commerce",
+      "es": "Agricultura, industria y comercio",
+      "ar": "الفلاحة والصناعة والتجارة"
+     },
+     "c": {
+      "en": "Describe the work of a farmer, worker, trader",
+      "fr": "Décrire le travail d'un agriculteur, d'un ouvrier, d'un commerçant",
+      "es": "Describir el trabajo de un agricultor, obrero, comerciante",
+      "ar": "وصف عمل الفلاح والعامل والتاجر"
+     },
+     "x": "Dans la région du Souss, les agriculteurs cultivent des tomates et des oranges. Les fruits partent à l'usine où des ouvriers les trient et les emballent. Ensuite, les commerçants les vendent au marché et à l'étranger."
+    },
+    {
+     "e": "🌲",
+     "t": {
+      "en": "The forest",
+      "fr": "La forêt",
+      "es": "El bosque",
+      "ar": "الغابة"
+     },
+     "c": {
+      "en": "Explain, warn and forbid",
+      "fr": "Donner des explications, interdire, avertir",
+      "es": "Explicar, advertir, prohibir",
+      "ar": "الشرح والتحذير والمنع"
+     },
+     "x": "La forêt de la Maâmora est l'une des plus grandes du Maroc. Mais chaque été, des incendies détruisent des arbres. Les gardes forestiers surveillent la forêt jour et nuit. Nous devons ramasser nos déchets et ne jamais allumer de feu."
+    },
+    {
+     "e": "🗺️",
+     "t": {
+      "en": "Tourism",
+      "fr": "Le tourisme",
+      "es": "El turismo",
+      "ar": "السياحة"
+     },
+     "c": {
+      "en": "Tell about a trip, describe a monument",
+      "fr": "Raconter un voyage, décrire un lieu, un monument",
+      "es": "Contar un viaje, describir un monumento",
+      "ar": "حكي رحلة ووصف مكان أو معلمة"
+     },
+     "x": "Pendant les vacances, la famille de Salma part à Marrakech en train. Le voyage dure trois heures. Par la fenêtre, Salma voit des champs et des montagnes. À l'arrivée, ils visitent la place Jemaa el-Fna et la Koutoubia."
+    }
+   ],
+   "5": [
+    {
+     "e": "🌍",
+     "t": {
+      "en": "Moroccans of the world",
+      "fr": "Les Marocains du monde",
+      "es": "Los marroquíes del mundo",
+      "ar": "مغاربة العالم"
+     },
+     "c": {
+      "en": "Inform, tell what you lived",
+      "fr": "Informer, raconter un événement vécu",
+      "es": "Informar, contar lo vivido",
+      "ar": "الإخبار وحكي حدث معيش"
+     },
+     "x": "Mon oncle Saïd vit en France depuis vingt ans. Il travaille comme ingénieur à Lyon. Chaque été, il revient au Maroc avec sa famille. Il dit toujours : « Le Maroc reste dans mon cœur. »"
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Duties and rights",
+      "fr": "Devoirs et droits",
+      "es": "Deberes y derechos",
+      "ar": "الواجبات والحقوق"
+     },
+     "c": {
+      "en": "Express an obligation, forbid",
+      "fr": "Exprimer une obligation, donner un ordre, interdire",
+      "es": "Expresar una obligación, prohibir",
+      "ar": "التعبير عن الإلزام والأمر والمنع"
+     },
+     "x": "Chaque enfant a le droit d'aller à l'école, d'être soigné et de jouer. Il a aussi des devoirs : respecter les autres, protéger l'environnement et travailler sérieusement. Dans notre classe, nous avons écrit une charte. Il faut lever le doigt pour parler."
+    },
+    {
+     "e": "💻",
+     "t": {
+      "en": "Information technology",
+      "fr": "Les technologies de l'information",
+      "es": "Las tecnologías de la información",
+      "ar": "تكنولوجيا المعلومات والتواصل"
+     },
+     "c": {
+      "en": "Explain how to use something, advise",
+      "fr": "Expliquer un mode d'emploi, conseiller",
+      "es": "Explicar un modo de empleo, aconsejar",
+      "ar": "شرح طريقة الاستعمال والنصح"
+     },
+     "x": "Grâce à internet, Sara parle avec sa tante qui habite au Canada. Elle utilise la tablette pour faire des recherches sur les planètes. Mais ses parents limitent le temps d'écran à une heure par jour. Ils disent qu'il faut aussi lire et jouer dehors."
+    },
+    {
+     "e": "💡",
+     "t": {
+      "en": "Inventions and creations",
+      "fr": "Les inventions et les créations",
+      "es": "Inventos y creaciones",
+      "ar": "الاختراعات والإبداعات"
+     },
+     "c": {
+      "en": "Describe a product or a machine",
+      "fr": "Décrire une action, un produit, une machine",
+      "es": "Describir un producto o una máquina",
+      "ar": "وصف منتوج أو آلة"
+     },
+     "x": "Au IXe siècle, Abbas ibn Firnas a essayé de voler avec des ailes. Plus tard, l'imprimerie a permis de fabriquer beaucoup de livres. Aujourd'hui, les ingénieurs inventent des robots et des voitures électriques. Chaque invention change notre façon de vivre."
+    },
+    {
+     "e": "🐋",
+     "t": {
+      "en": "Oceans and space",
+      "fr": "Le monde des océans et de l'espace",
+      "es": "Los océanos y el espacio",
+      "ar": "عالم المحيطات والفضاء"
+     },
+     "c": {
+      "en": "Explain a natural phenomenon",
+      "fr": "Expliquer un phénomène naturel, inciter à agir",
+      "es": "Explicar un fenómeno natural",
+      "ar": "شرح ظاهرة طبيعية والحث على الفعل"
+     },
+     "x": "Les océans couvrent la plus grande partie de la Terre. Ils abritent des baleines, des dauphins et des milliers de poissons. Au-dessus de nous, la Lune tourne autour de la Terre, et la Terre tourne autour du Soleil. Protégeons les océans et observons le ciel !"
+    },
+    {
+     "e": "🏆",
+     "t": {
+      "en": "Games and sports",
+      "fr": "Les jeux et les sports",
+      "es": "Juegos y deportes",
+      "ar": "الألعاب والرياضة"
+     },
+     "c": {
+      "en": "Inform, tell a personal experience",
+      "fr": "Informer, raconter une expérience personnelle",
+      "es": "Informar, contar una experiencia",
+      "ar": "الإخبار وحكي تجربة شخصية"
+     },
+     "x": "Chaque samedi, Karim s'entraîne au club de football. Avant le match, l'entraîneur demande aux joueurs de s'échauffer. Pendant la partie, Karim boit de l'eau pour ne pas se fatiguer. Le sport lui apprend le respect et l'esprit d'équipe."
+    }
+   ],
+   "6": [
+    {
+     "e": "🏛️",
+     "t": {
+      "en": "World civilisations",
+      "fr": "Des civilisations universelles",
+      "es": "Civilizaciones universales",
+      "ar": "حضارات إنسانية"
+     },
+     "c": {
+      "en": "Describe a world heritage",
+      "fr": "Raconter un voyage, décrire un patrimoine universel",
+      "es": "Describir un patrimonio universal",
+      "ar": "وصف تراث إنساني"
+     },
+     "x": "Les pyramides d'Égypte ont plus de quatre mille ans. La Grande Muraille de Chine traverse des montagnes et des déserts. Au Maroc, la Quaraouiyine de Fès est l'une des plus anciennes universités du monde. Ces trésors appartiennent à toute l'humanité."
+    },
+    {
+     "e": "🧑‍🤝‍🧑",
+     "t": {
+      "en": "Citizenship",
+      "fr": "La citoyenneté et le comportement civique",
+      "es": "Ciudadanía y civismo",
+      "ar": "المواطنة والسلوك المدني"
+     },
+     "c": {
+      "en": "Judge an attitude, give and justify an opinion",
+      "fr": "Évaluer une attitude, exprimer un point de vue et le justifier",
+      "es": "Valorar una actitud, dar su opinión",
+      "ar": "تقييم سلوك والتعبير عن رأي وتعليله"
+     },
+     "x": "Dans notre quartier, les habitants ont décidé de nettoyer le jardin public. Les enfants ont ramassé les papiers et les adultes ont planté des fleurs. Un bon citoyen respecte les lieux publics et aide les autres. À mon avis, chacun doit participer."
+    },
+    {
+     "e": "🔬",
+     "t": {
+      "en": "Science and technology",
+      "fr": "Sciences et technologies",
+      "es": "Ciencias y tecnologías",
+      "ar": "العلوم والتكنولوجيا"
+     },
+     "c": {
+      "en": "Give practical information, defend an opinion",
+      "fr": "Donner des informations pratiques, défendre un point de vue",
+      "es": "Dar información práctica, defender una opinión",
+      "ar": "تقديم معلومات عملية والدفاع عن رأي"
+     },
+     "x": "Grâce aux sciences, l'homme a envoyé des satellites dans l'espace. Ils nous donnent la météo et permettent de téléphoner partout. Les médecins utilisent aussi des machines pour soigner les malades. Selon moi, la science doit toujours servir l'humanité."
+    },
+    {
+     "e": "☀️",
+     "t": {
+      "en": "Energy in our lives",
+      "fr": "L'énergie dans notre vie",
+      "es": "La energía en nuestra vida",
+      "ar": "الطاقة في حياتنا"
+     },
+     "c": {
+      "en": "Explain, suggest, urge to act",
+      "fr": "Expliquer un phénomène, suggérer, inciter à agir",
+      "es": "Explicar, sugerir, incitar a actuar",
+      "ar": "الشرح والاقتراح والحث على الفعل"
+     },
+     "x": "Le Maroc a construit de grandes centrales solaires, comme celle de Noor à Ouarzazate. Les panneaux transforment la lumière du soleil en électricité. Les éoliennes utilisent la force du vent. Pour économiser l'énergie, éteignons la lumière en quittant une pièce."
+    },
+    {
+     "e": "🌊",
+     "t": {
+      "en": "Challenges of modern life",
+      "fr": "Les défis de la vie contemporaine",
+      "es": "Los retos de la vida actual",
+      "ar": "تحديات الحياة المعاصرة"
+     },
+     "c": {
+      "en": "Inform about a social phenomenon",
+      "fr": "Raconter, informer sur un phénomène social",
+      "es": "Informar sobre un fenómeno social",
+      "ar": "الإخبار عن ظاهرة اجتماعية"
+     },
+     "x": "Les déchets plastiques polluent les océans et menacent les tortues et les poissons. Pour les protéger, il faudrait recycler les bouteilles et utiliser des sacs en tissu. Dans notre école, des poubelles de tri ont été installées l'année dernière. Depuis, la cour est bien plus propre."
+    },
+    {
+     "e": "🎨",
+     "t": {
+      "en": "Art and creativity",
+      "fr": "Art et créativité",
+      "es": "Arte y creatividad",
+      "ar": "الفن والإبداع"
+     },
+     "c": {
+      "en": "Describe a person, describe a place",
+      "fr": "Décrire une personne (portrait), décrire un lieu",
+      "es": "Describir una persona y un lugar",
+      "ar": "وصف شخص (بورتريه) ووصف مكان"
+     },
+     "x": "Hassan El Glaoui était un grand peintre marocain. Il aimait peindre les chevaux et les fantasias. Ses tableaux sont exposés dans de nombreux musées. Au théâtre ou au cinéma, les artistes nous font rêver."
+    }
+   ]
+  }
+ },
+ "arabikids": {
+  "kind": "years",
+  "years": {
+   "1": [
+    {
+     "e": "👨‍👩‍👦",
+     "t": {
+      "en": "The family",
+      "fr": "La famille",
+      "es": "La familia",
+      "ar": "الأسرة"
+     },
+     "c": {
+      "en": "Introduce yourself and your family",
+      "fr": "Se présenter, présenter sa famille",
+      "es": "Presentarse y presentar a su familia",
+      "ar": "التعريف بالنفس وبأفراد الأسرة"
+     },
+     "x": "هذا أبي. هذه أمي. أنا رامي. أخي مراد يحب الدب. نحن أسرة سعيدة."
+    },
+    {
+     "e": "🏫",
+     "t": {
+      "en": "School",
+      "fr": "L'école",
+      "es": "La escuela",
+      "ar": "المدرسة"
+     },
+     "c": {
+      "en": "Greet, thank, introduce your school things",
+      "fr": "Saluer, remercier, présenter ses affaires d'école",
+      "es": "Saludar, agradecer, presentar sus útiles",
+      "ar": "التحية والشكر وتقديم الأدوات المدرسية"
+     },
+     "x": "صباح الخير يا معلمتي! في محفظتي كتاب وقلم ومسطرة. أجلس بجانب صديقي فريد. أنا أحب مدرستي."
+    },
+    {
+     "e": "🧼",
+     "t": {
+      "en": "Clothes and cleanliness",
+      "fr": "Les vêtements et la propreté",
+      "es": "La ropa y la limpieza",
+      "ar": "الهندام والنظافة"
+     },
+     "c": {
+      "en": "Name clothes and body parts, give advice",
+      "fr": "Nommer vêtements et parties du corps, conseiller",
+      "es": "Nombrar ropa y cuerpo, aconsejar",
+      "ar": "تسمية الملابس وأعضاء الجسم وتقديم نصيحة"
+     },
+     "x": "تغسل زينب يديها بالماء والصابون. تنظف أسنانها بالفرشاة. تلبس ثوبا نظيفا وحذاء أبيض. زينب طفلة نظيفة."
+    },
+    {
+     "e": "🏘️",
+     "t": {
+      "en": "My neighbourhood, my village",
+      "fr": "Le quartier, le village",
+      "es": "El barrio, el pueblo",
+      "ar": "الحي والدوار"
+     },
+     "c": {
+      "en": "Describe your neighbourhood, ask the way",
+      "fr": "Décrire son quartier, demander son chemin",
+      "es": "Describir su barrio, preguntar el camino",
+      "ar": "وصف الحي والسؤال عن الطريق"
+     },
+     "x": "في حينا مسجد ومدرسة ودكان. جارنا حسن يبيع الخبز والحليب. في الحي حديقة جميلة. نلعب فيها عند المساء."
+    },
+    {
+     "e": "🌳",
+     "t": {
+      "en": "The natural environment",
+      "fr": "L'environnement naturel",
+      "es": "El medio natural",
+      "ar": "البيئة الطبيعية"
+     },
+     "c": {
+      "en": "Describe a place, protect nature",
+      "fr": "Décrire un lieu, protéger la nature",
+      "es": "Describir un lugar, proteger la naturaleza",
+      "ar": "وصف مكان والمحافظة على الطبيعة"
+     },
+     "x": "خرجنا إلى الغابة مع خالي. رأينا شجرة كبيرة وغزالا صغيرا. سمعنا صوت غراب فوق الشجرة. جمعنا الأوراق ولم نترك الأزبال."
+    },
+    {
+     "e": "🎈",
+     "t": {
+      "en": "Play and fun",
+      "fr": "Jeux et loisirs",
+      "es": "Juegos y diversión",
+      "ar": "اللعب والمرح"
+     },
+     "c": {
+      "en": "Invite a friend, give the rules of a game",
+      "fr": "Inviter un ami, dire les règles d’un jeu",
+      "es": "Invitar a un amigo, decir las reglas",
+      "ar": "دعوة صديق وتقديم قواعد لعبة"
+     },
+     "x": "يا سلمى، تعالي نلعب! تقفز سلمى بالحبل. يرمي يوسف الكرة. لا نلعب في الطريق. نلعب في الساحة."
+    }
+   ],
+   "2": [
+    {
+     "e": "👨‍👩‍👧‍👦",
+     "t": {
+      "en": "The family",
+      "fr": "La famille",
+      "es": "La familia",
+      "ar": "العائلة"
+     },
+     "c": {
+      "en": "Talk about your family and help at home",
+      "fr": "Parler de sa famille, aider à la maison",
+      "es": "Hablar de la familia, ayudar en casa",
+      "ar": "الحديث عن العائلة والمساعدة في البيت"
+     },
+     "x": "في يوم العطلة يزورنا جدي وجدتي. تطبخ أمي الكسكس. يساعد أخي أبي في غسل السيارة. أرتب أنا المائدة. نأكل جميعا ونحن فرحون."
+    },
+    {
+     "e": "🎒",
+     "t": {
+      "en": "School life",
+      "fr": "La vie scolaire",
+      "es": "La vida escolar",
+      "ar": "الحياة المدرسية"
+     },
+     "c": {
+      "en": "Describe your class, respect the rules",
+      "fr": "Décrire sa classe, respecter les règles",
+      "es": "Describir su clase, respetar las reglas",
+      "ar": "وصف القسم واحترام قواعده"
+     },
+     "x": "قسمنا واسع ونظيف. فيه سبورتان وخزانة للكتب. نرفع أصبعنا قبل الكلام. نحافظ على كتبنا ودفاترنا. في الاستراحة نلعب في الساحة."
+    },
+    {
+     "e": "🥗",
+     "t": {
+      "en": "Food and health",
+      "fr": "Alimentation et santé",
+      "es": "Alimentación y salud",
+      "ar": "التغذية والصحة"
+     },
+     "c": {
+      "en": "Order a meal, talk about healthy food",
+      "fr": "Commander un repas, parler d’alimentation saine",
+      "es": "Pedir comida, hablar de comida sana",
+      "ar": "طلب وجبة والحديث عن الغذاء الصحي"
+     },
+     "x": "كل صباح أشرب كأس حليب. آكل الخبز بزيت الزيتون. هذه تفاحة حمراء، وهذا موز لذيذ. لا أكثر من الحلوى. الغذاء الصحي يقوي جسمي."
+    },
+    {
+     "e": "🏙️",
+     "t": {
+      "en": "Village and city",
+      "fr": "Le village et la ville",
+      "es": "El pueblo y la ciudad",
+      "ar": "القرية والمدينة"
+     },
+     "c": {
+      "en": "Compare the village and the city",
+      "fr": "Comparer le village et la ville",
+      "es": "Comparar el pueblo y la ciudad",
+      "ar": "المقارنة بين القرية والمدينة"
+     },
+     "x": "يسكن جدي في قرية هادئة. فيها حقول خضراء ونهر صغير. أما أنا فأسكن في المدينة. فيها عمارات عالية وسيارات كثيرة. رجعت من القرية مسرورا."
+    },
+    {
+     "e": "🦁",
+     "t": {
+      "en": "The animal world",
+      "fr": "Le monde animal",
+      "es": "El mundo animal",
+      "ar": "عالم الحيوان"
+     },
+     "c": {
+      "en": "Describe an animal, compare",
+      "fr": "Décrire un animal, comparer",
+      "es": "Describir un animal, comparar",
+      "ar": "وصف حيوان والمقارنة"
+     },
+     "x": "زرنا حديقة الحيوانات يوم الأحد. رأينا الفيل الضخم والزرافة الطويلة. الزرافة أطول من الفيل. أعجبني الأسد كثيرا. إن الحيوانات تحتاج إلى الرعاية."
+    },
+    {
+     "e": "🎉",
+     "t": {
+      "en": "Celebrations and holidays",
+      "fr": "Fêtes et célébrations",
+      "es": "Fiestas y celebraciones",
+      "ar": "الحفلات والأعياد"
+     },
+     "c": {
+      "en": "Invite, congratulate, describe a celebration",
+      "fr": "Inviter, féliciter, décrire une fête",
+      "es": "Invitar, felicitar, describir una fiesta",
+      "ar": "الدعوة والتهنئة ووصف حفل"
+     },
+     "x": "احتفلنا بعيد ميلاد سارة مساء السبت. حضر خمسة أطفال. أطفأت سارة سبع شمعات. قدمنا لها الهدايا. قالت سارة: شكرا لكم يا أصدقائي!"
+    }
+   ],
+   "3": [
+    {
+     "e": "🤝",
+     "t": {
+      "en": "The world of friends",
+      "fr": "Le monde des amis",
+      "es": "El mundo de los amigos",
+      "ar": "عالم الأصدقاء"
+     },
+     "c": {
+      "en": "Introduce a friend, express feelings",
+      "fr": "Présenter un ami, exprimer ses sentiments",
+      "es": "Presentar a un amigo, expresar sentimientos",
+      "ar": "تقديم صديق والتعبير عن المشاعر"
+     },
+     "x": "صديقي كريم ولد مرح. نذهب معا إلى المدرسة كل صباح. لما مرضت زارني وأحضر لي دفتر الدروس. ساعدني في فهم الحساب. الصديق وفي يقف بجانبك وقت الشدة."
+    },
+    {
+     "e": "🌱",
+     "t": {
+      "en": "Cooperative life",
+      "fr": "La vie coopérative",
+      "es": "La vida cooperativa",
+      "ar": "الحياة التعاونية"
+     },
+     "c": {
+      "en": "Suggest, organise a group task",
+      "fr": "Proposer, organiser un travail de groupe",
+      "es": "Proponer, organizar un trabajo en grupo",
+      "ar": "الاقتراح وتنظيم عمل جماعي"
+     },
+     "x": "قرر التلاميذ تنظيف حديقة المدرسة. حمل سعيد المجرفة، وأحضرت ليلى الماء. قال المعلم: تعاونوا يا أبنائي! غرسوا الورود وسقوا الأشجار. كانت الحديقة جميلة، وإن التعاون مفيد."
+    },
+    {
+     "e": "⚠️",
+     "t": {
+      "en": "Preventing dangers",
+      "fr": "Prévenir les dangers",
+      "es": "Prevenir los peligros",
+      "ar": "الوقاية من الأخطار"
+     },
+     "c": {
+      "en": "Warn, advise, give safety rules",
+      "fr": "Avertir, conseiller, donner des consignes de sécurité",
+      "es": "Advertir, aconsejar, dar normas de seguridad",
+      "ar": "التحذير والنصح وتقديم قواعد السلامة"
+     },
+     "x": "وقف أنس أمام الشارع صباحا. نظر يمينا ويسارا. انتظر حتى صار الضوء أخضر. عبر الطريق من ممر الراجلين. قال له الشرطي: أحسنت، احذر الطريق حذرا دائما!"
+    },
+    {
+     "e": "🔨",
+     "t": {
+      "en": "Crafts and trades",
+      "fr": "Métiers et artisanat",
+      "es": "Oficios y artesanía",
+      "ar": "الحرف والمهن"
+     },
+     "c": {
+      "en": "Describe a trade, ask for information",
+      "fr": "Décrire un métier, s’informer",
+      "es": "Describir un oficio, informarse",
+      "ar": "وصف مهنة والاستفسار"
+     },
+     "x": "زرت ورشة عمي النجار. يعمل عمي نشيطا من الصباح إلى المساء. يصنع الأبواب والكراسي من الخشب. قال لي: هذا منشار حاد، وهذه مطرقة ثقيلة. رجعت إلى البيت فرحا."
+    },
+    {
+     "e": "💧",
+     "t": {
+      "en": "Water and life",
+      "fr": "L'eau et la vie",
+      "es": "El agua y la vida",
+      "ar": "الماء والحياة"
+     },
+     "c": {
+      "en": "Explain, give advice to save water",
+      "fr": "Expliquer, conseiller pour économiser l'eau",
+      "es": "Explicar, aconsejar para ahorrar agua",
+      "ar": "الشرح والنصح لترشيد الماء"
+     },
+     "x": "الماء سر الحياة. يشرب منه الإنسان والحيوان، ويسقي به الفلاح الحقول. ينزل المطر من السحاب، فتجري الأنهار. أغلق الصنبور بعد الوضوء! لا نبذر الماء، فهو ثروة غالية."
+    },
+    {
+     "e": "🚆",
+     "t": {
+      "en": "Trips and travel",
+      "fr": "Voyages et excursions",
+      "es": "Viajes y excursiones",
+      "ar": "الرحلات والأسفار"
+     },
+     "c": {
+      "en": "Plan a trip, ask questions, tell a journey",
+      "fr": "Préparer un voyage, questionner, raconter",
+      "es": "Preparar un viaje, preguntar, contar",
+      "ar": "التخطيط لرحلة والسؤال وحكي سفر"
+     },
+     "x": "سافرنا إلى شفشاون بالحافلة. ركب المسافرون وانطلقت الحافلة صباحا. رأينا الجبال الخضراء والبيوت الزرقاء. سألت أبي: كم يوما سنبقى؟ قال: خمسة أيام. لن أنسى هذه الرحلة الجميلة."
+    }
+   ],
+   "4": [
+    {
+     "e": "🕌",
+     "t": {
+      "en": "Moroccan civilisation",
+      "fr": "La civilisation marocaine",
+      "es": "La civilización marroquí",
+      "ar": "الحضارة المغربية"
+     },
+     "c": {
+      "en": "Present a monument, tell its history",
+      "fr": "Présenter un monument, raconter son histoire",
+      "es": "Presentar un monumento, contar su historia",
+      "ar": "تقديم معلمة وحكي تاريخها"
+     },
+     "x": "في مدينة الرباط معلمة تاريخية عظيمة، هي صومعة حسان. شيدها السلطان يعقوب المنصور الموحدي. يزورها السياح من كل بلاد العالم. قال الدليل: هذه الصومعة شاهدة على حضارة المغرب العريقة. ما أجمل تراث بلادنا!"
+    },
+    {
+     "e": "🎭",
+     "t": {
+      "en": "Cultural and artistic life",
+      "fr": "La vie culturelle et artistique",
+      "es": "La vida cultural y artística",
+      "ar": "الحياة الثقافية والفنية"
+     },
+     "c": {
+      "en": "Give your opinion on a show",
+      "fr": "Donner son avis sur un spectacle",
+      "es": "Dar su opinión sobre un espectáculo",
+      "ar": "إبداء الرأي في عرض فني"
+     },
+     "x": "نظمت مدرستنا مهرجانا فنيا. عزفت الفرقة الموسيقية ألحانا جميلة. رسم التلاميذ لوحات ملونة. صفق الجمهور طويلا. المسرح ممتع، والفنانون الصغار مبدعون."
+    },
+    {
+     "e": "🎨",
+     "t": {
+      "en": "Hobbies",
+      "fr": "Les loisirs",
+      "es": "Las aficiones",
+      "ar": "الهوايات"
+     },
+     "c": {
+      "en": "Talk about your hobby, convince",
+      "fr": "Parler de son loisir, convaincre",
+      "es": "Hablar de su afición, convencer",
+      "ar": "الحديث عن الهواية والإقناع"
+     },
+     "x": "لكل واحد منا هواية يحبها. أختي تجمع الطوابع، وأخي يسبح في المسبح. أما أنا فأحب الرسم. أرسم الطبيعة والحيوانات. شجعني أبي فاشترى لي علبة ألوان. الهواية تملأ أوقات فراغنا بما يفيد."
+    },
+    {
+     "e": "🌾",
+     "t": {
+      "en": "Farming, industry and trade",
+      "fr": "Agriculture, industrie et commerce",
+      "es": "Agricultura, industria y comercio",
+      "ar": "الفلاحة والصناعة والتجارة"
+     },
+     "c": {
+      "en": "Describe work, buy and sell",
+      "fr": "Décrire un travail, acheter et vendre",
+      "es": "Describir un trabajo, comprar y vender",
+      "ar": "وصف العمل والبيع والشراء"
+     },
+     "x": "يستيقظ الفلاح باكرا كي يسقي حقله. يزرع القمح والخضر ويحصدها في الصيف. ينقل التاجر المحصول إلى السوق ليبيعه. وفي المصنع يحول العمال الطماطم إلى معلبات. لم يتأخر أحد عن عمله، فالعمل سر النجاح."
+    },
+    {
+     "e": "🌲",
+     "t": {
+      "en": "The forest",
+      "fr": "La forêt",
+      "es": "El bosque",
+      "ar": "الغابة"
+     },
+     "c": {
+      "en": "Describe the forest, call for protection",
+      "fr": "Décrire la forêt, appeler à la protéger",
+      "es": "Describir el bosque, llamar a protegerlo",
+      "ar": "وصف الغابة والدعوة إلى حمايتها"
+     },
+     "x": "في جبال الأطلس غابة أرز كثيفة. كانت الأشجار عالية، وكان الهواء نقيا. تعيش فيها القردة والطيور. إن الغابة رئة الأرض. نحن نحميها، فلا نشعل النار ولا نترك النفايات."
+    },
+    {
+     "e": "🏖️",
+     "t": {
+      "en": "Tourism",
+      "fr": "Le tourisme",
+      "es": "El turismo",
+      "ar": "السياحة"
+     },
+     "c": {
+      "en": "Advise a tourist, describe a city",
+      "fr": "Conseiller un touriste, décrire une ville",
+      "es": "Aconsejar a un turista, describir una ciudad",
+      "ar": "إرشاد سائح ووصف مدينة"
+     },
+     "x": "وصل سائحان إلى مدينة مراكش. زارا ساحة جامع الفنا ثم حدائق ماجورال. شربا الشاي وأكلا الطنجية. أعجبتهما أسوار المدينة الحمراء. قالا: المغرب بلد الكرم والجمال."
+    }
+   ],
+   "5": [
+    {
+     "e": "✈️",
+     "t": {
+      "en": "Moroccans of the world",
+      "fr": "Les Marocains du monde",
+      "es": "Los marroquíes del mundo",
+      "ar": "مغاربة العالم"
+     },
+     "c": {
+      "en": "Interview, tell a life abroad",
+      "fr": "Interviewer, raconter la vie à l'étranger",
+      "es": "Entrevistar, contar la vida en el extranjero",
+      "ar": "إجراء حوار وحكي الحياة في المهجر"
+     },
+     "x": "هاجر خالي إلى فرنسا منذ سنوات. أصبح مهندسا ناجحا هناك. كل صيف يعود إلى المغرب مع أسرته. استقبلناه في المطار بالفرح. قال لي: الغربة صعبة، لكن حب الوطن يبقى في القلب."
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Duties and rights",
+      "fr": "Devoirs et droits",
+      "es": "Deberes y derechos",
+      "ar": "الواجبات والحقوق"
+     },
+     "c": {
+      "en": "Discuss, defend a point of view",
+      "fr": "Discuter, défendre son point de vue",
+      "es": "Discutir, defender su punto de vista",
+      "ar": "المناقشة والدفاع عن رأي"
+     },
+     "x": "اجتمع تلاميذ القسم في مجلسهم. قالت الرئيسة: لكل طفل حق في التعليم واللعب والصحة. وعلينا واجبات أيضا: نحترم القانون، ونحافظ على الأدوات، ونساعد الضعيف. إن احترام الآخرين واجب على الجميع. صفق التلاميذ موافقين."
+    },
+    {
+     "e": "📱",
+     "t": {
+      "en": "Media and communication",
+      "fr": "Les moyens de communication",
+      "es": "Los medios de comunicación",
+      "ar": "وسائل الاتصال والتواصل"
+     },
+     "c": {
+      "en": "Write a message, use media well",
+      "fr": "Écrire un message, bien utiliser les médias",
+      "es": "Escribir un mensaje, usar bien los medios",
+      "ar": "كتابة رسالة وحسن استعمال وسائل الاتصال"
+     },
+     "x": "تسكن جدتي في قرية بعيدة. اتصلت بها اتصالا طويلا عبر الهاتف. ثم أرسلت إليها رسالة تهنئة بالعيد. فرحت جدتي فرحا كبيرا. أستعمل الهاتف استعمالا مفيدا، ولا أقضي أمام الشاشة ساعات طويلة."
+    },
+    {
+     "e": "💡",
+     "t": {
+      "en": "Innovations and inventions",
+      "fr": "Innovations et inventions",
+      "es": "Innovaciones e inventos",
+      "ar": "الابتكارات والاختراعات"
+     },
+     "c": {
+      "en": "Present an invention, explain how it works",
+      "fr": "Présenter une invention, expliquer son fonctionnement",
+      "es": "Presentar un invento, explicar su funcionamiento",
+      "ar": "تقديم اختراع وشرح طريقة عمله"
+     },
+     "x": "صنعت التلميذة هدى آلة تسقي النباتات وحدها. بدأت عملها صباحا في مختبر المدرسة. عرضت آلتها أمام اللجنة فخورة. شكر المهندسون المخترعة الصغيرة. قالت هدى: الاختراعات تبدأ بفكرة بسيطة."
+    },
+    {
+     "e": "🌊",
+     "t": {
+      "en": "Seas and space",
+      "fr": "Le monde des mers et de l’espace",
+      "es": "El mundo del mar y del espacio",
+      "ar": "عالم البحار والفضاء"
+     },
+     "c": {
+      "en": "Describe, explain a phenomenon",
+      "fr": "Décrire, expliquer un phénomène",
+      "es": "Describir, explicar un fenómeno",
+      "ar": "وصف ظاهرة وشرحها"
+     },
+     "x": "البحر الواسع عالم عجيب. يغوص الغواصون فيه ليشاهدوا الأسماك الملونة والحوت الأزرق. وفي الليل نرفع رؤوسنا إلى السماء الصافية. نرى القمر نفسه والنجوم اللامعة. يحلم أخي أن يصبح رائد فضاء."
+    },
+    {
+     "e": "⚽",
+     "t": {
+      "en": "Games and sports",
+      "fr": "Jeux et sports",
+      "es": "Juegos y deportes",
+      "ar": "الألعاب والرياضة"
+     },
+     "c": {
+      "en": "Report a match, encourage fair play",
+      "fr": "Commenter un match, encourager le fair-play",
+      "es": "Comentar un partido, fomentar el juego limpio",
+      "ar": "التعليق على مباراة والتشجيع على الروح الرياضية"
+     },
+     "x": "نظمت مسابقة رياضية بين المدارس. لعبت المباراة النهائية يوم الأحد. سجل هدف في الدقيقة الأخيرة. وزعت الجوائز على الفائزين. صافح اللاعبون بعضهم بعضا، فالرياضة أخلاق قبل كل شيء."
+    }
+   ],
+   "6": [
+    {
+     "e": "🏛️",
+     "t": {
+      "en": "World civilisations",
+      "fr": "Civilisations du monde",
+      "es": "Civilizaciones del mundo",
+      "ar": "حضارات كونية"
+     },
+     "c": {
+      "en": "Present a civilisation, compare",
+      "fr": "Présenter une civilisation, comparer",
+      "es": "Presentar una civilización, comparar",
+      "ar": "تقديم حضارة والمقارنة"
+     },
+     "x": "شيد المصريون القدماء الأهرام العظيمة. وبنى الصينيون سورا طويلا يحمي بلادهم. أما المغاربة فشيدوا جامعة القرويين بفاس، وهي من أقدم جامعات العالم. إن أردنا أن نفهم الحاضر فلنقرأ التاريخ. من يزر المتاحف يكتشف أسرار الحضارات."
+    },
+    {
+     "e": "🇲🇦",
+     "t": {
+      "en": "Citizenship and civic behaviour",
+      "fr": "Citoyenneté et civisme",
+      "es": "Ciudadanía y civismo",
+      "ar": "المواطنة والسلوك المدني"
+     },
+     "c": {
+      "en": "Argue, take part in civic action",
+      "fr": "Argumenter, participer à une action citoyenne",
+      "es": "Argumentar, participar en una acción cívica",
+      "ar": "الإقناع والمشاركة في عمل مدني"
+     },
+     "x": "دعا رئيس الجمعية أبناء الحي إلى حملة نظافة. حضر الآباء والأبناء صباح الأحد. نظف المتطوعون الشارع وغرسوا الأشجار. قال أبي لجارنا: أخوك المواطن لا يرمي الأوراق في الطريق. المواطنون الصالحون يحترمون الملك العام."
+    },
+    {
+     "e": "🔬",
+     "t": {
+      "en": "Science and technology",
+      "fr": "Science et technologie",
+      "es": "Ciencia y tecnología",
+      "ar": "العلم والتكنولوجيا"
+     },
+     "c": {
+      "en": "Explain a discovery, debate its uses",
+      "fr": "Expliquer une découverte, débattre de ses usages",
+      "es": "Explicar un descubrimiento, debatir sus usos",
+      "ar": "شرح اكتشاف ومناقشة استعمالاته"
+     },
+     "x": "زار تلاميذ القسم السادس مختبرا علميا. استقبلهم باحثان شابان. شرح الباحثان كيف يصنع المبرمجون الروبوتات. شاهد التلاميذ روبوتا مصنوعا يساعد الأطباء. قال أحدهم: العلم مفتاح المستقبل، إذا استعملناه في الخير."
+    },
+    {
+     "e": "☀️",
+     "t": {
+      "en": "Energy in our lives",
+      "fr": "L’énergie dans notre vie",
+      "es": "La energía en nuestra vida",
+      "ar": "الطاقة في حياتنا"
+     },
+     "c": {
+      "en": "Inform, advise to save energy",
+      "fr": "Informer, conseiller pour économiser l'énergie",
+      "es": "Informar, aconsejar para ahorrar energía",
+      "ar": "الإخبار والنصح لترشيد الطاقة"
+     },
+     "x": "في مدينة ورزازات محطة نور للطاقة الشمسية. تحول اللوحات الشمسية ضوء الشمس إلى كهرباء. الطاقة الشمسية أنظف من الفحم والبترول. في البيت نطفئ المصابيح كلها قبل الخروج. نستعمل الثلاجة والغسالة بحكمة."
+    },
+    {
+     "e": "🌍",
+     "t": {
+      "en": "Challenges of today’s world",
+      "fr": "Les défis du monde contemporain",
+      "es": "Los retos del mundo actual",
+      "ar": "تحديات العالم المعاصر"
+     },
+     "c": {
+      "en": "Explain a problem, suggest solutions",
+      "fr": "Expliquer un problème, proposer des solutions",
+      "es": "Explicar un problema, proponer soluciones",
+      "ar": "شرح مشكلة واقتراح حلول"
+     },
+     "x": "واجهت القرية ثلاث مشكلات: الجفاف وقلة الماء وانجراف التربة. اجتمع السكان صابرين، وفكروا في الحلول. حفروا خمسة آبار وزرعوا عشر أشجار حول كل حقل. امتلأت القلوب أملا. عاد الفلاحون يحملون محاصيلهم وهم مبتسمون."
+    },
+    {
+     "e": "🎻",
+     "t": {
+      "en": "Creativity and the arts",
+      "fr": "Créations et arts",
+      "es": "Creaciones y artes",
+      "ar": "إبداعات وفنون"
+     },
+     "c": {
+      "en": "Present an artwork, express your taste",
+      "fr": "Présenter une œuvre, exprimer ses goûts",
+      "es": "Presentar una obra, expresar sus gustos",
+      "ar": "تقديم عمل فني والتعبير عن الذوق"
+     },
+     "x": "افتتح في مدينتنا معرض للفنون. عرض فيه الرسامون لوحات رائعة، وعزف الموسيقيون على العود والكمان. وقفت أمام لوحة تصور شاطئ أصيلة. كان الفنان مبدعا حقا. لن أنسى هذا اليوم الجميل."
+    }
+   ]
+  }
+ },
+ "englokids": {
+  "kind": "years",
+  "years": {
+   "1": [
+    {
+     "e": "🏫",
+     "t": {
+      "en": "Welcome to my school",
+      "fr": "Bienvenue dans mon école",
+      "es": "Bienvenidos a mi escuela",
+      "ar": "مرحبًا بكم في مدرستي"
+     },
+     "c": {
+      "en": "Greet and introduce yourself",
+      "fr": "Saluer et se présenter",
+      "es": "Saludar y presentarse",
+      "ar": "التحية والتعريف بالنفس"
+     },
+     "x": "Hello! My name is Tarik. I'm six. This is my teacher. We are friends. Sit down, please!"
+    },
+    {
+     "e": "🌸",
+     "t": {
+      "en": "The garden of colours and shapes",
+      "fr": "Le jardin des couleurs et des formes",
+      "es": "El jardín de colores y formas",
+      "ar": "حديقة الألوان والأشكال"
+     },
+     "c": {
+      "en": "Name colours and shapes",
+      "fr": "Nommer les couleurs et les formes",
+      "es": "Nombrar colores y formas",
+      "ar": "تسمية الألوان والأشكال"
+     },
+     "x": "Look! This is a tree. The grass is green. The sun is yellow. The butterfly is flying. I see a red flower."
+    },
+    {
+     "e": "👨‍👩‍👧",
+     "t": {
+      "en": "I love my family",
+      "fr": "J'aime ma famille",
+      "es": "Quiero a mi familia",
+      "ar": "أحب عائلتي"
+     },
+     "c": {
+      "en": "Introduce your family, count to 5",
+      "fr": "Présenter sa famille, compter jusqu'à 5",
+      "es": "Presentar a la familia, contar hasta 5",
+      "ar": "تقديم العائلة والعدّ إلى 5"
+     },
+     "x": "Who's this? This is my mother. This is my father. I have one brother and two sisters. My grandmother has a cat."
+    },
+    {
+     "e": "👀",
+     "t": {
+      "en": "My body and my senses",
+      "fr": "Mon corps et mes sens",
+      "es": "Mi cuerpo y mis sentidos",
+      "ar": "جسمي وحواسي"
+     },
+     "c": {
+      "en": "Name body parts and senses",
+      "fr": "Nommer les parties du corps et les sens",
+      "es": "Nombrar el cuerpo y los sentidos",
+      "ar": "تسمية أعضاء الجسم والحواس"
+     },
+     "x": "I have two eyes. I can see with my eyes. I have two ears. I can hear with my ears. I have one nose."
+    },
+    {
+     "e": "🐄",
+     "t": {
+      "en": "On the farm",
+      "fr": "À la ferme",
+      "es": "En la granja",
+      "ar": "في المزرعة"
+     },
+     "c": {
+      "en": "Name farm animals, count to 10",
+      "fr": "Nommer les animaux de la ferme, compter jusqu'à 10",
+      "es": "Nombrar animales de granja, contar hasta 10",
+      "ar": "تسمية حيوانات المزرعة والعدّ إلى 10"
+     },
+     "x": "This is my uncle's farm. The cow gives us milk. The chicken gives us eggs. The cow is big. The duck is small. I can see seven horses."
+    },
+    {
+     "e": "🦁",
+     "t": {
+      "en": "Animals around me",
+      "fr": "Les animaux autour de moi",
+      "es": "Los animales a mi alrededor",
+      "ar": "الحيوانات من حولي"
+     },
+     "c": {
+      "en": "Say where things are",
+      "fr": "Dire où sont les choses",
+      "es": "Decir dónde están las cosas",
+      "ar": "تحديد مكان الأشياء"
+     },
+     "x": "I have a pet cat. Where is the cat? The cat is under the chair. The bird is in the cage. The lion has four legs."
+    }
+   ],
+   "2": [
+    {
+     "e": "🙋",
+     "t": {
+      "en": "Hello, friends!",
+      "fr": "Bonjour les amis !",
+      "es": "¡Hola, amigos!",
+      "ar": "مرحبًا أيها الأصدقاء"
+     },
+     "c": {
+      "en": "Talk about what you can do",
+      "fr": "Dire ce que l'on sait faire",
+      "es": "Decir lo que sabes hacer",
+      "ar": "التحدث عمّا أستطيع فعله"
+     },
+     "x": "This is my new friend Yasmine. She is seven. Can she jump? Yes, she can. Can she swim? No, she can't. We play together every day."
+    },
+    {
+     "e": "🏠",
+     "t": {
+      "en": "My house",
+      "fr": "Ma maison",
+      "es": "Mi casa",
+      "ar": "بيتي"
+     },
+     "c": {
+      "en": "Describe your house",
+      "fr": "Décrire sa maison",
+      "es": "Describir su casa",
+      "ar": "وصف البيت"
+     },
+     "x": "This is my house. The living room is big. The lamp is next to the sofa. My bike is behind the door. The garden is in front of the house."
+    },
+    {
+     "e": "🍎",
+     "t": {
+      "en": "Food I like",
+      "fr": "Ce que j'aime manger",
+      "es": "La comida que me gusta",
+      "ar": "الطعام الذي أحبه"
+     },
+     "c": {
+      "en": "Say what you like and don't like",
+      "fr": "Dire ce que l'on aime ou pas",
+      "es": "Decir lo que te gusta o no",
+      "ar": "التعبير عمّا أحب وما لا أحب"
+     },
+     "x": "I like apples and bananas. I don't like onions. My sister likes fish. Do you like milk? Yes, I do. Mum makes a good tajine."
+    },
+    {
+     "e": "🌦️",
+     "t": {
+      "en": "Weather and clothes",
+      "fr": "Le temps et les vêtements",
+      "es": "El tiempo y la ropa",
+      "ar": "الطقس والملابس"
+     },
+     "c": {
+      "en": "Talk about the weather and what to wear",
+      "fr": "Parler du temps et des vêtements",
+      "es": "Hablar del tiempo y la ropa",
+      "ar": "التحدث عن الطقس والملابس"
+     },
+     "x": "It's winter in Ifrane. It's cold and snowy. Put on your coat! Put on your hat! In summer it's hot and sunny."
+    },
+    {
+     "e": "⏰",
+     "t": {
+      "en": "My day",
+      "fr": "Ma journée",
+      "es": "Mi día",
+      "ar": "يومي"
+     },
+     "c": {
+      "en": "Tell your daily routine and the time",
+      "fr": "Raconter sa journée et dire l'heure",
+      "es": "Contar su rutina y decir la hora",
+      "ar": "وصف اليوم والوقت"
+     },
+     "x": "I get up at seven. I wash my face. I have breakfast with my family. I go to school at eight. I go to bed at nine."
+    },
+    {
+     "e": "🐭",
+     "t": {
+      "en": "Story: The lion and the mouse",
+      "fr": "Histoire : le lion et la souris",
+      "es": "Cuento: el león y el ratón",
+      "ar": "قصة: الأسد والفأر"
+     },
+     "c": {
+      "en": "Retell a story, say its moral",
+      "fr": "Raconter une histoire, dire la morale",
+      "es": "Contar un cuento, decir la moraleja",
+      "ar": "إعادة حكي قصة واستخلاص العبرة"
+     },
+     "x": "The lion was big and strong. The mouse was small. One day the lion was in a net. The mouse cut the net with its teeth. The lion was free. Small friends can help too!"
+    }
+   ],
+   "3": [
+    {
+     "e": "🎒",
+     "t": {
+      "en": "My school day",
+      "fr": "Ma journée à l'école",
+      "es": "Mi día en la escuela",
+      "ar": "يومي في المدرسة"
+     },
+     "c": {
+      "en": "Talk about routines",
+      "fr": "Parler des habitudes",
+      "es": "Hablar de rutinas",
+      "ar": "التحدث عن العادات اليومية"
+     },
+     "x": "Nora gets up at seven. She walks to school with her brother. She likes English and maths. At break she plays with her friends. She goes home at four."
+    },
+    {
+     "e": "🏡",
+     "t": {
+      "en": "Home sweet home",
+      "fr": "Ma douce maison",
+      "es": "Hogar, dulce hogar",
+      "ar": "بيتي الجميل"
+     },
+     "c": {
+      "en": "Describe rooms and furniture",
+      "fr": "Décrire les pièces et les meubles",
+      "es": "Describir habitaciones y muebles",
+      "ar": "وصف الغرف والأثاث"
+     },
+     "x": "My grandparents live in a riad in Fes. There is a fountain in the middle. There are four rooms around it. There is a big kitchen. White flowers grow on the walls."
+    },
+    {
+     "e": "🧣",
+     "t": {
+      "en": "Clothes and weather",
+      "fr": "Les vêtements et le temps",
+      "es": "La ropa y el tiempo",
+      "ar": "الملابس والطقس"
+     },
+     "c": {
+      "en": "Describe what people are wearing",
+      "fr": "Décrire ce que portent les gens",
+      "es": "Describir lo que llevan",
+      "ar": "وصف ما يرتديه الناس"
+     },
+     "x": "It is raining today. I am wearing my yellow coat and my boots. My sister is wearing a pink scarf. Dad is holding a big umbrella. We are walking to school."
+    },
+    {
+     "e": "🏙️",
+     "t": {
+      "en": "My town",
+      "fr": "Ma ville",
+      "es": "Mi ciudad",
+      "ar": "مدينتي"
+     },
+     "c": {
+      "en": "Give directions in town",
+      "fr": "Indiquer un chemin en ville",
+      "es": "Dar direcciones en la ciudad",
+      "ar": "وصف الطريق في المدينة"
+     },
+     "x": "Excuse me, where is the library? Go straight and turn left. The library is between the bank and the café. It is opposite the park."
+    },
+    {
+     "e": "⚽",
+     "t": {
+      "en": "Sports and games",
+      "fr": "Sports et jeux",
+      "es": "Deportes y juegos",
+      "ar": "الرياضة والألعاب"
+     },
+     "c": {
+      "en": "Talk about sports you like",
+      "fr": "Parler des sports que l'on aime",
+      "es": "Hablar de deportes que te gustan",
+      "ar": "التحدث عن الرياضات المفضلة"
+     },
+     "x": "I like playing football with my friends. My brother likes swimming. My sister loves running in the park. We have two balls and three rackets at home."
+    },
+    {
+     "e": "🐦",
+     "t": {
+      "en": "Story: The thirsty crow",
+      "fr": "Histoire : le corbeau assoiffé",
+      "es": "Cuento: el cuervo sediento",
+      "ar": "قصة: الغراب العطشان"
+     },
+     "c": {
+      "en": "Retell a story in order",
+      "fr": "Raconter une histoire dans l'ordre",
+      "es": "Contar un cuento en orden",
+      "ar": "إعادة حكي قصة بالترتيب"
+     },
+     "x": "It was a hot day. The crow was very thirsty. It saw a jug with a little water. The crow dropped stones into the jug. The water moved up. The crow drank and flew away happy."
+    },
+    {
+     "e": "🛑",
+     "t": {
+      "en": "Safety",
+      "fr": "La sécurité",
+      "es": "La seguridad",
+      "ar": "السلامة"
+     },
+     "c": {
+      "en": "Give safety instructions",
+      "fr": "Donner des consignes de sécurité",
+      "es": "Dar normas de seguridad",
+      "ar": "تقديم تعليمات السلامة"
+     },
+     "x": "Stop at the red light! Look left and right. You must cross at the zebra crossing. You mustn't play in the street. Wear a helmet on your bike."
+    },
+    {
+     "e": "🥗",
+     "t": {
+      "en": "Food and health",
+      "fr": "Alimentation et santé",
+      "es": "Comida y salud",
+      "ar": "الغذاء والصحة"
+     },
+     "c": {
+      "en": "Talk about healthy food and hygiene",
+      "fr": "Parler d'alimentation saine et d'hygiène",
+      "es": "Hablar de comida sana e higiene",
+      "ar": "التحدث عن الغذاء الصحي والنظافة"
+     },
+     "x": "Every morning I make breakfast myself. I eat an egg and some bread. I drink a glass of milk. I wash my hands before I eat. Sweets are not good every day."
+    },
+    {
+     "e": "🦸",
+     "t": {
+      "en": "Heroes around us",
+      "fr": "Les héros autour de nous",
+      "es": "Héroes a nuestro alrededor",
+      "ar": "أبطال من حولنا"
+     },
+     "c": {
+      "en": "Present a hero",
+      "fr": "Présenter un héros",
+      "es": "Presentar a un héroe",
+      "ar": "تقديم بطل"
+     },
+     "x": "First, Karim saw smoke in a house. Then, he called for help. After that, the firefighters came fast. Finally, everyone was safe. Karim is a real hero."
+    },
+    {
+     "e": "💻",
+     "t": {
+      "en": "Living with technology",
+      "fr": "Vivre avec la technologie",
+      "es": "Vivir con la tecnología",
+      "ar": "العيش مع التكنولوجيا"
+     },
+     "c": {
+      "en": "Describe devices and use them safely",
+      "fr": "Décrire des appareils et bien les utiliser",
+      "es": "Describir aparatos y usarlos bien",
+      "ar": "وصف الأجهزة واستعمالها بأمان"
+     },
+     "x": "I have a tablet and a computer. I use them for homework, but I don't use them all day. Tomorrow I will make a video for my class. I will ask Dad first."
+    },
+    {
+     "e": "🐪",
+     "t": {
+      "en": "Animals and habitats",
+      "fr": "Les animaux et leurs habitats",
+      "es": "Animales y hábitats",
+      "ar": "الحيوانات وأماكن عيشها"
+     },
+     "c": {
+      "en": "Describe animals and their homes",
+      "fr": "Décrire les animaux et leurs habitats",
+      "es": "Describir animales y sus hábitats",
+      "ar": "وصف الحيوانات وأماكن عيشها"
+     },
+     "x": "The camel lives in the hot desert. It can walk for days without water. The fennec fox has very big ears. It can't live in a cold place. The owl sleeps in the day."
+    },
+    {
+     "e": "🪙",
+     "t": {
+      "en": "Story: The honest choice",
+      "fr": "Histoire : le choix honnête",
+      "es": "Cuento: la elección honesta",
+      "ar": "قصة: الاختيار الصادق"
+     },
+     "c": {
+      "en": "Discuss the moral of a story",
+      "fr": "Discuter la morale d'une histoire",
+      "es": "Comentar la moraleja de un cuento",
+      "ar": "مناقشة عبرة القصة"
+     },
+     "x": "Sami found a wallet in the market. There was a lot of money in it. First, he looked around. Then, he took it to the shopkeeper. The owner was very happy. Honesty is always the best choice."
+    }
+   ],
+   "4": [
+    {
+     "e": "👃",
+     "t": {
+      "en": "The five senses",
+      "fr": "Les cinq sens",
+      "es": "Los cinco sentidos",
+      "ar": "الحواس الخمس"
+     },
+     "c": {
+      "en": "Talk about senses and health habits",
+      "fr": "Parler des sens et des bonnes habitudes",
+      "es": "Hablar de los sentidos y hábitos sanos",
+      "ar": "التحدث عن الحواس والعادات الصحية"
+     },
+     "x": "I see with my eyes and I hear with my ears. I wash my hands before I eat. My mother shares bread with our neighbours. She smells the fresh mint. I eat fruit every day."
+    },
+    {
+     "e": "🤝",
+     "t": {
+      "en": "My community",
+      "fr": "Ma communauté",
+      "es": "Mi comunidad",
+      "ar": "مجتمعي"
+     },
+     "c": {
+      "en": "Ask about your community, solve problems",
+      "fr": "Poser des questions sur sa communauté, résoudre des problèmes",
+      "es": "Preguntar sobre la comunidad, resolver problemas",
+      "ar": "السؤال عن المجتمع وحل المشكلات"
+     },
+     "x": "We help our neighbours in our street. Mr Hassan doesn't drop litter. Do the children clean the park? Yes, they do. On Friday we share couscous with the family next door."
+    },
+    {
+     "e": "🦒",
+     "t": {
+      "en": "Animals in our world",
+      "fr": "Les animaux de notre monde",
+      "es": "Los animales de nuestro mundo",
+      "ar": "الحيوانات في عالمنا"
+     },
+     "c": {
+      "en": "Compare animals, protect them",
+      "fr": "Comparer les animaux, les protéger",
+      "es": "Comparar animales, protegerlos",
+      "ar": "المقارنة بين الحيوانات وحمايتها"
+     },
+     "x": "The Barbary macaque lives in the cedar forests of the Middle Atlas. It is smaller than a chimpanzee. It is in danger. People must not feed or catch it. We help animals when we protect their forest."
+    },
+    {
+     "e": "🇲🇦",
+     "t": {
+      "en": "Morocco, my homeland",
+      "fr": "Le Maroc, ma patrie",
+      "es": "Marruecos, mi patria",
+      "ar": "المغرب وطني"
+     },
+     "c": {
+      "en": "Describe famous places",
+      "fr": "Décrire des lieux célèbres",
+      "es": "Describir lugares famosos",
+      "ar": "وصف أماكن مشهورة"
+     },
+     "x": "The Hassan Tower is in Rabat. The Kasbah of the Udayas is next to the sea. The old medina is between the river and the new town. The museum is opposite the garden. Rabat is the capital of Morocco."
+    },
+    {
+     "e": "👩‍🍳",
+     "t": {
+      "en": "A day at work",
+      "fr": "Une journée au travail",
+      "es": "Un día de trabajo",
+      "ar": "يوم في العمل"
+     },
+     "c": {
+      "en": "Talk about jobs",
+      "fr": "Parler des métiers",
+      "es": "Hablar de profesiones",
+      "ar": "التحدث عن المهن"
+     },
+     "x": "My aunt is a nurse in Tangier. She works at the biggest hospital in the city. Her job is the most important to me. She takes care of sick children. She says that honesty is the best rule at work."
+    },
+    {
+     "e": "👗",
+     "t": {
+      "en": "Story: The new dress",
+      "fr": "Histoire : la nouvelle robe",
+      "es": "Cuento: el vestido nuevo",
+      "ar": "قصة: الفستان الجديد"
+     },
+     "c": {
+      "en": "Understand the order of events in a story",
+      "fr": "Comprendre l'ordre des événements d'une histoire",
+      "es": "Comprender el orden de los sucesos",
+      "ar": "فهم ترتيب أحداث القصة"
+     },
+     "x": "Maya always wore the same old dress. Some girls laughed at her. First, Maya felt sad. Next, Hiba sat next to her. Then, the two girls drew beautiful dresses together. Finally, everyone said sorry to Maya."
+    },
+    {
+     "e": "🏘️",
+     "t": {
+      "en": "This is where I live",
+      "fr": "Voici où j'habite",
+      "es": "Aquí es donde vivo",
+      "ar": "هنا أسكن"
+     },
+     "c": {
+      "en": "Describe places, tell past events",
+      "fr": "Décrire des lieux, raconter au passé",
+      "es": "Describir lugares, contar el pasado",
+      "ar": "وصف الأماكن وحكي أحداث ماضية"
+     },
+     "x": "Last year we lived in a small village in the mountains. We walked to school. This year we moved to Casablanca. I went to a new school and made new friends. I know the city now."
+    },
+    {
+     "e": "♻️",
+     "t": {
+      "en": "Our world, our responsibility",
+      "fr": "Notre monde, notre responsabilité",
+      "es": "Nuestro mundo, nuestra responsabilidad",
+      "ar": "عالمنا مسؤوليتنا"
+     },
+     "c": {
+      "en": "Talk about protecting the environment",
+      "fr": "Parler de la protection de l'environnement",
+      "es": "Hablar de proteger el medio ambiente",
+      "ar": "التحدث عن حماية البيئة"
+     },
+     "x": "Our class wants a green school. We recycle paper because trees are important. We turn off the tap, so we save water. Plastic bags are useful, but they hurt the sea. Every girl and boy can help the earth."
+    },
+    {
+     "e": "📦",
+     "t": {
+      "en": "What's in the package?",
+      "fr": "Qu'y a-t-il dans le colis ?",
+      "es": "¿Qué hay en el paquete?",
+      "ar": "ماذا يوجد في الطرد؟"
+     },
+     "c": {
+      "en": "Talk about shopping and packages",
+      "fr": "Parler des achats et des colis",
+      "es": "Hablar de compras y paquetes",
+      "ar": "التحدث عن التسوق والطرود"
+     },
+     "x": "A package came from Grandma in Taroudant. There are three jars of honey. There is some argan oil and some dates. How many boxes are there? Two small boxes. We wrote her a thank-you card."
+    },
+    {
+     "e": "🎉",
+     "t": {
+      "en": "Let's celebrate",
+      "fr": "Faisons la fête",
+      "es": "¡A celebrar!",
+      "ar": "لنحتفل"
+     },
+     "c": {
+      "en": "Describe celebrations",
+      "fr": "Décrire des fêtes",
+      "es": "Describir celebraciones",
+      "ar": "وصف الاحتفالات"
+     },
+     "x": "We celebrated Eid at Grandpa's house. We wore beautiful new clothes. Grandma made sweet cakes and hot tea. My cousins gave me two gifts. It was a happy, noisy day."
+    },
+    {
+     "e": "🏜️",
+     "t": {
+      "en": "Exploring wonders in Morocco",
+      "fr": "Explorer les merveilles du Maroc",
+      "es": "Explorar las maravillas de Marruecos",
+      "ar": "استكشاف عجائب المغرب"
+     },
+     "c": {
+      "en": "Give advice to visitors",
+      "fr": "Donner des conseils aux visiteurs",
+      "es": "Dar consejos a los visitantes",
+      "ar": "تقديم نصائح للزوار"
+     },
+     "x": "Merzouga has the biggest sand dunes in Morocco. You should wear a hat and drink a lot of water. You shouldn't walk alone at night. You should ride a camel and watch the sunset. Enjoy the stars!"
+    },
+    {
+     "e": "🪁",
+     "t": {
+      "en": "Story: The lost kite",
+      "fr": "Histoire : le cerf-volant perdu",
+      "es": "Cuento: la cometa perdida",
+      "ar": "قصة: الطائرة الورقية الضائعة"
+     },
+     "c": {
+      "en": "Find the problem and the solution",
+      "fr": "Trouver le problème et la solution",
+      "es": "Encontrar el problema y la solución",
+      "ar": "تحديد المشكلة والحل"
+     },
+     "x": "Omar flew his red kite on the beach in Essaouira. The wind was very strong. The kite flew away into a tree. Omar was sad. His friends made a long chain with their hands and got the kite back. Teamwork solved the problem."
+    }
+   ],
+   "5": [
+    {
+     "e": "🫖",
+     "t": {
+      "en": "Food, nature and culture",
+      "fr": "Nourriture, nature et culture",
+      "es": "Comida, naturaleza y cultura",
+      "ar": "الغذاء والطبيعة والثقافة"
+     },
+     "c": {
+      "en": "Talk about food and habits",
+      "fr": "Parler de la nourriture et des habitudes",
+      "es": "Hablar de comida y costumbres",
+      "ar": "التحدث عن الطعام والعادات"
+     },
+     "x": "In Morocco, families usually eat couscous on Friday. We always drink mint tea after lunch. My father sometimes makes msemmen for breakfast. I never waste bread. Food brings our family together."
+    },
+    {
+     "e": "❤️",
+     "t": {
+      "en": "My healthy body",
+      "fr": "Mon corps en bonne santé",
+      "es": "Mi cuerpo sano",
+      "ar": "جسمي السليم"
+     },
+     "c": {
+      "en": "Talk about healthy routines",
+      "fr": "Parler des habitudes saines",
+      "es": "Hablar de rutinas sanas",
+      "ar": "التحدث عن العادات الصحية"
+     },
+     "x": "Your heart is a strong muscle. It pumps blood all day. Eat an apple a day and some vegetables. Is there any sugar in your juice? Drink water and run for an hour. Sleep is important too."
+    },
+    {
+     "e": "🌪️",
+     "t": {
+      "en": "When nature changes",
+      "fr": "Quand la nature change",
+      "es": "Cuando la naturaleza cambia",
+      "ar": "حين تتغير الطبيعة"
+     },
+     "c": {
+      "en": "Tell past events, ask Wh- questions",
+      "fr": "Raconter au passé, poser des questions",
+      "es": "Contar el pasado, hacer preguntas",
+      "ar": "حكي أحداث ماضية وطرح الأسئلة"
+     },
+     "x": "Last winter a big storm hit our town. The wind blew hard and the rain fell all night. The river rose fast. Firefighters helped the families. Did anyone get hurt? No, everyone was safe."
+    },
+    {
+     "e": "🏫",
+     "t": {
+      "en": "My community",
+      "fr": "Ma communauté",
+      "es": "Mi comunidad",
+      "ar": "مجتمعي"
+     },
+     "c": {
+      "en": "Describe places and times in your town",
+      "fr": "Décrire les lieux et les horaires de sa ville",
+      "es": "Describir lugares y horarios",
+      "ar": "وصف أماكن ومواعيد المدينة"
+     },
+     "x": "The old medina of Tangier is full of small streets. The new city has a big train station. The market opens at eight o'clock. On Sunday people walk on the beach. In summer the port is very busy."
+    },
+    {
+     "e": "💧",
+     "t": {
+      "en": "Our world, our resources",
+      "fr": "Notre monde, nos ressources",
+      "es": "Nuestro mundo, nuestros recursos",
+      "ar": "عالمنا، مواردنا"
+     },
+     "c": {
+      "en": "Compare resources, talk about saving them",
+      "fr": "Comparer les ressources, parler de les économiser",
+      "es": "Comparar recursos, hablar de ahorrarlos",
+      "ar": "المقارنة بين الموارد والحديث عن ترشيدها"
+     },
+     "x": "Morocco has big dams and long rivers, but rain is less than before. Water is more precious than gold. We reuse water to clean the floor. Solar energy is cleaner than oil. Let's protect our resources."
+    },
+    {
+     "e": "🌍",
+     "t": {
+      "en": "Story: The talking earth",
+      "fr": "Histoire : la terre qui parle",
+      "es": "Cuento: la tierra que habla",
+      "ar": "قصة: الأرض المتكلّمة"
+     },
+     "c": {
+      "en": "Express feelings about nature",
+      "fr": "Exprimer ses sentiments sur la nature",
+      "es": "Expresar sentimientos sobre la naturaleza",
+      "ar": "التعبير عن المشاعر تجاه الطبيعة"
+     },
+     "x": "Yesterday Lina sat under an old argan tree. The tree spoke to her. It said: « My roots hold the soil. » Now Lina protects the trees every day. She plants a new tree every spring."
+    },
+    {
+     "e": "🎨",
+     "t": {
+      "en": "Hobbies make us shine",
+      "fr": "Les loisirs nous font briller",
+      "es": "Las aficiones nos hacen brillar",
+      "ar": "الهوايات تجعلنا نتألق"
+     },
+     "c": {
+      "en": "Talk about hobbies and abilities",
+      "fr": "Parler de ses loisirs et capacités",
+      "es": "Hablar de aficiones y habilidades",
+      "ar": "التحدث عن الهوايات والقدرات"
+     },
+     "x": "When I was six, I couldn't draw well. Now I can paint beautiful pictures. Painting gives me great enjoyment. My friendship with Salma started in the art club. She can play the guitar."
+    },
+    {
+     "e": "🩺",
+     "t": {
+      "en": "At the doctor's",
+      "fr": "Chez le médecin",
+      "es": "En el médico",
+      "ar": "عند الطبيب"
+     },
+     "c": {
+      "en": "Give health advice and talk about rules",
+      "fr": "Donner des conseils de santé, parler des règles",
+      "es": "Dar consejos de salud, hablar de reglas",
+      "ar": "تقديم نصائح صحية والتحدث عن القواعد"
+     },
+     "x": "Adam has a cough. The doctor says: « You must rest and drink warm water. You have to take this medicine three times a day. You mustn't eat cold ice cream. You don't have to stay in bed all day. »"
+    },
+    {
+     "e": "🧳",
+     "t": {
+      "en": "Suitcase stories",
+      "fr": "Histoires de valise",
+      "es": "Historias de maleta",
+      "ar": "حكايات الحقيبة"
+     },
+     "c": {
+      "en": "Talk about travel plans",
+      "fr": "Parler de projets de voyage",
+      "es": "Hablar de planes de viaje",
+      "ar": "التحدث عن خطط السفر"
+     },
+     "x": "This summer we are going to visit Chefchaouen. We are going to take the train to Tangier first. I am going to pack my camera. My sister isn't going to bring her tablet. We are going to camp in the mountains."
+    },
+    {
+     "e": "🐕",
+     "t": {
+      "en": "Jobs in the animal kingdom",
+      "fr": "Les métiers des animaux",
+      "es": "Trabajos en el reino animal",
+      "ar": "مهن في عالم الحيوان"
+     },
+     "c": {
+      "en": "Describe animal helpers",
+      "fr": "Décrire les animaux qui nous aident",
+      "es": "Describir animales que ayudan",
+      "ar": "وصف الحيوانات المساعِدة"
+     },
+     "x": "Sheepdogs help shepherds every day. Look! The dog is guarding the sheep now. Bees make honey and help the flowers. Donkeys carry heavy bags in the mountains. We should respect animal helpers."
+    },
+    {
+     "e": "🪐",
+     "t": {
+      "en": "Our solar system",
+      "fr": "Notre système solaire",
+      "es": "Nuestro sistema solar",
+      "ar": "نظامنا الشمسي"
+     },
+     "c": {
+      "en": "Compare planets",
+      "fr": "Comparer les planètes",
+      "es": "Comparar los planetas",
+      "ar": "المقارنة بين الكواكب"
+     },
+     "x": "Our solar system has eight planets. Jupiter is the biggest planet. Mercury is the smallest and the closest to the Sun. The Earth is bigger than Mars. At night we see moonlight and starlight from the Sahara."
+    },
+    {
+     "e": "📵",
+     "t": {
+      "en": "Story: Offline but happy",
+      "fr": "Histoire : déconnecté mais heureux",
+      "es": "Cuento: desconectado pero feliz",
+      "ar": "قصة: بلا إنترنت لكن سعيد"
+     },
+     "c": {
+      "en": "Discuss screen time and friendship",
+      "fr": "Parler du temps d'écran et de l'amitié",
+      "es": "Hablar del tiempo de pantalla y la amistad",
+      "ar": "مناقشة وقت الشاشة والصداقة"
+     },
+     "x": "Yesterday Ilyas left his tablet at home. At first he felt bored. Then he rode his bike with his friends. They played football and told funny stories. In the evening he felt happy. A day without screens was great."
+    }
+   ],
+   "6": [
+    {
+     "e": "🕌",
+     "t": {
+      "en": "Amazing places in Morocco",
+      "fr": "Lieux extraordinaires du Maroc",
+      "es": "Lugares asombrosos de Marruecos",
+      "ar": "أماكن مدهشة في المغرب"
+     },
+     "c": {
+      "en": "Describe places and routines",
+      "fr": "Décrire des lieux et des habitudes",
+      "es": "Describir lugares y rutinas",
+      "ar": "وصف الأماكن والعادات"
+     },
+     "x": "Fes is one of the oldest cities in Morocco. Craftsmen in the medina make beautiful pottery and leather bags. My cousin lives there. He starts school at eight and visits the market after class. Does your city have a medina?"
+    },
+    {
+     "e": "🦩",
+     "t": {
+      "en": "Our nature",
+      "fr": "Notre nature",
+      "es": "Nuestra naturaleza",
+      "ar": "طبيعتنا"
+     },
+     "c": {
+      "en": "Describe animals and habitats",
+      "fr": "Décrire les animaux et leurs habitats",
+      "es": "Describir animales y hábitats",
+      "ar": "وصف الحيوانات وأماكن عيشها"
+     },
+     "x": "We are visiting the Merja Zerga lagoon today. Look! Pink flamingos are standing in the water. A stork is building a nest on an old tower. The fishermen are fixing their nets. Nature is full of life."
+    },
+    {
+     "e": "👷",
+     "t": {
+      "en": "Community builders",
+      "fr": "Les bâtisseurs de la communauté",
+      "es": "Constructores de la comunidad",
+      "ar": "بناة المجتمع"
+     },
+     "c": {
+      "en": "Talk about jobs, ability and permission",
+      "fr": "Parler des métiers, capacité et permission",
+      "es": "Hablar de oficios, capacidad y permiso",
+      "ar": "التحدث عن المهن والقدرة والاستئذان"
+     },
+     "x": "Doctors can help sick people. Builders are able to build schools and bridges. Teachers help children read and write. Can I help too? Yes, you can. Every person can build the community."
+    },
+    {
+     "e": "☀️",
+     "t": {
+      "en": "Resources around us",
+      "fr": "Les ressources autour de nous",
+      "es": "Los recursos a nuestro alrededor",
+      "ar": "الموارد من حولنا"
+     },
+     "c": {
+      "en": "Give advice about saving resources",
+      "fr": "Donner des conseils pour économiser les ressources",
+      "es": "Dar consejos para ahorrar recursos",
+      "ar": "تقديم نصائح لترشيد الموارد"
+     },
+     "x": "The sun gives Morocco a lot of energy. The Noor station in Ouarzazate turns sunlight into electricity. At home we should turn off the lights. We must not waste water. You shouldn't leave the TV on."
+    },
+    {
+     "e": "🏺",
+     "t": {
+      "en": "Made in Morocco",
+      "fr": "Fabriqué au Maroc",
+      "es": "Hecho en Marruecos",
+      "ar": "صُنع في المغرب"
+     },
+     "c": {
+      "en": "Talk about products and past visits",
+      "fr": "Parler de produits et de visites passées",
+      "es": "Hablar de productos y visitas",
+      "ar": "التحدث عن المنتوجات والزيارات"
+     },
+     "x": "Last month we visited a zellige workshop in Fes. The craftsmen cut small coloured tiles by hand. They needed a lot of patience. We watched them for an hour. I bought a small tile for my mother."
+    },
+    {
+     "e": "🚰",
+     "t": {
+      "en": "Story: The water savers",
+      "fr": "Histoire : les gardiens de l'eau",
+      "es": "Cuento: los ahorradores de agua",
+      "ar": "قصة: حُماة الماء"
+     },
+     "c": {
+      "en": "Retell a story and its message",
+      "fr": "Raconter une histoire et son message",
+      "es": "Contar un cuento y su mensaje",
+      "ar": "إعادة حكي قصة ورسالتها"
+     },
+     "x": "The school tap was broken and water was running all day. Yousra and her friends saw the problem. They told the headmaster and made posters. A plumber fixed the tap. The children became the water savers of the school."
+    },
+    {
+     "e": "🎭",
+     "t": {
+      "en": "Celebrating creativity",
+      "fr": "Célébrer la créativité",
+      "es": "Celebrar la creatividad",
+      "ar": "الاحتفاء بالإبداع"
+     },
+     "c": {
+      "en": "Talk about art and artists",
+      "fr": "Parler d'art et d'artistes",
+      "es": "Hablar de arte y artistas",
+      "ar": "التحدث عن الفن والفنانين"
+     },
+     "x": "Last Saturday our class visited an art gallery in Rabat. Both paintings and sculptures were on show. You could either draw or take photos. Neither my friend nor I had seen a gallery before. Art makes life more beautiful."
+    },
+    {
+     "e": "⚙️",
+     "t": {
+      "en": "Wonderful inventions",
+      "fr": "Des inventions merveilleuses",
+      "es": "Inventos maravillosos",
+      "ar": "اختراعات رائعة"
+     },
+     "c": {
+      "en": "Describe inventions",
+      "fr": "Décrire des inventions",
+      "es": "Describir inventos",
+      "ar": "وصف الاختراعات"
+     },
+     "x": "Al-Jazari was an inventor who built amazing water clocks. A clock is a machine which tells the time. Today engineers rebuild his machines in museums. My phone is a gadget that I can recharge every night."
+    },
+    {
+     "e": "🏛️",
+     "t": {
+      "en": "Hidden gems of Morocco",
+      "fr": "Les trésors cachés du Maroc",
+      "es": "Joyas ocultas de Marruecos",
+      "ar": "كنوز المغرب الخفية"
+     },
+     "c": {
+      "en": "Talk about heritage and experiences",
+      "fr": "Parler du patrimoine et d'expériences vécues",
+      "es": "Hablar del patrimonio y experiencias",
+      "ar": "التحدث عن التراث والتجارب"
+     },
+     "x": "Have you ever visited Volubilis? It is an old Roman city near Meknes. I have seen its beautiful mosaics. My brother has never been there. Archaeologists have found many treasures there."
+    },
+    {
+     "e": "🚄",
+     "t": {
+      "en": "Morocco on the move",
+      "fr": "Le Maroc en mouvement",
+      "es": "Marruecos en movimiento",
+      "ar": "المغرب في تقدّم"
+     },
+     "c": {
+      "en": "Compare the past and the present",
+      "fr": "Comparer le passé et le présent",
+      "es": "Comparar el pasado y el presente",
+      "ar": "المقارنة بين الماضي والحاضر"
+     },
+     "x": "People used to travel by bus for hours. Now the Al Boraq train goes from Tangier to Casablanca in two hours. My grandfather didn't use to have a phone. Today Morocco has new roads, ports and factories."
+    },
+    {
+     "e": "🚲",
+     "t": {
+      "en": "Safe and smart transportation",
+      "fr": "Des transports sûrs et intelligents",
+      "es": "Transporte seguro e inteligente",
+      "ar": "نقل آمن وذكي"
+     },
+     "c": {
+      "en": "Talk about future transport and safety",
+      "fr": "Parler des transports de demain et de sécurité",
+      "es": "Hablar del transporte futuro y la seguridad",
+      "ar": "التحدث عن نقل المستقبل والسلامة"
+     },
+     "x": "If you take the tram, you will save time. If you wear a helmet, you will be safe on your bike. Electric buses will make the air cleaner. In the future, smart cars will drive carefully."
+    },
+    {
+     "e": "📚",
+     "t": {
+      "en": "Story: The forgotten library",
+      "fr": "Histoire : la bibliothèque oubliée",
+      "es": "Cuento: la biblioteca olvidada",
+      "ar": "قصة: المكتبة المنسية"
+     },
+     "c": {
+      "en": "Retell events, discuss the moral",
+      "fr": "Raconter les événements, discuter la morale",
+      "es": "Contar los sucesos, comentar la moraleja",
+      "ar": "إعادة حكي الأحداث ومناقشة العبرة"
+     },
+     "x": "Rania was reading in the old library when the lights went out. While she was looking for a torch, she found an old book. The book told the story of Fatima al-Fihri. Rania shared it with her class. Reading is a treasure."
+    }
+   ]
+  }
+ },
+ "spanokids": {
+  "kind": "years",
+  "years": {
+   "1": [
+    {
+     "e": "👋",
+     "t": {
+      "en": "Hello!",
+      "fr": "Bonjour !",
+      "es": "¡Hola!",
+      "ar": "مرحبا!"
+     },
+     "c": {
+      "en": "Greet and say your name",
+      "fr": "Saluer et dire son nom",
+      "es": "Saludar y decir tu nombre",
+      "ar": "التحية وذكر الاسم"
+     },
+     "x": "¡Hola! Me llamo Sara. Tengo seis años. Este es mi amigo Adam. Buenos días, maestra."
+    },
+    {
+     "e": "👨‍👩‍👧",
+     "t": {
+      "en": "My family",
+      "fr": "Ma famille",
+      "es": "Mi familia",
+      "ar": "عائلتي"
+     },
+     "c": {
+      "en": "Talk about your family",
+      "fr": "Parler de sa famille",
+      "es": "Hablar de tu familia",
+      "ar": "التحدث عن العائلة"
+     },
+     "x": "Esta es mi familia. Mi padre se llama Omar. Mi madre se llama Lina. Tengo un hermano y dos hermanas."
+    },
+    {
+     "e": "🧸",
+     "t": {
+      "en": "Colours and toys",
+      "fr": "Couleurs et jouets",
+      "es": "Colores y juguetes",
+      "ar": "الألوان والألعاب"
+     },
+     "c": {
+      "en": "Name colours and toys",
+      "fr": "Nommer les couleurs et les jouets",
+      "es": "Nombrar colores y juguetes",
+      "ar": "تسمية الألوان والألعاب"
+     },
+     "x": "Tengo una pelota roja. Mi coche es azul. Mi muñeca es muy bonita. Me gusta jugar con mi amigo."
+    },
+    {
+     "e": "🐱",
+     "t": {
+      "en": "Animals",
+      "fr": "Les animaux",
+      "es": "Los animales",
+      "ar": "الحيوانات"
+     },
+     "c": {
+      "en": "Say which animals you like",
+      "fr": "Dire quels animaux on aime",
+      "es": "Decir qué animales te gustan",
+      "ar": "التعبير عن الحيوانات المفضلة"
+     },
+     "x": "Vamos a la granja de mi abuelo. Hay una vaca grande y un caballo negro. El gato duerme y el perro corre."
+    },
+    {
+     "e": "🍎",
+     "t": {
+      "en": "Food",
+      "fr": "La nourriture",
+      "es": "La comida",
+      "ar": "الطعام"
+     },
+     "c": {
+      "en": "Say what you like to eat",
+      "fr": "Dire ce qu'on aime manger",
+      "es": "Decir qué te gusta comer",
+      "ar": "التعبير عما تحب أكله"
+     },
+     "x": "Por la mañana tengo hambre. Como pan con miel y una manzana. Bebo leche. ¡Qué rico!"
+    },
+    {
+     "e": "👕",
+     "t": {
+      "en": "My body and clothes",
+      "fr": "Mon corps et mes vêtements",
+      "es": "Mi cuerpo y mi ropa",
+      "ar": "جسمي وملابسي"
+     },
+     "c": {
+      "en": "Name body parts and clothes",
+      "fr": "Nommer le corps et les vêtements",
+      "es": "Nombrar el cuerpo y la ropa",
+      "ar": "تسمية أعضاء الجسم والملابس"
+     },
+     "x": "Hoy hace frío. Me pongo un abrigo y un gorro. Tengo las manos frías. Mi madre me da unos guantes."
+    }
+   ],
+   "2": [
+    {
+     "e": "🏫",
+     "t": {
+      "en": "My school day",
+      "fr": "Ma journée à l'école",
+      "es": "Mi día en la escuela",
+      "ar": "يومي في المدرسة"
+     },
+     "c": {
+      "en": "Talk about school and time",
+      "fr": "Parler de l'école et de l'heure",
+      "es": "Hablar de la escuela y la hora",
+      "ar": "التحدث عن المدرسة والوقت"
+     },
+     "x": "Voy a la escuela a las ocho. En mi mochila hay un libro, un cuaderno y un lápiz. A las diez jugamos en el patio. Me gusta mucho la clase de música."
+    },
+    {
+     "e": "🏠",
+     "t": {
+      "en": "My home",
+      "fr": "Ma maison",
+      "es": "Mi casa",
+      "ar": "بيتي"
+     },
+     "c": {
+      "en": "Describe your home",
+      "fr": "Décrire sa maison",
+      "es": "Describir tu casa",
+      "ar": "وصف البيت"
+     },
+     "x": "Mi casa es pequeña pero bonita. Tiene una cocina, un salón y dos dormitorios. Mi habitación tiene una cama y una mesa. Por la noche cenamos juntos en la cocina."
+    },
+    {
+     "e": "🌦️",
+     "t": {
+      "en": "Days and weather",
+      "fr": "Les jours et le temps",
+      "es": "Los días y el tiempo",
+      "ar": "الأيام والطقس"
+     },
+     "c": {
+      "en": "Talk about the week and the weather",
+      "fr": "Parler de la semaine et du temps",
+      "es": "Hablar de la semana y el tiempo",
+      "ar": "التحدث عن الأسبوع والطقس"
+     },
+     "x": "Hoy es sábado y hace sol. Vamos al parque con mis primos. El domingo llueve, así que nos quedamos en casa y leemos un cuento."
+    },
+    {
+     "e": "🏙️",
+     "t": {
+      "en": "In the city",
+      "fr": "En ville",
+      "es": "En la ciudad",
+      "ar": "في المدينة"
+     },
+     "c": {
+      "en": "Ask the way and name transport",
+      "fr": "Demander son chemin",
+      "es": "Preguntar el camino",
+      "ar": "السؤال عن الطريق"
+     },
+     "x": "Estoy en la ciudad con mi tío. Tomamos el autobús hasta la plaza. Mi tío pregunta: ¿Dónde está el museo? Un señor responde: Siga recto y gire a la derecha."
+    },
+    {
+     "e": "🛒",
+     "t": {
+      "en": "Going shopping",
+      "fr": "Faire les courses",
+      "es": "De compras",
+      "ar": "التسوق"
+     },
+     "c": {
+      "en": "Buy something and ask the price",
+      "fr": "Acheter et demander le prix",
+      "es": "Comprar y preguntar el precio",
+      "ar": "الشراء والسؤال عن الثمن"
+     },
+     "x": "Mi madre necesita tomates y huevos. Voy a la tienda con mi hermano. Pregunto: ¿Cuánto cuestan los tomates? El vendedor dice: Cuatro. Pago y digo gracias."
+    },
+    {
+     "e": "⚽",
+     "t": {
+      "en": "Sports and hobbies",
+      "fr": "Sports et loisirs",
+      "es": "Deportes y aficiones",
+      "ar": "الرياضة والهوايات"
+     },
+     "c": {
+      "en": "Say what you like to do",
+      "fr": "Dire ce qu'on aime faire",
+      "es": "Decir qué te gusta hacer",
+      "ar": "التعبير عما تحب فعله"
+     },
+     "x": "Me llamo Karim. Juego al fútbol todos los miércoles. Mi hermana prefiere nadar. Los sábados dibujamos juntos porque nos gusta mucho el arte."
+    }
+   ],
+   "3": [
+    {
+     "e": "⏰",
+     "t": {
+      "en": "My daily routine",
+      "fr": "Ma journée",
+      "es": "Mi rutina diaria",
+      "ar": "يومياتي"
+     },
+     "c": {
+      "en": "Describe your day",
+      "fr": "Raconter sa journée",
+      "es": "Contar tu día",
+      "ar": "وصف اليوم"
+     },
+     "x": "Nora se levanta a las siete. Se lava la cara, desayuna y sale de casa. Después de la escuela hace los deberes y ayuda a su madre. Por la noche lee un libro y se acuesta a las nueve."
+    },
+    {
+     "e": "🩺",
+     "t": {
+      "en": "Health",
+      "fr": "La santé",
+      "es": "La salud",
+      "ar": "الصحة"
+     },
+     "c": {
+      "en": "Say how you feel and give advice",
+      "fr": "Dire comment on se sent",
+      "es": "Decir cómo te sientes",
+      "ar": "التعبير عن الحالة الصحية"
+     },
+     "x": "Ayer Samir no fue a la escuela porque le dolía la garganta. Fue al médico con su padre. El médico dijo: Tienes que descansar y beber mucha agua. Hoy Samir se siente mejor."
+    },
+    {
+     "e": "🍂",
+     "t": {
+      "en": "Seasons and nature",
+      "fr": "Les saisons et la nature",
+      "es": "Las estaciones y la naturaleza",
+      "ar": "الفصول والطبيعة"
+     },
+     "c": {
+      "en": "Compare the seasons",
+      "fr": "Comparer les saisons",
+      "es": "Comparar las estaciones",
+      "ar": "المقارنة بين الفصول"
+     },
+     "x": "Mi estación favorita es la primavera. Hace menos calor que en verano y hay flores por todas partes. En invierno hace más frío y nieva en las montañas. En otoño las hojas caen de los árboles."
+    },
+    {
+     "e": "✈️",
+     "t": {
+      "en": "Travelling",
+      "fr": "Les voyages",
+      "es": "Los viajes",
+      "ar": "السفر"
+     },
+     "c": {
+      "en": "Talk about a trip",
+      "fr": "Raconter un voyage",
+      "es": "Contar un viaje",
+      "ar": "الحديث عن رحلة"
+     },
+     "x": "El verano pasado viajé en avión con mis padres. En el aeropuerto enseñamos los pasaportes y esperamos una hora. El viaje fue largo, pero vi las nubes desde la ventana. Fue un día muy divertido."
+    },
+    {
+     "e": "👩‍🚒",
+     "t": {
+      "en": "Jobs and feelings",
+      "fr": "Métiers et émotions",
+      "es": "Profesiones y emociones",
+      "ar": "المهن والمشاعر"
+     },
+     "c": {
+      "en": "Say what you want to be",
+      "fr": "Dire ce que tu veux devenir",
+      "es": "Decir qué quieres ser",
+      "ar": "التعبير عما تريد أن تصبح"
+     },
+     "x": "La maestra pregunta: ¿Qué quieres ser? Yusef quiere ser médico porque le gusta ayudar a la gente. Maya quiere ser piloto porque le encantan los aviones. Todos están contentos de hablar de su futuro."
+    },
+    {
+     "e": "🌍",
+     "t": {
+      "en": "Our planet",
+      "fr": "Notre planète",
+      "es": "Nuestro planeta",
+      "ar": "كوكبنا"
+     },
+     "c": {
+      "en": "Say how to protect nature",
+      "fr": "Dire comment protéger la nature",
+      "es": "Decir cómo proteger la naturaleza",
+      "ar": "التعبير عن حماية الطبيعة"
+     },
+     "x": "El sábado los alumnos limpiaron la playa. Recogieron botellas y bolsas de plástico porque son malas para los peces. Después plantaron árboles en la escuela. Debemos cuidar nuestro planeta."
+    }
+   ]
+  }
+ },
+ "germokids": {
+  "kind": "years",
+  "years": {
+   "1": [
+    {
+     "e": "👋",
+     "t": {
+      "en": "Hello!",
+      "fr": "Bonjour !",
+      "es": "¡Hola!",
+      "ar": "مرحبا!"
+     },
+     "c": {
+      "en": "Greet and say your name",
+      "fr": "Saluer et dire son nom",
+      "es": "Saludar y decir tu nombre",
+      "ar": "التحية وذكر الاسم"
+     },
+     "x": "Hallo! Ich heiße Sara. Ich bin sechs Jahre alt. Das ist mein Freund Adam. Guten Morgen, Frau Lehrerin."
+    },
+    {
+     "e": "👨‍👩‍👧",
+     "t": {
+      "en": "My family",
+      "fr": "Ma famille",
+      "es": "Mi familia",
+      "ar": "عائلتي"
+     },
+     "c": {
+      "en": "Talk about your family",
+      "fr": "Parler de sa famille",
+      "es": "Hablar de tu familia",
+      "ar": "التحدث عن العائلة"
+     },
+     "x": "Das ist meine Familie. Mein Vater heißt Omar. Meine Mutter heißt Lina. Ich habe einen Bruder und zwei Schwestern."
+    },
+    {
+     "e": "🧸",
+     "t": {
+      "en": "Colours and toys",
+      "fr": "Couleurs et jouets",
+      "es": "Colores y juguetes",
+      "ar": "الألوان والألعاب"
+     },
+     "c": {
+      "en": "Name colours and toys",
+      "fr": "Nommer les couleurs et les jouets",
+      "es": "Nombrar colores y juguetes",
+      "ar": "تسمية الألوان والألعاب"
+     },
+     "x": "Ich habe einen roten Ball. Mein Auto ist blau. Meine Puppe ist sehr schön. Ich spiele gern mit meinem Freund."
+    },
+    {
+     "e": "🐱",
+     "t": {
+      "en": "Animals",
+      "fr": "Les animaux",
+      "es": "Los animales",
+      "ar": "الحيوانات"
+     },
+     "c": {
+      "en": "Say which animals you like",
+      "fr": "Dire quels animaux on aime",
+      "es": "Decir qué animales te gustan",
+      "ar": "التعبير عن الحيوانات المفضلة"
+     },
+     "x": "Wir fahren zum Bauernhof von meinem Opa. Dort gibt es eine große Kuh und ein schwarzes Pferd. Die Katze schläft und der Hund rennt."
+    },
+    {
+     "e": "🍎",
+     "t": {
+      "en": "Food",
+      "fr": "La nourriture",
+      "es": "La comida",
+      "ar": "الطعام"
+     },
+     "c": {
+      "en": "Say what you like to eat",
+      "fr": "Dire ce qu'on aime manger",
+      "es": "Decir qué te gusta comer",
+      "ar": "التعبير عما تحب أكله"
+     },
+     "x": "Am Morgen habe ich Hunger. Ich esse Brot mit Honig und einen Apfel. Ich trinke Milch. Das schmeckt gut!"
+    },
+    {
+     "e": "👕",
+     "t": {
+      "en": "My body and clothes",
+      "fr": "Mon corps et mes vêtements",
+      "es": "Mi cuerpo y mi ropa",
+      "ar": "جسمي وملابسي"
+     },
+     "c": {
+      "en": "Name body parts and clothes",
+      "fr": "Nommer le corps et les vêtements",
+      "es": "Nombrar el cuerpo y la ropa",
+      "ar": "تسمية أعضاء الجسم والملابس"
+     },
+     "x": "Heute ist es kalt. Ich ziehe einen Mantel und eine Mütze an. Meine Hände sind kalt. Meine Mutter gibt mir Handschuhe."
+    }
+   ],
+   "2": [
+    {
+     "e": "🏫",
+     "t": {
+      "en": "My school day",
+      "fr": "Ma journée à l'école",
+      "es": "Mi día en la escuela",
+      "ar": "يومي في المدرسة"
+     },
+     "c": {
+      "en": "Talk about school and time",
+      "fr": "Parler de l'école et de l'heure",
+      "es": "Hablar de la escuela y la hora",
+      "ar": "التحدث عن المدرسة والوقت"
+     },
+     "x": "Ich gehe um acht Uhr zur Schule. In meinem Rucksack sind ein Buch, ein Heft und ein Bleistift. Um zehn Uhr spielen wir auf dem Schulhof. Ich mag Musik sehr gern."
+    },
+    {
+     "e": "🏠",
+     "t": {
+      "en": "My home",
+      "fr": "Ma maison",
+      "es": "Mi casa",
+      "ar": "بيتي"
+     },
+     "c": {
+      "en": "Describe your home",
+      "fr": "Décrire sa maison",
+      "es": "Describir tu casa",
+      "ar": "وصف البيت"
+     },
+     "x": "Mein Haus ist klein, aber schön. Es hat eine Küche, ein Wohnzimmer und zwei Schlafzimmer. In meinem Zimmer sind ein Bett und ein Tisch. Am Abend essen wir zusammen in der Küche."
+    },
+    {
+     "e": "🌦️",
+     "t": {
+      "en": "Days and weather",
+      "fr": "Les jours et le temps",
+      "es": "Los días y el tiempo",
+      "ar": "الأيام والطقس"
+     },
+     "c": {
+      "en": "Talk about the week and the weather",
+      "fr": "Parler de la semaine et du temps",
+      "es": "Hablar de la semana y el tiempo",
+      "ar": "التحدث عن الأسبوع والطقس"
+     },
+     "x": "Heute ist Samstag und die Sonne scheint. Wir gehen mit meinen Cousins in den Park. Am Sonntag regnet es, also bleiben wir zu Hause und lesen eine Geschichte."
+    },
+    {
+     "e": "🏙️",
+     "t": {
+      "en": "In the city",
+      "fr": "En ville",
+      "es": "En la ciudad",
+      "ar": "في المدينة"
+     },
+     "c": {
+      "en": "Ask the way and name transport",
+      "fr": "Demander son chemin",
+      "es": "Preguntar el camino",
+      "ar": "السؤال عن الطريق"
+     },
+     "x": "Ich bin mit meinem Onkel in der Stadt. Wir fahren mit dem Bus zum Platz. Mein Onkel fragt: Wo ist das Museum? Ein Mann antwortet: Gehen Sie geradeaus und dann rechts."
+    },
+    {
+     "e": "🛒",
+     "t": {
+      "en": "Going shopping",
+      "fr": "Faire les courses",
+      "es": "De compras",
+      "ar": "التسوق"
+     },
+     "c": {
+      "en": "Buy something and ask the price",
+      "fr": "Acheter et demander le prix",
+      "es": "Comprar y preguntar el precio",
+      "ar": "الشراء والسؤال عن الثمن"
+     },
+     "x": "Meine Mutter braucht Tomaten und Eier. Ich gehe mit meinem Bruder in den Laden. Ich frage: Was kosten die Tomaten? Der Verkäufer sagt: Vier. Ich bezahle und sage danke."
+    },
+    {
+     "e": "⚽",
+     "t": {
+      "en": "Sports and hobbies",
+      "fr": "Sports et loisirs",
+      "es": "Deportes y aficiones",
+      "ar": "الرياضة والهوايات"
+     },
+     "c": {
+      "en": "Say what you like to do",
+      "fr": "Dire ce qu'on aime faire",
+      "es": "Decir qué te gusta hacer",
+      "ar": "التعبير عما تحب فعله"
+     },
+     "x": "Ich heiße Karim. Ich spiele jeden Mittwoch Fußball. Meine Schwester schwimmt lieber. Am Samstag malen wir zusammen, denn wir mögen Kunst sehr."
+    }
+   ],
+   "3": [
+    {
+     "e": "⏰",
+     "t": {
+      "en": "My daily routine",
+      "fr": "Ma journée",
+      "es": "Mi rutina diaria",
+      "ar": "يومياتي"
+     },
+     "c": {
+      "en": "Describe your day",
+      "fr": "Raconter sa journée",
+      "es": "Contar tu día",
+      "ar": "وصف اليوم"
+     },
+     "x": "Nora steht um sieben Uhr auf. Sie wäscht sich das Gesicht, frühstückt und geht aus dem Haus. Nach der Schule macht sie ihre Hausaufgaben und hilft ihrer Mutter. Am Abend liest sie ein Buch und geht um neun Uhr ins Bett."
+    },
+    {
+     "e": "🩺",
+     "t": {
+      "en": "Health",
+      "fr": "La santé",
+      "es": "La salud",
+      "ar": "الصحة"
+     },
+     "c": {
+      "en": "Say how you feel and give advice",
+      "fr": "Dire comment on se sent",
+      "es": "Decir cómo te sientes",
+      "ar": "التعبير عن الحالة الصحية"
+     },
+     "x": "Gestern ging Samir nicht zur Schule, denn sein Hals tat weh. Er ging mit seinem Vater zum Arzt. Der Arzt sagte: Du musst dich ausruhen und viel Wasser trinken. Heute geht es Samir besser."
+    },
+    {
+     "e": "🍂",
+     "t": {
+      "en": "Seasons and nature",
+      "fr": "Les saisons et la nature",
+      "es": "Las estaciones y la naturaleza",
+      "ar": "الفصول والطبيعة"
+     },
+     "c": {
+      "en": "Compare the seasons",
+      "fr": "Comparer les saisons",
+      "es": "Comparar las estaciones",
+      "ar": "المقارنة بين الفصول"
+     },
+     "x": "Meine Lieblingsjahreszeit ist der Frühling. Es ist nicht so heiß wie im Sommer und überall gibt es Blumen. Im Winter ist es kälter und in den Bergen schneit es. Im Herbst fallen die Blätter von den Bäumen."
+    },
+    {
+     "e": "✈️",
+     "t": {
+      "en": "Travelling",
+      "fr": "Les voyages",
+      "es": "Los viajes",
+      "ar": "السفر"
+     },
+     "c": {
+      "en": "Talk about a trip",
+      "fr": "Raconter un voyage",
+      "es": "Contar un viaje",
+      "ar": "الحديث عن رحلة"
+     },
+     "x": "Letzten Sommer bin ich mit meinen Eltern geflogen. Am Flughafen zeigten wir die Pässe und warteten eine Stunde. Die Reise war lang, aber ich sah die Wolken aus dem Fenster. Es war ein sehr lustiger Tag."
+    },
+    {
+     "e": "👩‍🚒",
+     "t": {
+      "en": "Jobs and feelings",
+      "fr": "Métiers et émotions",
+      "es": "Profesiones y emociones",
+      "ar": "المهن والمشاعر"
+     },
+     "c": {
+      "en": "Say what you want to be",
+      "fr": "Dire ce que tu veux devenir",
+      "es": "Decir qué quieres ser",
+      "ar": "التعبير عما تريد أن تصبح"
+     },
+     "x": "Die Lehrerin fragt: Was möchtest du werden? Yusef möchte Arzt werden, denn er hilft gern Menschen. Maya möchte Pilotin werden, denn sie liebt Flugzeuge. Alle sprechen fröhlich über ihre Zukunft."
+    },
+    {
+     "e": "🌍",
+     "t": {
+      "en": "Our planet",
+      "fr": "Notre planète",
+      "es": "Nuestro planeta",
+      "ar": "كوكبنا"
+     },
+     "c": {
+      "en": "Say how to protect nature",
+      "fr": "Dire comment protéger la nature",
+      "es": "Decir cómo proteger la naturaleza",
+      "ar": "التعبير عن حماية الطبيعة"
+     },
+     "x": "Am Samstag haben die Schüler den Strand sauber gemacht. Sie sammelten Flaschen und Plastiktüten, denn sie sind schlecht für die Fische. Danach pflanzten sie Bäume in der Schule. Wir müssen unseren Planeten schützen."
+    }
+   ]
+  }
+ },
+ "chinokids": {
+  "kind": "years",
+  "years": {
+   "1": [
+    {
+     "e": "👋",
+     "t": {
+      "en": "Hello!",
+      "fr": "Bonjour !",
+      "es": "¡Hola!",
+      "ar": "مرحبا!"
+     },
+     "c": {
+      "en": "Greet and say your name",
+      "fr": "Saluer et dire son nom",
+      "es": "Saludar y decir tu nombre",
+      "ar": "التحية وذكر الاسم"
+     },
+     "x": "你好！ 我 叫 莎拉。 我 六 岁。 这 是 我的 朋友 亚当。 老师 早上 好！"
+    },
+    {
+     "e": "👨‍👩‍👧",
+     "t": {
+      "en": "My family",
+      "fr": "Ma famille",
+      "es": "Mi familia",
+      "ar": "عائلتي"
+     },
+     "c": {
+      "en": "Talk about your family",
+      "fr": "Parler de sa famille",
+      "es": "Hablar de tu familia",
+      "ar": "التحدث عن العائلة"
+     },
+     "x": "这 是 我的 家。 我 爸爸 叫 奥马尔。 我 妈妈 叫 丽娜。 我 有 一个 哥哥 和 两个 妹妹。"
+    },
+    {
+     "e": "🧸",
+     "t": {
+      "en": "Colours and toys",
+      "fr": "Couleurs et jouets",
+      "es": "Colores y juguetes",
+      "ar": "الألوان والألعاب"
+     },
+     "c": {
+      "en": "Name colours and toys",
+      "fr": "Nommer les couleurs et les jouets",
+      "es": "Nombrar colores y juguetes",
+      "ar": "تسمية الألوان والألعاب"
+     },
+     "x": "我 有 一个 红色 的 球。 我的 汽车 是 蓝色 的。 我的 娃娃 很 漂亮。 我 喜欢 和 朋友 玩。"
+    },
+    {
+     "e": "🐱",
+     "t": {
+      "en": "Animals",
+      "fr": "Les animaux",
+      "es": "Los animales",
+      "ar": "الحيوانات"
+     },
+     "c": {
+      "en": "Say which animals you like",
+      "fr": "Dire quels animaux on aime",
+      "es": "Decir qué animales te gustan",
+      "ar": "التعبير عن الحيوانات المفضلة"
+     },
+     "x": "我们 去 爷爷 的 农场。 那里 有 一头 大 牛 和 一匹 黑 马。 猫 在 睡觉， 狗 在 跑。"
+    },
+    {
+     "e": "🍎",
+     "t": {
+      "en": "Food",
+      "fr": "La nourriture",
+      "es": "La comida",
+      "ar": "الطعام"
+     },
+     "c": {
+      "en": "Say what you like to eat",
+      "fr": "Dire ce qu'on aime manger",
+      "es": "Decir qué te gusta comer",
+      "ar": "التعبير عما تحب أكله"
+     },
+     "x": "早上 我 饿 了。 我 吃 面包 和 一个 苹果。 我 喝 牛奶。 真 好吃！"
+    },
+    {
+     "e": "👕",
+     "t": {
+      "en": "My body and clothes",
+      "fr": "Mon corps et mes vêtements",
+      "es": "Mi cuerpo y mi ropa",
+      "ar": "جسمي وملابسي"
+     },
+     "c": {
+      "en": "Name body parts and clothes",
+      "fr": "Nommer le corps et les vêtements",
+      "es": "Nombrar el cuerpo y la ropa",
+      "ar": "تسمية أعضاء الجسم والملابس"
+     },
+     "x": "今天 很 冷。 我 穿 大衣， 戴 帽子。 我的 手 很 冷。 妈妈 给 我 手套。"
+    }
+   ],
+   "2": [
+    {
+     "e": "🏫",
+     "t": {
+      "en": "My school day",
+      "fr": "Ma journée à l'école",
+      "es": "Mi día en la escuela",
+      "ar": "يومي في المدرسة"
+     },
+     "c": {
+      "en": "Talk about school and time",
+      "fr": "Parler de l'école et de l'heure",
+      "es": "Hablar de la escuela y la hora",
+      "ar": "التحدث عن المدرسة والوقت"
+     },
+     "x": "我 八点 去 学校。 我的 书包 里 有 书、 本子 和 铅笔。 十点 我们 在 操场 玩。 我 很 喜欢 音乐 课。"
+    },
+    {
+     "e": "🏠",
+     "t": {
+      "en": "My home",
+      "fr": "Ma maison",
+      "es": "Mi casa",
+      "ar": "بيتي"
+     },
+     "c": {
+      "en": "Describe your home",
+      "fr": "Décrire sa maison",
+      "es": "Describir tu casa",
+      "ar": "وصف البيت"
+     },
+     "x": "我 家 很 小， 但是 很 漂亮。 有 一个 厨房、 一个 客厅 和 两个 卧室。 我的 房间 里 有 一张 床 和 一张 桌子。 晚上 我们 一起 在 厨房 吃饭。"
+    },
+    {
+     "e": "🌦️",
+     "t": {
+      "en": "Days and weather",
+      "fr": "Les jours et le temps",
+      "es": "Los días y el tiempo",
+      "ar": "الأيام والطقس"
+     },
+     "c": {
+      "en": "Talk about the week and the weather",
+      "fr": "Parler de la semaine et du temps",
+      "es": "Hablar de la semana y el tiempo",
+      "ar": "التحدث عن الأسبوع والطقس"
+     },
+     "x": "今天 是 星期六， 天气 很 好。 我们 和 表哥 去 公园。 星期天 下雨， 我们 在 家 看 故事书。"
+    },
+    {
+     "e": "🏙️",
+     "t": {
+      "en": "In the city",
+      "fr": "En ville",
+      "es": "En la ciudad",
+      "ar": "في المدينة"
+     },
+     "c": {
+      "en": "Ask the way and name transport",
+      "fr": "Demander son chemin",
+      "es": "Preguntar el camino",
+      "ar": "السؤال عن الطريق"
+     },
+     "x": "我 和 叔叔 在 城市 里。 我们 坐 公共汽车 去 广场。 叔叔 问： 博物馆 在 哪儿？ 一位 先生 说： 一直 走， 然后 右转。"
+    },
+    {
+     "e": "🛒",
+     "t": {
+      "en": "Going shopping",
+      "fr": "Faire les courses",
+      "es": "De compras",
+      "ar": "التسوق"
+     },
+     "c": {
+      "en": "Buy something and ask the price",
+      "fr": "Acheter et demander le prix",
+      "es": "Comprar y preguntar el precio",
+      "ar": "الشراء والسؤال عن الثمن"
+     },
+     "x": "妈妈 要 西红柿 和 鸡蛋。 我 和 哥哥 去 商店。 我 问： 西红柿 多少 钱？ 售货员 说： 四 块。 我 付 钱， 说 谢谢。"
+    },
+    {
+     "e": "⚽",
+     "t": {
+      "en": "Sports and hobbies",
+      "fr": "Sports et loisirs",
+      "es": "Deportes y aficiones",
+      "ar": "الرياضة والهوايات"
+     },
+     "c": {
+      "en": "Say what you like to do",
+      "fr": "Dire ce qu'on aime faire",
+      "es": "Decir qué te gusta hacer",
+      "ar": "التعبير عما تحب فعله"
+     },
+     "x": "我 叫 卡里姆。 我 每个 星期三 踢 足球。 我 妹妹 喜欢 游泳。 星期六 我们 一起 画画， 因为 我们 喜欢 美术。"
+    }
+   ],
+   "3": [
+    {
+     "e": "⏰",
+     "t": {
+      "en": "My daily routine",
+      "fr": "Ma journée",
+      "es": "Mi rutina diaria",
+      "ar": "يومياتي"
+     },
+     "c": {
+      "en": "Describe your day",
+      "fr": "Raconter sa journée",
+      "es": "Contar tu día",
+      "ar": "وصف اليوم"
+     },
+     "x": "诺拉 七点 起床。 她 洗脸， 吃 早饭， 然后 出门。 放学 以后， 她 写 作业， 帮助 妈妈。 晚上 她 看书， 九点 睡觉。"
+    },
+    {
+     "e": "🩺",
+     "t": {
+      "en": "Health",
+      "fr": "La santé",
+      "es": "La salud",
+      "ar": "الصحة"
+     },
+     "c": {
+      "en": "Say how you feel and give advice",
+      "fr": "Dire comment on se sent",
+      "es": "Decir cómo te sientes",
+      "ar": "التعبير عن الحالة الصحية"
+     },
+     "x": "昨天 萨米尔 没有 去 学校， 因为 他 嗓子 疼。 他 和 爸爸 去 看 医生。 医生 说： 你 要 休息， 多 喝 水。 今天 萨米尔 好 多 了。"
+    },
+    {
+     "e": "🍂",
+     "t": {
+      "en": "Seasons and nature",
+      "fr": "Les saisons et la nature",
+      "es": "Las estaciones y la naturaleza",
+      "ar": "الفصول والطبيعة"
+     },
+     "c": {
+      "en": "Compare the seasons",
+      "fr": "Comparer les saisons",
+      "es": "Comparar las estaciones",
+      "ar": "المقارنة بين الفصول"
+     },
+     "x": "我 最 喜欢 春天。 春天 没有 夏天 热， 到处 都 有 花。 冬天 比较 冷， 山上 下雪。 秋天 树叶 从 树上 掉 下来。"
+    },
+    {
+     "e": "✈️",
+     "t": {
+      "en": "Travelling",
+      "fr": "Les voyages",
+      "es": "Los viajes",
+      "ar": "السفر"
+     },
+     "c": {
+      "en": "Talk about a trip",
+      "fr": "Raconter un voyage",
+      "es": "Contar un viaje",
+      "ar": "الحديث عن رحلة"
+     },
+     "x": "去年 夏天 我 和 爸爸 妈妈 坐 飞机 旅行。 在 机场 我们 出示 护照， 等了 一个 小时。 路 很 长， 我 从 窗户 看到 了 云。 那 天 很 有趣。"
+    },
+    {
+     "e": "👩‍🚒",
+     "t": {
+      "en": "Jobs and feelings",
+      "fr": "Métiers et émotions",
+      "es": "Profesiones y emociones",
+      "ar": "المهن والمشاعر"
+     },
+     "c": {
+      "en": "Say what you want to be",
+      "fr": "Dire ce que tu veux devenir",
+      "es": "Decir qué quieres ser",
+      "ar": "التعبير عما تريد أن تصبح"
+     },
+     "x": "老师 问： 你 想 做 什么？ 优素福 想 当 医生， 因为 他 喜欢 帮助 别人。 玛雅 想 当 飞行员， 因为 她 喜欢 飞机。 大家 都 很 高兴。"
+    },
+    {
+     "e": "🌍",
+     "t": {
+      "en": "Our planet",
+      "fr": "Notre planète",
+      "es": "Nuestro planeta",
+      "ar": "كوكبنا"
+     },
+     "c": {
+      "en": "Say how to protect nature",
+      "fr": "Dire comment protéger la nature",
+      "es": "Decir cómo proteger la naturaleza",
+      "ar": "التعبير عن حماية الطبيعة"
+     },
+     "x": "星期六 学生们 打扫 了 海滩。 他们 捡 瓶子 和 塑料袋， 因为 这些 东西 对 鱼 不好。 后来 他们 在 学校 种 了 树。 我们 要 保护 地球。"
+    }
+   ]
+  }
+ },
+ "scienkids": {
+  "kind": "topics",
+  "topics": [
+   {
+    "e": "🪐",
+    "t": {
+     "en": "Space",
+     "fr": "L'Espace",
+     "es": "El Espacio",
+     "ar": "الفضاء"
+    }
+   },
+   {
+    "e": "🐘",
+    "t": {
+     "en": "Animals",
+     "fr": "Les Animaux",
+     "es": "Los Animales",
+     "ar": "الحيوانات"
+    }
+   },
+   {
+    "e": "🌿",
+    "t": {
+     "en": "Plants",
+     "fr": "Les Plantes",
+     "es": "Las Plantas",
+     "ar": "النباتات"
+    }
+   },
+   {
+    "e": "💧",
+    "t": {
+     "en": "Water",
+     "fr": "L'Eau",
+     "es": "El Agua",
+     "ar": "الماء"
+    }
+   },
+   {
+    "e": "⚡",
+    "t": {
+     "en": "Physics",
+     "fr": "La Physique",
+     "es": "La Física",
+     "ar": "الفيزياء"
+    }
+   },
+   {
+    "e": "🧪",
+    "t": {
+     "en": "Chemistry",
+     "fr": "La Chimie",
+     "es": "La Química",
+     "ar": "الكيمياء"
+    }
+   },
+   {
+    "e": "🌍",
+    "t": {
+     "en": "Earth",
+     "fr": "La Terre",
+     "es": "La Tierra",
+     "ar": "الأرض"
+    }
+   },
+   {
+    "e": "👤",
+    "t": {
+     "en": "Human Body",
+     "fr": "Le Corps Humain",
+     "es": "El Cuerpo Humano",
+     "ar": "جسم الإنسان"
+    }
+   },
+   {
+    "e": "👂",
+    "t": {
+     "en": "The Five Senses",
+     "fr": "Les Cinq Sens",
+     "es": "Los Cinco Sentidos",
+     "ar": "الحواس الخمس"
+    }
+   },
+   {
+    "e": "🦖",
+    "t": {
+     "en": "Dinosaurs",
+     "fr": "Les Dinosaures",
+     "es": "Los Dinosaurios",
+     "ar": "الديناصورات"
+    }
+   },
+   {
+    "e": "⚡",
+    "t": {
+     "en": "Electricity",
+     "fr": "L’électricité",
+     "es": "La electricidad",
+     "ar": "الكهرباء"
+    }
+   },
+   {
+    "e": "🌦️",
+    "t": {
+     "en": "Weather",
+     "fr": "La météo",
+     "es": "El clima",
+     "ar": "الطقس"
+    }
+   },
+   {
+    "e": "♻️",
+    "t": {
+     "en": "Environment",
+     "fr": "L’environnement",
+     "es": "El medio ambiente",
+     "ar": "البيئة"
+    }
+   },
+   {
+    "e": "🥗",
+    "t": {
+     "en": "Health & food",
+     "fr": "Santé et nutrition",
+     "es": "Salud y alimentación",
+     "ar": "الصحة والتغذية"
+    }
+   }
+  ]
+ },
+ "codokids": {
+  "kind": "topics",
+  "topics": [
+   {
+    "e": "💻",
+    "t": {
+     "en": "Computers",
+     "fr": "Les Ordinateurs",
+     "es": "Las Computadoras",
+     "ar": "الحواسيب"
+    }
+   },
+   {
+    "e": "📜",
+    "t": {
+     "en": "Algorithms",
+     "fr": "Les Algorithmes",
+     "es": "Los Algoritmos",
+     "ar": "الخوارزميات"
+    }
+   },
+   {
+    "e": "🔁",
+    "t": {
+     "en": "Loops",
+     "fr": "Les Boucles",
+     "es": "Los Bucles",
+     "ar": "الحلقات"
+    }
+   },
+   {
+    "e": "🐞",
+    "t": {
+     "en": "Bugs & Fixing",
+     "fr": "Bugs & Réparation",
+     "es": "Errores y Arreglos",
+     "ar": "الأخطاء وإصلاحها"
+    }
+   },
+   {
+    "e": "🌐",
+    "t": {
+     "en": "Internet & Safety",
+     "fr": "Internet & Sécurité",
+     "es": "Internet y Seguridad",
+     "ar": "الإنترنت والأمان"
+    }
+   },
+   {
+    "e": "🔢",
+    "t": {
+     "en": "Data & Secret Codes",
+     "fr": "Données & Codes Secrets",
+     "es": "Datos y Códigos Secretos",
+     "ar": "البيانات والشيفرات السرية"
+    }
+   },
+   {
+    "e": "🤖",
+    "t": {
+     "en": "Robots & Smart Machines",
+     "fr": "Robots & Machines Intelligentes",
+     "es": "Robots y Máquinas Inteligentes",
+     "ar": "الروبوتات والآلات الذكية"
+    }
+   },
+   {
+    "e": "🎮",
+    "t": {
+     "en": "How Games are Made",
+     "fr": "Comment on Fait les Jeux",
+     "es": "Cómo se Hacen los Juegos",
+     "ar": "كيف تُصنع الألعاب"
+    }
+   },
+   {
+    "e": "🔐",
+    "t": {
+     "en": "Secret Codes",
+     "fr": "Les Codes Secrets",
+     "es": "Códigos Secretos",
+     "ar": "الشفرات السرية"
+    }
+   },
+   {
+    "e": "🧠",
+    "t": {
+     "en": "Artificial intelligence",
+     "fr": "L’intelligence artificielle",
+     "es": "La inteligencia artificial",
+     "ar": "الذكاء الاصطناعي"
+    }
+   },
+   {
+    "e": "🛡️",
+    "t": {
+     "en": "Online safety",
+     "fr": "La sécurité en ligne",
+     "es": "Seguridad en internet",
+     "ar": "الأمان على الإنترنت"
+    }
+   },
+   {
+    "e": "📱",
+    "t": {
+     "en": "Apps and design",
+     "fr": "Applis et design",
+     "es": "Apps y diseño",
+     "ar": "التطبيقات والتصميم"
+    }
+   },
+   {
+    "e": "🎨",
+    "t": {
+     "en": "Pixels and pictures",
+     "fr": "Pixels et images",
+     "es": "Píxeles e imágenes",
+     "ar": "البكسل والصور"
+    }
+   }
+  ]
+ },
+ "geokids": {
+  "kind": "topics",
+  "topics": [
+   {
+    "e": "🌍",
+    "t": {
+     "en": "Continents",
+     "fr": "Les Continents",
+     "es": "Los Continentes",
+     "ar": "القارات"
+    }
+   },
+   {
+    "e": "🚩",
+    "t": {
+     "en": "Countries & Flags",
+     "fr": "Pays & Drapeaux",
+     "es": "Países y Banderas",
+     "ar": "الدول والأعلام"
+    }
+   },
+   {
+    "e": "🗼",
+    "t": {
+     "en": "Landmarks",
+     "fr": "Les Monuments",
+     "es": "Los Monumentos",
+     "ar": "المعالم"
+    }
+   },
+   {
+    "e": "🧭",
+    "t": {
+     "en": "Maps & Compass",
+     "fr": "Cartes & Boussole",
+     "es": "Mapas y Brújula",
+     "ar": "الخرائط والبوصلة"
+    }
+   },
+   {
+    "e": "🏔️",
+    "t": {
+     "en": "Nature",
+     "fr": "La Nature",
+     "es": "La Naturaleza",
+     "ar": "الطبيعة"
+    }
+   },
+   {
+    "e": "🌊",
+    "t": {
+     "en": "Oceans & Seas",
+     "fr": "Océans & Mers",
+     "es": "Océanos y Mares",
+     "ar": "المحيطات والبحار"
+    }
+   },
+   {
+    "e": "⛅",
+    "t": {
+     "en": "Weather & Seasons",
+     "fr": "Météo & Saisons",
+     "es": "Clima y Estaciones",
+     "ar": "الطقس والفصول"
+    }
+   },
+   {
+    "e": "✈️",
+    "t": {
+     "en": "Transport & Travel",
+     "fr": "Transports & Voyages",
+     "es": "Transporte y Viajes",
+     "ar": "النقل والسفر"
+    }
+   },
+   {
+    "e": "🗺️",
+    "t": {
+     "en": "World Cultures",
+     "fr": "Cultures du Monde",
+     "es": "Culturas del Mundo",
+     "ar": "ثقافات العالم"
+    }
+   },
+   {
+    "e": "🌋",
+    "t": {
+     "en": "Volcanoes and mountains",
+     "fr": "Volcans et montagnes",
+     "es": "Volcanes y montañas",
+     "ar": "البراكين والجبال"
+    }
+   },
+   {
+    "e": "🏜️",
+    "t": {
+     "en": "Deserts",
+     "fr": "Les déserts",
+     "es": "Los desiertos",
+     "ar": "الصحاري"
+    }
+   },
+   {
+    "e": "🏞️",
+    "t": {
+     "en": "Rivers and lakes",
+     "fr": "Fleuves et lacs",
+     "es": "Ríos y lagos",
+     "ar": "الأنهار والبحيرات"
+    }
+   },
+   {
+    "e": "🌐",
+    "t": {
+     "en": "Earth, our planet",
+     "fr": "La Terre, notre planète",
+     "es": "La Tierra, nuestro planeta",
+     "ar": "الأرض كوكبنا"
+    }
+   }
+  ]
+ },
+ "mathokids": {
+  "kind": "years",
+  "years": {
+   "0": [
+    {
+     "e": "🍎",
+     "t": {
+      "en": "Counting to 10",
+      "fr": "Compter jusqu’à 10",
+      "es": "Contar hasta 10",
+      "ar": "العدّ إلى 10"
+     }
+    },
+    {
+     "e": "🔺",
+     "t": {
+      "en": "Shapes",
+      "fr": "Les formes",
+      "es": "Las figuras",
+      "ar": "الأشكال"
+     }
+    },
+    {
+     "e": "🎨",
+     "t": {
+      "en": "Colours",
+      "fr": "Les couleurs",
+      "es": "Los colores",
+      "ar": "الألوان"
+     }
+    },
+    {
+     "e": "🔁",
+     "t": {
+      "en": "Patterns",
+      "fr": "Les suites",
+      "es": "Las series",
+      "ar": "الأنماط"
+     }
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Heavy or light",
+      "fr": "Lourd ou léger",
+      "es": "Pesado o ligero",
+      "ar": "ثقيل أم خفيف"
+     }
+    }
+   ],
+   "1": [
+    {
+     "e": "🎈",
+     "t": {
+      "en": "Numbers to 20",
+      "fr": "Les nombres jusqu’à 20",
+      "es": "Los números hasta 20",
+      "ar": "الأعداد إلى 20"
+     }
+    },
+    {
+     "e": "➕",
+     "t": {
+      "en": "Addition",
+      "fr": "L’addition",
+      "es": "La suma",
+      "ar": "الجمع"
+     }
+    },
+    {
+     "e": "➖",
+     "t": {
+      "en": "Subtraction",
+      "fr": "La soustraction",
+      "es": "La resta",
+      "ar": "الطرح"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Word problems",
+      "fr": "Résoudre des problèmes",
+      "es": "Resolver problemas",
+      "ar": "حل المسائل"
+     }
+    },
+    {
+     "e": "📦",
+     "t": {
+      "en": "Position in space",
+      "fr": "Se repérer dans l’espace",
+      "es": "Posición en el espacio",
+      "ar": "التموضع في المكان"
+     }
+    },
+    {
+     "e": "🔷",
+     "t": {
+      "en": "Shapes",
+      "fr": "Les formes",
+      "es": "Las figuras",
+      "ar": "الأشكال"
+     }
+    },
+    {
+     "e": "✏️",
+     "t": {
+      "en": "Comparing lengths",
+      "fr": "Comparer des longueurs",
+      "es": "Comparar longitudes",
+      "ar": "مقارنة الأطوال"
+     }
+    },
+    {
+     "e": "🕐",
+     "t": {
+      "en": "Telling the time",
+      "fr": "Lire l’heure",
+      "es": "Leer la hora",
+      "ar": "قراءة الساعة"
+     }
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Masses and the balance",
+      "fr": "Les masses et la balance",
+      "es": "Las masas y la balanza",
+      "ar": "الكتل والميزان"
+     }
+    },
+    {
+     "e": "📊",
+     "t": {
+      "en": "Tables and charts",
+      "fr": "Tableaux et diagrammes",
+      "es": "Tablas y gráficos",
+      "ar": "الجداول والمخططات"
+     }
+    }
+   ],
+   "2": [
+    {
+     "e": "🔢",
+     "t": {
+      "en": "Numbers",
+      "fr": "Les nombres",
+      "es": "Los números",
+      "ar": "الأعداد"
+     }
+    },
+    {
+     "e": "➕",
+     "t": {
+      "en": "Addition",
+      "fr": "L’addition",
+      "es": "La suma",
+      "ar": "الجمع"
+     }
+    },
+    {
+     "e": "➖",
+     "t": {
+      "en": "Subtraction",
+      "fr": "La soustraction",
+      "es": "La resta",
+      "ar": "الطرح"
+     }
+    },
+    {
+     "e": "✖️",
+     "t": {
+      "en": "Multiplication",
+      "fr": "La multiplication",
+      "es": "La multiplicación",
+      "ar": "الضرب"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Word problems",
+      "fr": "Résoudre des problèmes",
+      "es": "Resolver problemas",
+      "ar": "حل المسائل"
+     }
+    },
+    {
+     "e": "🔷",
+     "t": {
+      "en": "Shapes",
+      "fr": "Les formes",
+      "es": "Las figuras",
+      "ar": "الأشكال"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Geometry tools",
+      "fr": "Les outils de géométrie",
+      "es": "Instrumentos de geometría",
+      "ar": "الأدوات الهندسية"
+     }
+    },
+    {
+     "e": "🕐",
+     "t": {
+      "en": "Telling the time",
+      "fr": "Lire l’heure",
+      "es": "Leer la hora",
+      "ar": "قراءة الساعة"
+     }
+    },
+    {
+     "e": "💰",
+     "t": {
+      "en": "Money",
+      "fr": "La monnaie",
+      "es": "El dinero",
+      "ar": "النقود"
+     }
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Masses and the balance",
+      "fr": "Les masses et la balance",
+      "es": "Las masas y la balanza",
+      "ar": "الكتل والميزان"
+     }
+    },
+    {
+     "e": "🧪",
+     "t": {
+      "en": "Capacities",
+      "fr": "Les contenances",
+      "es": "Las capacidades",
+      "ar": "السعات"
+     }
+    },
+    {
+     "e": "📊",
+     "t": {
+      "en": "Tables and charts",
+      "fr": "Tableaux et diagrammes",
+      "es": "Tablas y gráficos",
+      "ar": "الجداول والمخططات"
+     }
+    }
+   ],
+   "3": [
+    {
+     "e": "🔢",
+     "t": {
+      "en": "Numbers",
+      "fr": "Les nombres",
+      "es": "Los números",
+      "ar": "الأعداد"
+     }
+    },
+    {
+     "e": "➕",
+     "t": {
+      "en": "Addition",
+      "fr": "L’addition",
+      "es": "La suma",
+      "ar": "الجمع"
+     }
+    },
+    {
+     "e": "➖",
+     "t": {
+      "en": "Subtraction",
+      "fr": "La soustraction",
+      "es": "La resta",
+      "ar": "الطرح"
+     }
+    },
+    {
+     "e": "✖️",
+     "t": {
+      "en": "Multiplication",
+      "fr": "La multiplication",
+      "es": "La multiplicación",
+      "ar": "الضرب"
+     }
+    },
+    {
+     "e": "➗",
+     "t": {
+      "en": "Division",
+      "fr": "La division",
+      "es": "La división",
+      "ar": "القسمة"
+     }
+    },
+    {
+     "e": "🍕",
+     "t": {
+      "en": "Fractions",
+      "fr": "Les fractions",
+      "es": "Las fracciones",
+      "ar": "الكسور"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Word problems",
+      "fr": "Résoudre des problèmes",
+      "es": "Resolver problemas",
+      "ar": "حل المسائل"
+     }
+    },
+    {
+     "e": "🔷",
+     "t": {
+      "en": "Shapes",
+      "fr": "Les formes",
+      "es": "Las figuras",
+      "ar": "الأشكال"
+     }
+    },
+    {
+     "e": "🚶",
+     "t": {
+      "en": "Perimeter",
+      "fr": "Le périmètre",
+      "es": "El perímetro",
+      "ar": "المحيط"
+     }
+    },
+    {
+     "e": "📐",
+     "t": {
+      "en": "Angles",
+      "fr": "Les angles",
+      "es": "Los ángulos",
+      "ar": "الزوايا"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Parallel and perpendicular lines",
+      "fr": "Droites parallèles et perpendiculaires",
+      "es": "Rectas paralelas y perpendiculares",
+      "ar": "المستقيمات المتوازية والمتعامدة"
+     }
+    },
+    {
+     "e": "🧊",
+     "t": {
+      "en": "Solids and volume",
+      "fr": "Solides et volume",
+      "es": "Sólidos y volumen",
+      "ar": "المجسمات والحجم"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Geometry tools",
+      "fr": "Les outils de géométrie",
+      "es": "Instrumentos de geometría",
+      "ar": "الأدوات الهندسية"
+     }
+    },
+    {
+     "e": "🕐",
+     "t": {
+      "en": "Telling the time",
+      "fr": "Lire l’heure",
+      "es": "Leer la hora",
+      "ar": "قراءة الساعة"
+     }
+    },
+    {
+     "e": "💰",
+     "t": {
+      "en": "Money",
+      "fr": "La monnaie",
+      "es": "El dinero",
+      "ar": "النقود"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Converting units",
+      "fr": "Conversions d’unités",
+      "es": "Conversión de unidades",
+      "ar": "تحويل الوحدات"
+     }
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Masses and the balance",
+      "fr": "Les masses et la balance",
+      "es": "Las masas y la balanza",
+      "ar": "الكتل والميزان"
+     }
+    },
+    {
+     "e": "🧪",
+     "t": {
+      "en": "Capacities",
+      "fr": "Les contenances",
+      "es": "Las capacidades",
+      "ar": "السعات"
+     }
+    },
+    {
+     "e": "📊",
+     "t": {
+      "en": "Tables and charts",
+      "fr": "Tableaux et diagrammes",
+      "es": "Tablas y gráficos",
+      "ar": "الجداول والمخططات"
+     }
+    }
+   ],
+   "4": [
+    {
+     "e": "🔢",
+     "t": {
+      "en": "Numbers",
+      "fr": "Les nombres",
+      "es": "Los números",
+      "ar": "الأعداد"
+     }
+    },
+    {
+     "e": "➕",
+     "t": {
+      "en": "Addition",
+      "fr": "L’addition",
+      "es": "La suma",
+      "ar": "الجمع"
+     }
+    },
+    {
+     "e": "➖",
+     "t": {
+      "en": "Subtraction",
+      "fr": "La soustraction",
+      "es": "La resta",
+      "ar": "الطرح"
+     }
+    },
+    {
+     "e": "✖️",
+     "t": {
+      "en": "Multiplication",
+      "fr": "La multiplication",
+      "es": "La multiplicación",
+      "ar": "الضرب"
+     }
+    },
+    {
+     "e": "➗",
+     "t": {
+      "en": "Division",
+      "fr": "La division",
+      "es": "La división",
+      "ar": "القسمة"
+     }
+    },
+    {
+     "e": "🍕",
+     "t": {
+      "en": "Fractions",
+      "fr": "Les fractions",
+      "es": "Las fracciones",
+      "ar": "الكسور"
+     }
+    },
+    {
+     "e": "🔟",
+     "t": {
+      "en": "Decimals",
+      "fr": "Les nombres décimaux",
+      "es": "Los decimales",
+      "ar": "الأعداد العشرية"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Multiples and divisors",
+      "fr": "Multiples et diviseurs",
+      "es": "Múltiplos y divisores",
+      "ar": "المضاعفات والقواسم"
+     }
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Proportionality",
+      "fr": "La proportionnalité",
+      "es": "La proporcionalidad",
+      "ar": "التناسبية"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Word problems",
+      "fr": "Résoudre des problèmes",
+      "es": "Resolver problemas",
+      "ar": "حل المسائل"
+     }
+    },
+    {
+     "e": "🚶",
+     "t": {
+      "en": "Perimeter",
+      "fr": "Le périmètre",
+      "es": "El perímetro",
+      "ar": "المحيط"
+     }
+    },
+    {
+     "e": "🟦",
+     "t": {
+      "en": "Area",
+      "fr": "L’aire",
+      "es": "El área",
+      "ar": "المساحة"
+     }
+    },
+    {
+     "e": "📐",
+     "t": {
+      "en": "Angles",
+      "fr": "Les angles",
+      "es": "Los ángulos",
+      "ar": "الزوايا"
+     }
+    },
+    {
+     "e": "🪞",
+     "t": {
+      "en": "Axial symmetry",
+      "fr": "La symétrie axiale",
+      "es": "La simetría axial",
+      "ar": "التماثل المحوري"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Parallel and perpendicular lines",
+      "fr": "Droites parallèles et perpendiculaires",
+      "es": "Rectas paralelas y perpendiculares",
+      "ar": "المستقيمات المتوازية والمتعامدة"
+     }
+    },
+    {
+     "e": "🔺",
+     "t": {
+      "en": "Triangles and quadrilaterals",
+      "fr": "Triangles et quadrilatères",
+      "es": "Triángulos y cuadriláteros",
+      "ar": "المثلثات والرباعيات"
+     }
+    },
+    {
+     "e": "🔍",
+     "t": {
+      "en": "Enlarging and reducing",
+      "fr": "Agrandir et réduire",
+      "es": "Ampliar y reducir",
+      "ar": "التكبير والتصغير"
+     }
+    },
+    {
+     "e": "🧊",
+     "t": {
+      "en": "Solids and volume",
+      "fr": "Solides et volume",
+      "es": "Sólidos y volumen",
+      "ar": "المجسمات والحجم"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Geometry tools",
+      "fr": "Les outils de géométrie",
+      "es": "Instrumentos de geometría",
+      "ar": "الأدوات الهندسية"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Converting units",
+      "fr": "Conversions d’unités",
+      "es": "Conversión de unidades",
+      "ar": "تحويل الوحدات"
+     }
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Masses and the balance",
+      "fr": "Les masses et la balance",
+      "es": "Las masas y la balanza",
+      "ar": "الكتل والميزان"
+     }
+    },
+    {
+     "e": "🧪",
+     "t": {
+      "en": "Capacities",
+      "fr": "Les contenances",
+      "es": "Las capacidades",
+      "ar": "السعات"
+     }
+    },
+    {
+     "e": "🌡️",
+     "t": {
+      "en": "Temperature",
+      "fr": "La température",
+      "es": "La temperatura",
+      "ar": "درجة الحرارة"
+     }
+    },
+    {
+     "e": "📊",
+     "t": {
+      "en": "Tables and charts",
+      "fr": "Tableaux et diagrammes",
+      "es": "Tablas y gráficos",
+      "ar": "الجداول والمخططات"
+     }
+    }
+   ],
+   "5": [
+    {
+     "e": "🔢",
+     "t": {
+      "en": "Numbers",
+      "fr": "Les nombres",
+      "es": "Los números",
+      "ar": "الأعداد"
+     }
+    },
+    {
+     "e": "➕",
+     "t": {
+      "en": "Addition",
+      "fr": "L’addition",
+      "es": "La suma",
+      "ar": "الجمع"
+     }
+    },
+    {
+     "e": "➖",
+     "t": {
+      "en": "Subtraction",
+      "fr": "La soustraction",
+      "es": "La resta",
+      "ar": "الطرح"
+     }
+    },
+    {
+     "e": "✖️",
+     "t": {
+      "en": "Multiplication",
+      "fr": "La multiplication",
+      "es": "La multiplicación",
+      "ar": "الضرب"
+     }
+    },
+    {
+     "e": "➗",
+     "t": {
+      "en": "Division",
+      "fr": "La division",
+      "es": "La división",
+      "ar": "القسمة"
+     }
+    },
+    {
+     "e": "🍕",
+     "t": {
+      "en": "Fractions",
+      "fr": "Les fractions",
+      "es": "Las fracciones",
+      "ar": "الكسور"
+     }
+    },
+    {
+     "e": "🔟",
+     "t": {
+      "en": "Decimals",
+      "fr": "Les nombres décimaux",
+      "es": "Los decimales",
+      "ar": "الأعداد العشرية"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Multiples and divisors",
+      "fr": "Multiples et diviseurs",
+      "es": "Múltiplos y divisores",
+      "ar": "المضاعفات والقواسم"
+     }
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Proportionality",
+      "fr": "La proportionnalité",
+      "es": "La proporcionalidad",
+      "ar": "التناسبية"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Word problems",
+      "fr": "Résoudre des problèmes",
+      "es": "Resolver problemas",
+      "ar": "حل المسائل"
+     }
+    },
+    {
+     "e": "🚶",
+     "t": {
+      "en": "Perimeter",
+      "fr": "Le périmètre",
+      "es": "El perímetro",
+      "ar": "المحيط"
+     }
+    },
+    {
+     "e": "🟦",
+     "t": {
+      "en": "Area",
+      "fr": "L’aire",
+      "es": "El área",
+      "ar": "المساحة"
+     }
+    },
+    {
+     "e": "📐",
+     "t": {
+      "en": "Angles",
+      "fr": "Les angles",
+      "es": "Los ángulos",
+      "ar": "الزوايا"
+     }
+    },
+    {
+     "e": "🪞",
+     "t": {
+      "en": "Axial symmetry",
+      "fr": "La symétrie axiale",
+      "es": "La simetría axial",
+      "ar": "التماثل المحوري"
+     }
+    },
+    {
+     "e": "🔺",
+     "t": {
+      "en": "Triangles and quadrilaterals",
+      "fr": "Triangles et quadrilatères",
+      "es": "Triángulos y cuadriláteros",
+      "ar": "المثلثات والرباعيات"
+     }
+    },
+    {
+     "e": "🔍",
+     "t": {
+      "en": "Enlarging and reducing",
+      "fr": "Agrandir et réduire",
+      "es": "Ampliar y reducir",
+      "ar": "التكبير والتصغير"
+     }
+    },
+    {
+     "e": "📦",
+     "t": {
+      "en": "Prisms and the cylinder",
+      "fr": "Prismes et cylindre",
+      "es": "Prismas y cilindro",
+      "ar": "الموشورات والأسطوانة"
+     }
+    },
+    {
+     "e": "🧊",
+     "t": {
+      "en": "Solids and volume",
+      "fr": "Solides et volume",
+      "es": "Sólidos y volumen",
+      "ar": "المجسمات والحجم"
+     }
+    },
+    {
+     "e": "⭕",
+     "t": {
+      "en": "Circle and disc",
+      "fr": "Cercle et disque",
+      "es": "Círculo y disco",
+      "ar": "الدائرة والقرص"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Geometry tools",
+      "fr": "Les outils de géométrie",
+      "es": "Instrumentos de geometría",
+      "ar": "الأدوات الهندسية"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Converting units",
+      "fr": "Conversions d’unités",
+      "es": "Conversión de unidades",
+      "ar": "تحويل الوحدات"
+     }
+    },
+    {
+     "e": "🧪",
+     "t": {
+      "en": "Capacities",
+      "fr": "Les contenances",
+      "es": "Las capacidades",
+      "ar": "السعات"
+     }
+    },
+    {
+     "e": "🌡️",
+     "t": {
+      "en": "Temperature",
+      "fr": "La température",
+      "es": "La temperatura",
+      "ar": "درجة الحرارة"
+     }
+    },
+    {
+     "e": "📊",
+     "t": {
+      "en": "Tables and charts",
+      "fr": "Tableaux et diagrammes",
+      "es": "Tablas y gráficos",
+      "ar": "الجداول والمخططات"
+     }
+    }
+   ],
+   "6": [
+    {
+     "e": "🔢",
+     "t": {
+      "en": "Numbers",
+      "fr": "Les nombres",
+      "es": "Los números",
+      "ar": "الأعداد"
+     }
+    },
+    {
+     "e": "➕",
+     "t": {
+      "en": "Addition",
+      "fr": "L’addition",
+      "es": "La suma",
+      "ar": "الجمع"
+     }
+    },
+    {
+     "e": "➖",
+     "t": {
+      "en": "Subtraction",
+      "fr": "La soustraction",
+      "es": "La resta",
+      "ar": "الطرح"
+     }
+    },
+    {
+     "e": "✖️",
+     "t": {
+      "en": "Multiplication",
+      "fr": "La multiplication",
+      "es": "La multiplicación",
+      "ar": "الضرب"
+     }
+    },
+    {
+     "e": "➗",
+     "t": {
+      "en": "Division",
+      "fr": "La division",
+      "es": "La división",
+      "ar": "القسمة"
+     }
+    },
+    {
+     "e": "🧮",
+     "t": {
+      "en": "Brackets and mixed calculations",
+      "fr": "Parenthèses et calculs mélangés",
+      "es": "Paréntesis y cálculos mixtos",
+      "ar": "الأقواس والكتابات المختلطة"
+     }
+    },
+    {
+     "e": "🍕",
+     "t": {
+      "en": "Fractions",
+      "fr": "Les fractions",
+      "es": "Las fracciones",
+      "ar": "الكسور"
+     }
+    },
+    {
+     "e": "🔟",
+     "t": {
+      "en": "Decimals",
+      "fr": "Les nombres décimaux",
+      "es": "Los decimales",
+      "ar": "الأعداد العشرية"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Multiples and divisors",
+      "fr": "Multiples et diviseurs",
+      "es": "Múltiplos y divisores",
+      "ar": "المضاعفات والقواسم"
+     }
+    },
+    {
+     "e": "⚖️",
+     "t": {
+      "en": "Proportionality",
+      "fr": "La proportionnalité",
+      "es": "La proporcionalidad",
+      "ar": "التناسبية"
+     }
+    },
+    {
+     "e": "🧩",
+     "t": {
+      "en": "Word problems",
+      "fr": "Résoudre des problèmes",
+      "es": "Resolver problemas",
+      "ar": "حل المسائل"
+     }
+    },
+    {
+     "e": "🚶",
+     "t": {
+      "en": "Perimeter",
+      "fr": "Le périmètre",
+      "es": "El perímetro",
+      "ar": "المحيط"
+     }
+    },
+    {
+     "e": "🟦",
+     "t": {
+      "en": "Area",
+      "fr": "L’aire",
+      "es": "El área",
+      "ar": "المساحة"
+     }
+    },
+    {
+     "e": "📐",
+     "t": {
+      "en": "Angles",
+      "fr": "Les angles",
+      "es": "Los ángulos",
+      "ar": "الزوايا"
+     }
+    },
+    {
+     "e": "🪞",
+     "t": {
+      "en": "Axial symmetry",
+      "fr": "La symétrie axiale",
+      "es": "La simetría axial",
+      "ar": "التماثل المحوري"
+     }
+    },
+    {
+     "e": "🔺",
+     "t": {
+      "en": "Triangles and quadrilaterals",
+      "fr": "Triangles et quadrilatères",
+      "es": "Triángulos y cuadriláteros",
+      "ar": "المثلثات والرباعيات"
+     }
+    },
+    {
+     "e": "📦",
+     "t": {
+      "en": "Prisms and the cylinder",
+      "fr": "Prismes et cylindre",
+      "es": "Prismas y cilindro",
+      "ar": "الموشورات والأسطوانة"
+     }
+    },
+    {
+     "e": "🧊",
+     "t": {
+      "en": "Solids and volume",
+      "fr": "Solides et volume",
+      "es": "Sólidos y volumen",
+      "ar": "المجسمات والحجم"
+     }
+    },
+    {
+     "e": "⭕",
+     "t": {
+      "en": "Circle and disc",
+      "fr": "Cercle et disque",
+      "es": "Círculo y disco",
+      "ar": "الدائرة والقرص"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Geometry tools",
+      "fr": "Les outils de géométrie",
+      "es": "Instrumentos de geometría",
+      "ar": "الأدوات الهندسية"
+     }
+    },
+    {
+     "e": "📏",
+     "t": {
+      "en": "Converting units",
+      "fr": "Conversions d’unités",
+      "es": "Conversión de unidades",
+      "ar": "تحويل الوحدات"
+     }
+    },
+    {
+     "e": "📊",
+     "t": {
+      "en": "Tables and charts",
+      "fr": "Tableaux et diagrammes",
+      "es": "Tablas y gráficos",
+      "ar": "الجداول والمخططات"
+     }
+    }
+   ]
+  }
+ }
+}

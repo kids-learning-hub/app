@@ -21,6 +21,67 @@ const WEB = {
 };
 
 const SEO = require('./seo-meta.js');
+/* App-specific sections (Dec 2026): what makes each app different + its real programme,
+   read from the app sources by tools/extract-app-programmes.js (apps-programmes.json).    */
+const DEEP_APPS = require('./apps-deep.js');
+const PROGS = require('./apps-programmes.json');
+const DEEP_T = {
+  en: { units: 'units', diff: n => `What makes ${n} different`, years: 'The programme, year by year', levels: 'The programme, level by level', topics: n => `All the topics in ${n}`,
+        y: g => g == 0 ? 'Preschool' : `Year ${g}`, l: g => `Level ${g}` },
+  fr: { units: 'unités', diff: n => `Ce qui rend ${n} différent`, years: 'Le programme, année par année', levels: 'Le programme, niveau par niveau', topics: n => `Tous les sujets de ${n}`,
+        y: g => g == 0 ? 'Maternelle' : `${g}${g == 1 ? 're' : 'e'} année`, l: g => `Niveau ${g}` },
+  es: { units: 'unidades', diff: n => `Qué hace diferente a ${n}`, years: 'El programa, curso a curso', levels: 'El programa, nivel a nivel', topics: n => `Todos los temas de ${n}`,
+        y: g => g == 0 ? 'Infantil' : `${g}.º curso`, l: g => `Nivel ${g}` },
+  ar: { units: 'وحدات', diff: n => `ما الذي يميّز ${n}`, years: 'البرنامج سنة بسنة', levels: 'البرنامج مستوى بمستوى', topics: n => `كل مواضيع ${n}`,
+        y: g => g == 0 ? 'التعليم الأولي' : `السنة ${g}`, l: g => `المستوى ${g}` },
+};
+const LEVEL_APPS = new Set(['spanokids', 'germokids', 'chinokids']);
+/* language of each app's sample texts (null = maths: topics only, no sample) */
+const TARGET_LANG = { francokids: 'fr', arabikids: 'ar', englokids: 'en', spanokids: 'es', germokids: 'de', chinokids: 'zh' };
+/* first one or two sentences of a unit text; Chinese words are stored space-separated in the app */
+function sampleOf(x, tl) {
+  let t = tl === 'zh' ? x.replace(/\s+/g, '') : x;
+  const parts = t.match(/[^.!?。！？]+[.!?。！？]+/g) || [t];
+  let out = parts[0];
+  if (parts[1] && (out + parts[1]).length <= (tl === 'zh' ? 40 : 110)) out += (tl === 'zh' ? '' : ' ') + parts[1].trim();
+  return out.trim();
+}
+function deepHtml(app, lang) {
+  const d = DEEP_APPS[app.slug], p = PROGS[app.slug], T = DEEP_T[lang];
+  let out = '';
+  if (d) out += `
+    <h2>${esc(T.diff(app.name))}</h2>
+    <ul>
+${d.items[lang].map(([t, x]) => `      <li><strong>${esc(t)}.</strong> ${esc(x)}</li>`).join('\n')}
+    </ul>
+`;
+  if (p && p.kind === 'years') {
+    const lv = LEVEL_APPS.has(app.slug), tl = TARGET_LANG[app.slug];
+    const keys = Object.keys(p.years).sort((a, b) => a - b);
+    out += `
+    <h2>${esc(lv ? T.levels : T.years)}</h2>
+${keys.map((g, k) => {
+  const units = p.years[g];
+  const rows = units.map(u => {
+    const goal = u.c ? ` — ${esc(u.c[lang] || u.c.en)}` : '';
+    const sample = u.x && tl ? ` <q lang="${tl}"${tl === 'ar' ? ' dir="rtl"' : ''}>${esc(sampleOf(u.x, tl))}</q>` : '';
+    return `        <li><strong>${esc(`${u.e} ${u.t[lang] || u.t.en}`)}</strong>${goal}${sample}</li>`;
+  }).join('\n');
+  return `    <details class="prog-year"${k === 0 ? ' open' : ''}><summary>${esc(lv ? T.l(g) : T.y(g))} · ${units.length} ${esc(T.units)}</summary>
+      <ul>
+${rows}
+      </ul>
+    </details>`;
+}).join('\n')}
+`;
+  } else if (p && p.kind === 'topics') {
+    out += `
+    <h2>${esc(T.topics(app.name))}</h2>
+    <p>${p.topics.map(u => esc(`${u.e} ${u.t[lang] || u.t.en}`)).join(' · ')}</p>
+`;
+  }
+  return out;
+}
 const fs = require('fs');
 const path = require('path');
 
@@ -387,7 +448,7 @@ for (const app of APPS) {
         { '@type': 'ListItem', position: 2, name: L.apps, item: urlOf('', lang) },
         { '@type': 'ListItem', position: 3, name: app.name, item: self }] },
       { '@context': 'https://schema.org', '@type': 'FAQPage', inLanguage: lang,
-        mainEntity: app.faq[lang].map(([q, a]) => (
+        mainEntity: [...app.faq[lang], ...(DEEP_APPS[app.slug] ? DEEP_APPS[app.slug].faq[lang] : [])].map(([q, a]) => (
           { '@type': 'Question', name: q,
             acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ];
@@ -399,7 +460,9 @@ for (const app of APPS) {
         <div class="feat-i" aria-hidden="true">${f.i}</div>
         <div><h3>${esc(f.t[lang])}</h3><p>${esc(f.d[lang])}</p></div>
       </div>`).join('\n');
-    const faqs = app.faq[lang].map(([q, a]) =>
+    const deep = DEEP_APPS[app.slug];
+    const allFaq = [...app.faq[lang], ...(deep ? deep.faq[lang] : [])];
+    const faqs = allFaq.map(([q, a]) =>
       `    <details class="faq"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n');
     const rel = related.map(r =>
       `      <a class="pcard" href="${r.slug}.html">
@@ -438,6 +501,7 @@ ${stats}
 ${features}
     </div>
 
+${deepHtml(app, lang)}
     <h2>${esc(S.faqH)}</h2>
 ${faqs}
   </section>
