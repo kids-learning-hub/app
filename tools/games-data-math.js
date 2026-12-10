@@ -37,7 +37,7 @@ module.exports = [
 {
   slug: 'quick-count', emoji: '🔢', ages: '4–7',
   meta: {
-    en: { title: 'Counting Game for Kids — Free Online, Ages 4–7 | Kids Learning Hub', desc: 'Free counting game for preschool and kindergarten: count the pictures, tap the right number from 1 to 10 and earn stars. Works on phones, no install.' },
+    en: { title: 'Counting Game for Kids 1 to 10 — Free, No Download | Kids Learning Hub', desc: 'Free counting game for preschool and kindergarten: count the pictures, tap the right number from 1 to 10 and earn stars. Works on phones, no install.' },
     fr: { title: 'Jeu pour apprendre à compter — gratuit en ligne, 4–7 ans | Kids Learning Hub', desc: 'Jeu gratuit pour apprendre à compter en maternelle : compte les images, touche le bon nombre de 1 à 10 et gagne des étoiles. Sur téléphone, sans installation.' },
     es: { title: 'Juego para aprender a contar — gratis online, 4–7 años | Kids Learning Hub', desc: 'Juego gratis para aprender a contar en infantil: cuenta los dibujos, toca el número correcto del 1 al 10 y gana estrellas. En el móvil, sin instalar nada.' },
     ar: { title: 'لعبة تعلّم العدّ للأطفال — مجانًا على الإنترنت، 4–7 سنوات | Kids Learning Hub', desc: 'لعبة مجانية لتعلّم العدّ في الروض: عُدّ الصور والمس العدد الصحيح من 1 إلى 10 واربح النجوم. تعمل على الهاتف دون تثبيت.' },

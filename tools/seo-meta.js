@@ -192,3 +192,38 @@ module.exports = {
       ar: 'ChinoKids: تطبيق مجاني لتعليم الأطفال الصينية — البينيين والنغمات والحروف والكلمات الأولى، مع الصوت والألعاب.' } },
   },
 };
+
+/* ── 2026-12-10 rewrite from Search Console (last 3 months): pages that rank 3–15 but get under
+   4 % clicks. Shorter titles that open with the words people search, and a reason to click.
+   Applied over the entries above (same shape).                                                */
+const GSC_2026_12 = {
+  apps: {
+    geokids: {
+      title: { en: 'GeoKids App — Free Geography Game for Kids (Maps & Flags) | Kids Learning Hub' },
+      desc: { en: 'GeoKids is a free geography app for kids 4–12: explore the world map, continents, oceans, flags and capitals with quizzes, explorers and a World Atlas. Free on Android.' } },
+    chinokids: { title: { en: 'Learn Chinese for Kids — Free App with Pinyin & Tones | Kids Learning Hub' } },
+    spanokids: { title: { en: 'Learn Spanish for Kids — Free App with Audio, Ages 4–12 | Kids Learning Hub' } },
+    francokids: { title: { en: 'Learn French for Kids — Free App with Audio, Ages 4–12 | Kids Learning Hub' } },
+  },
+  articles: {
+    'geography-importance-kids': {
+      title: { fr: 'Pourquoi la géographie est importante pour les enfants (+ activités par âge) | Kids Learning Hub',
+               es: 'Por qué la geografía es importante para los niños (+ actividades por edad) | Kids Learning Hub' } },
+    'kids-english-games': {
+      title: { en: '10 Fun English Games for Kids to Play at Home (No Flashcards) | Kids Learning Hub' } },
+    'how-to-teach-times-tables': {
+      title: { es: 'Cómo aprender las tablas de multiplicar fácil: un truco por tabla | Kids Learning Hub' } },
+    'easy-science-experiments-for-kids': {
+      title: { es: '10 experimentos fáciles para niños en casa (con explicación) | Kids Learning Hub' } },
+    'developing-logical-thinking-kids': {
+      title: { es: 'Pensamiento lógico en niños: actividades y acertijos por edad | Kids Learning Hub' } },
+    'mental-math-tricks-for-kids': {
+      title: { fr: 'Calcul mental : 10 astuces faciles pour les enfants (avec exemples) | Kids Learning Hub' } },
+    'learn-chinese-kids': {
+      title: { fr: 'Apprendre le chinois aux enfants : guide simple + appli gratuite | Kids Learning Hub' } },
+  },
+};
+for (const kind of Object.keys(GSC_2026_12)) for (const [slug, o] of Object.entries(GSC_2026_12[kind])) {
+  const t = module.exports[kind][slug] = module.exports[kind][slug] || {};
+  for (const f of ['title', 'desc']) if (o[f]) t[f] = Object.assign({}, t[f], o[f]);
+}

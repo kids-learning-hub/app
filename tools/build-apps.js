@@ -46,7 +46,7 @@ const T = {
   en: { getOn: 'Get it on Google Play', free: 'Free · Android', back: '← All apps',
         whatsInside: "What's inside", faqH: 'Frequently asked questions',
         more: 'More free apps', related: 'Other apps from Kids Learning Hub',
-        idxTitle: 'Our Apps — 10 Free Educational Apps for Kids | Kids Learning Hub',
+        idxTitle: 'Kids Learning Hub Apps — 10 Free Learning Apps for Children 4–12',
         idxDesc: 'Ten free Android apps for children aged 4–12: maths, science, coding, geography, English, French, Spanish, Arabic, German and Chinese. Offline, safe, no personalised ads.',
         idxH1: 'Ten free learning apps for children aged 4–12',
         idxLede: 'Maths, science, coding, geography and six languages — every app works offline, has no chat and shows no personalised advertising. Built by a mathematics teacher.',
