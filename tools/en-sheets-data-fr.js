@@ -94,12 +94,12 @@ certificates: {
 },
 
 'coloring-letters': {
-  lede: 'Une lettre ou un chiffre géant qui remplit toute une page A4 est une belle façon de le découvrir. L’enfant colorie le grand contour, le suit du doigt et le décore avec des dessins de choses qui commencent par cette lettre. Choisissez n’importe quelle lettre ou n’importe quel chiffre et imprimez.',
+  lede: 'Une lettre ou un chiffre géant qui remplit toute une page A4 est une belle façon de le découvrir. L’enfant colorie le grand contour, le suit du doigt et le décore avec des dessins de choses qui commencent par cette lettre. Choisissez une lettre de A à Z, un chiffre de 0 à 9 ou l’une des 28 lettres arabes, et imprimez.',
   how: ['Dites le son et le nom de la lettre en coloriant.', 'Dessinez ou collez autour de petites images de choses qui commencent par ce son.', 'Suivez le contour du doigt dans le sens où la lettre s’écrit.', 'Rassemblez les pages pour faire un abécédaire maison.'],
   learn: ['Reconnaître la forme des lettres et des chiffres.', 'Associer une lettre à son son.', 'Maîtriser la main en coloriant une grande forme.'],
   mistakes: [['Confondre des lettres qui se ressemblent (b/d, p/q).', 'Coloriez-les des jours différents et parlez du sens de la partie ronde.'], ['Apprendre seulement le nom de la lettre, pas son son.', 'Dites les deux : « C’est B, il fait /b/, comme ballon. »']],
   offline: 'Formez des lettres avec le corps, la pâte à modeler ou des bâtons par terre. Cherchez la lettre du jour sur les enseignes, les emballages et les plaques d’immatriculation.',
-  faq: [['Quels caractères puis-je imprimer ?', 'Toutes les lettres de l’alphabet et tous les chiffres de 0 à 9.'], ['À partir de quel âge ?', 'Dès 3 ans environ, dès que l’enfant aime colorier.'], ['Que faire ensuite ?', 'Les fiches d’écriture des lettres montrent le sens du tracé une fois les formes reconnues.']],
+  faq: [['Quels caractères puis-je imprimer ?', 'Toutes les lettres de A à Z, tous les chiffres de 0 à 9 et les 28 lettres arabes.'], ['À partir de quel âge ?', 'Dès 3 ans environ, dès que l’enfant aime colorier.'], ['Que faire ensuite ?', 'Les fiches d’écriture des lettres montrent le sens du tracé une fois les formes reconnues.']],
 },
 
 'compare-numbers': {

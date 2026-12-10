@@ -94,12 +94,12 @@ certificates: {
 },
 
 'coloring-letters': {
-  lede: 'Una letra o un número gigante que llena toda una página A4 es una forma estupenda de conocerlo por primera vez. El niño colorea el gran contorno, lo recorre con el dedo y lo decora con dibujos de cosas que empiezan por esa letra. Elige cualquier letra o número e imprime.',
+  lede: 'Una letra o un número gigante que llena toda una página A4 es una forma estupenda de conocerlo por primera vez. El niño colorea el gran contorno, lo recorre con el dedo y lo decora con dibujos de cosas que empiezan por esa letra. Elige una letra de la A a la Z, un número del 0 al 9 o una de las 28 letras árabes, e imprime.',
   how: ['Decid el sonido y el nombre de la letra mientras coloreáis.', 'Dibujad o pegad alrededor imágenes de cosas que empiecen por ese sonido.', 'Recorred el contorno con el dedo en el sentido en que se escribe la letra.', 'Reunid las páginas en un abecedario casero.'],
   learn: ['Reconocer la forma de letras y números.', 'Relacionar una letra con su sonido.', 'Controlar la mano coloreando una forma grande.'],
   mistakes: [['Confundir letras parecidas (b/d, p/q).', 'Coloreadlas en días distintos y hablad de hacia dónde mira la parte redonda.'], ['Aprender solo el nombre de la letra, no su sonido.', 'Decid los dos: «Es la B, suena /b/, como balón».']],
   offline: 'Formad letras con el cuerpo, con plastilina o con palitos en el suelo. Buscad la letra del día en rótulos, envases y matrículas.',
-  faq: [['¿Qué caracteres puedo imprimir?', 'Cualquier letra del abecedario y cualquier número del 0 al 9.'], ['¿A partir de qué edad?', 'Desde los 3 años aproximadamente, en cuanto le guste colorear.'], ['¿Qué hacer después?', 'Las fichas de trazado de letras enseñan el orden de los trazos una vez reconocidas las formas.']],
+  faq: [['¿Qué caracteres puedo imprimir?', 'Todas las letras de la A a la Z, todos los números del 0 al 9 y las 28 letras árabes.'], ['¿A partir de qué edad?', 'Desde los 3 años aproximadamente, en cuanto le guste colorear.'], ['¿Qué hacer después?', 'Las fichas de trazado de letras enseñan el orden de los trazos una vez reconocidas las formas.']],
 },
 
 'compare-numbers': {

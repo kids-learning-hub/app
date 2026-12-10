@@ -107,12 +107,12 @@ certificates: {
 
 'coloring-letters': {
   ages: '3–6',
-  lede: 'A giant letter or number filling a whole A4 page is a wonderful way to meet it for the first time. Children colour the big outline, trace around it with a finger and decorate it with pictures of things that start with that letter. Choose any letter or number and print.',
+  lede: 'A giant letter or number filling a whole A4 page is a wonderful way to meet it for the first time. Children colour the big outline, trace around it with a finger and decorate it with pictures of things that start with that letter. Choose any letter A–Z, any number 0–9 or any of the 28 Arabic letters, and print.',
   how: ['Say the letter’s sound and name while colouring.', 'Draw or stick small pictures of things that start with that sound around it.', 'Trace the outline with a finger in the direction the letter is written.', 'Collect the pages into a home-made alphabet book.'],
   learn: ['Recognising letter and number shapes.', 'Linking a letter with its sound.', 'Hand control by colouring a large shape.'],
   mistakes: [['Mixing up letters that look alike (b/d, p/q).', 'Colour them on different days and talk about the direction of the round part.'], ['Learning only the letter name, not the sound.', 'Say both: “This is B, it says /b/, like ball.”']],
   offline: 'Make letters with your body, with play dough or with sticks on the ground. Look for the letter of the day on shop signs, food boxes and number plates.',
-  faq: [['Which characters can I print?', 'Any letter of the alphabet and any number from 0 to 9.'], ['From what age?', 'From about 3, as soon as a child enjoys colouring.'], ['What comes next?', 'Letter tracing sheets show the stroke order once a child recognises the shapes.']],
+  faq: [['Which characters can I print?', 'Every letter from A to Z, every number from 0 to 9 and all 28 Arabic letters.'], ['From what age?', 'From about 3, as soon as a child enjoys colouring.'], ['What comes next?', 'Letter tracing sheets show the stroke order once a child recognises the shapes.']],
 },
 
 'compare-numbers': {
