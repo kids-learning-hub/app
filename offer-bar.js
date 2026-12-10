@@ -3,7 +3,8 @@
    across it. Clicking anywhere on it opens /premium.html. The × hides it for
    3 days. Not shown on the offers pages themselves or on the kids' corner.
    Language follows <html lang> (play.js may switch it after load).
-   Prices must match PRICES in premium.html.                              */
+   Prices must match PRICES in premium.html; mad.js turns them into
+   approximate dirhams for visitors in Morocco.                           */
 (function () {
   'use strict';
   var p = location.pathname;
@@ -80,7 +81,7 @@
       T.items.forEach(function (s) {
         var it = document.createElement('span');
         it.className = 'klh-ob-it';
-        it.textContent = s;
+        it.textContent = window.KLH_MAD ? KLH_MAD.text(s, l) : s;
         run.appendChild(it);
       });
       track.appendChild(run);

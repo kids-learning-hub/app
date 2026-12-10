@@ -36,6 +36,8 @@ h1,h2,h3{font-family:"Baloo 2",sans-serif}
 .plan .tag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);background:#EF9F27;color:#fff;font-weight:900;font-size:13px;padding:4px 14px;border-radius:20px;white-space:nowrap}
 .plan h3{font-size:21px;margin:4px 0}
 .plan .price{font-size:36px;font-weight:900;color:var(--blue);line-height:1.1}
+.plan .paid{color:var(--ink2);font-weight:800;font-size:14px;margin:2px 0}
+.curnote{text-align:center;max-width:640px;margin:10px auto 0}
 .plan .per{color:var(--muted);font-weight:700;margin-bottom:14px;font-size:14px}
 .buy{display:block;width:100%;border:0;border-radius:16px;padding:13px;font:900 17px "Nunito",sans-serif;color:#fff;background:var(--blue);box-shadow:0 5px 0 var(--navy);cursor:pointer;text-decoration:none}
 .buy:active{transform:translateY(4px);box-shadow:0 1px 0 var(--navy)}
@@ -160,6 +162,7 @@ button.buy{font-family:"Nunito",sans-serif}
       <div class="passlogos" id="passLogos"></div>
       <p class="save" data-t="passSave">$4.99 a month for all 10 apps — about $0.50 per app, 75% less than buying them one by one.</p>
       <div class="plans" data-group="pass"></div>
+      <p class="note curnote" hidden></p>
     </div>
   </div>
 
@@ -171,6 +174,7 @@ button.buy{font-family:"Nunito",sans-serif}
     <div class="unlocks" id="unlocks"></div>
     <div class="promo" id="promo" hidden><video id="promoVid" controls muted playsinline preload="none"></video></div>
     <div class="plans" data-group="app"></div>
+    <p class="note curnote" hidden></p>
   </div>
 
   <div class="section">
@@ -230,6 +234,7 @@ button.buy{font-family:"Nunito",sans-serif}
   <div style="opacity:.6;margin-top:6px">© 2026 Kids Learning Hub · VS MEDIA</div>
 </footer>
 
+<script src="/mad.js?v=1"></script>
 <script src="/play/play.js?v=6"></script>
 <script>
 /* Paddle (merchant of record). Prix « One-time » créés dans le catalogue Paddle.
@@ -276,6 +281,16 @@ const STR2 = {"fr": {"tr1": "✅ Satisfait ou remboursé 30 jours", "tr2": "🔁
 for (const l in STR2) Object.assign(STR[l], STR2[l]);
 document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t; if (!(k in STR.en)) STR.en[k] = el.textContent; });
 
+/* Visiteurs au Maroc : prix approximatifs en dirhams (mad.js) ; le paiement reste en dollars. */
+const MAD = window.KLH_MAD && KLH_MAD.on;
+const MADSTR = {
+  en: ['Charged: {p}', 'Prices in dirhams are approximate. Payment is made in US dollars: your bank converts the amount and may add a fee. Your card must be enabled for international online payments.'],
+  fr: ['Débité : {p}', 'Les prix en dirhams sont approximatifs. Le paiement se fait en dollars : votre banque convertit le montant et peut ajouter des frais. Votre carte doit être activée pour le paiement en ligne à l’international.'],
+  es: ['Se cobra: {p}', 'Los precios en dírhams son aproximados. El pago se hace en dólares: tu banco convierte el importe y puede añadir una comisión. Tu tarjeta debe permitir pagos internacionales en línea.'],
+  ar: ['يُدفع: {p}', 'الأثمنة بالدرهم تقريبية. الدفع يتم بالدولار، وبنكك هو الذي يحوّل المبلغ وقد يضيف عمولة. يجب أن تكون بطاقتك مفعّلة للأداء الدولي عبر الإنترنت.'],
+};
+if (MAD) for (const l in STR) for (const k of ['passSave', 'c5p']) if (STR[l][k]) STR[l][k] = KLH_MAD.text(STR[l][k], l);
+
 const WEB = Object.fromEntries(['mathokids', 'francokids', 'arabikids', 'englokids', 'spanokids', 'germokids', 'chinokids', 'scienkids', 'codokids', 'geokids'].map(a => [a, `/${a}/`]));
 // Installateurs Windows (GitHub Releases, tag apk-latest).
 const WIN = Object.fromEntries(Object.entries({ mathokids: 'MathoKids', francokids: 'FrancoKids', arabikids: 'ArabiKids', englokids: 'EngloKids', spanokids: 'SpanoKids', germokids: 'GermoKids', chinokids: 'ChinoKids', scienkids: 'ScienKids', codokids: 'CodoKids', geokids: 'GeoKids' }).map(([a, n]) => [a, `https://github.com/kids-learning-hub/app/releases/download/apk-latest/${n}-Setup.exe`]));
@@ -294,7 +309,7 @@ function plansHtml(group, links, prices, s) {
       : `<a class="buy" aria-disabled="true">${s.soon}</a>`;
     const per = {monthly:s.perMonth, yearly:s.perYear, lifetime:s.perLife}[p];
     return `<div class="plan${best?' best':''}">${best?`<span class="tag">${s.best}</span>`:''}
-      <h3>${s[p]}</h3><div class="price">${prices[p]}</div><div class="per">${per}</div>${btn}</div>`;
+      <h3>${s[p]}</h3><div class="price">${MAD ? KLH_MAD.amount(prices[p], lang) : prices[p]}</div>${MAD ? `<div class="paid">${(MADSTR[lang] || MADSTR.en)[0].replace('{p}', `<bdi dir="ltr">${prices[p]}</bdi>`)}</div>` : ''}<div class="per">${per}</div>${btn}</div>`;
   }).join('');
 }
 
@@ -302,6 +317,7 @@ function render() {
   const s = STR[lang] || STR.en;
   document.querySelector('[data-group="pass"]').innerHTML = plansHtml('pass', PADDLE_PRICES.pass, PRICES[cur].pass, s);
   document.querySelector('[data-group="app"]').innerHTML = plansHtml('app', PADDLE_PRICES.app, PRICES[cur].app, s);
+  document.querySelectorAll('.curnote').forEach(e => { e.hidden = !MAD; e.textContent = (MADSTR[lang] || MADSTR.en)[1]; });
   document.querySelectorAll('button.buy[data-price]').forEach(b => b.onclick = () => buy(b));
   document.getElementById('apps').innerHTML = APPS.map(a =>
     `<button class="appbtn" data-app="${a}" aria-pressed="${a===app}"><img src="/logos/${a}.png" alt="">${NAMES[a]}</button>`).join('');
@@ -404,7 +420,7 @@ function buy(b) {
 if (new URLSearchParams(location.search).get('from') === 'bar') {
   setTimeout(() => { try { gtag('event', 'offer_bar_arrival', { app }); } catch (e) {} }, 2000);
 }
-// Précharge Paddle.js quand l'acheteur paie en USD (pas au Maroc).
+// Précharge Paddle.js.
 setTimeout(loadPaddle, 1500);
 
 document.getElementById('passLogos').innerHTML = Object.keys(APK).map(a => `<img src="/logos/${a}.png" alt="${NAMES[a]}" title="${NAMES[a]}">`).join('');

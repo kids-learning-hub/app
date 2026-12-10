@@ -156,7 +156,10 @@
 /* ── Moving Premium offers bar at the top of every page (2026-12).
    All the code and the prices live in /offer-bar.js.                   */
 (function () {
-  var s = document.createElement('script');
-  s.src = '/offer-bar.js?v=2'; s.defer = true;
-  (document.head || document.documentElement).appendChild(s);
+  /* mad.js first: approximate dirham prices for visitors in Morocco */
+  (window.KLH_MAD ? [] : ['/mad.js?v=1']).concat('/offer-bar.js?v=3').forEach(function (src) {
+    var s = document.createElement('script');
+    s.src = src; s.async = false;
+    (document.head || document.documentElement).appendChild(s);
+  });
 })();
