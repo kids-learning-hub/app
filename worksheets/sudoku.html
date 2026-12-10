@@ -160,14 +160,49 @@ function solved(n){
   const perm=PLAY.shuffle(Array.from({length:n},(_,i)=>i+1));
   const g=[];
   for(let r=0;r<n;r++){ g.push([]); for(let c=0;c<n;c++) g[r].push(perm[pat(r,c)]); }
-  // shuffle bands/stacks a bit for variety (swap rows within a band)
-  return g;
+  // variety: shuffle bands, rows within a band, stacks and columns within a stack (all keep the grid valid)
+  const order=(groups,size)=>PLAY.shuffle(Array.from({length:groups},(_,i)=>i))
+    .flatMap(b=>PLAY.shuffle(Array.from({length:size},(_,i)=>b*size+i)));
+  const rows=order(n/bh,bh), cols=order(n/bw,bw);
+  return rows.map(r=>cols.map(c=>g[r][c]));
+}
+/* number of solutions of a partial grid (0 = empty), stops counting at `limit` */
+function countSolutions(grid,n,limit){
+  const [bh,bw]=boxDims(n), g=grid.map(r=>r.slice());
+  let count=0;
+  const ok=(r,c,v)=>{
+    for(let i=0;i<n;i++) if(g[r][i]===v||g[i][c]===v) return false;
+    const r0=r-r%bh, c0=c-c%bw;
+    for(let i=0;i<bh;i++)for(let j=0;j<bw;j++) if(g[r0+i][c0+j]===v) return false;
+    return true;
+  };
+  (function solve(){
+    if(count>=limit) return;
+    for(let r=0;r<n;r++)for(let c=0;c<n;c++) if(!g[r][c]){
+      for(let v=1;v<=n;v++) if(ok(r,c,v)){ g[r][c]=v; solve(); g[r][c]=0; if(count>=limit) return; }
+      return;
+    }
+    count++;
+  })();
+  return count;
+}
+/* remove numbers one by one, keeping a removal only if the puzzle still has exactly one solution */
+function makePuzzle(sol,n,target){
+  const p=sol.map(r=>r.slice());
+  let left=n*n;
+  const cells=[]; for(let r=0;r<n;r++)for(let c=0;c<n;c++) cells.push([r,c]);
+  for(const [r,c] of PLAY.shuffle(cells)){
+    if(left<=target) break;
+    const v=p[r][c]; p[r][c]=0;
+    if(countSolutions(p,n,2)===1) left--; else p[r][c]=v;
+  }
+  return p;
 }
 function build(){
   const g=solved(N);
-  const clues = N===4 ? 8 : 16;      // how many numbers to reveal
-  const cells=[]; for(let r=0;r<N;r++)for(let c=0;c<N;c++) cells.push([r,c]);
-  const keep=new Set(PLAY.shuffle(cells).slice(0,clues).map(([r,c])=>r+'-'+c));
+  const clues = N===4 ? 8 : 16;      // aim for this many given numbers (more stay if needed for a unique solution)
+  const puz=makePuzzle(g,N,clues);
+  const keep=new Set(); for(let r=0;r<N;r++)for(let c=0;c<N;c++) if(puz[r][c]) keep.add(r+'-'+c);
   const [bh,bw]=boxDims(N);
   let html='<table class="sk">';
   for(let r=0;r<N;r++){ html+='<tr>'; for(let c=0;c<N;c++){
