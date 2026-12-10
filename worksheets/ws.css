@@ -12,6 +12,10 @@
   padding:34px 38px;direction:ltr;
 }
 :root[data-theme="dark"] .sheet{border-color:#3a4a7a}
+/* Arabic: the sheet stays left-to-right for the maths, but its words read right-to-left,
+   so “الاسم:” keeps its colon on the left and Name / Date / Score start from the right.  */
+[dir="rtl"] .sheet .namebar,[dir="rtl"] .sheet .sheet-title,[dir="rtl"] .sheet .instr,
+[dir="rtl"] .sheet .selfcheck,[dir="rtl"] .sheet .sheet-foot{direction:rtl}
 .sheet-head{display:flex;align-items:center;gap:12px;border-bottom:3px solid #1E5BFF;padding-bottom:12px;margin-bottom:8px}
 .sheet-head img{width:46px;height:46px;object-fit:contain}
 .sheet-head .st{flex:1}
