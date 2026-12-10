@@ -142,7 +142,7 @@
    from here. All the code lives in /kidbar.js.                          */
 (function () {
   var s = document.createElement('script');
-  s.src = '/kidbar.js?v=3'; s.defer = true;
+  s.src = '/kidbar.js?v=4'; s.defer = true;
   (document.head || document.documentElement).appendChild(s);
 })();
 
@@ -157,6 +157,6 @@
    All the code and the prices live in /offer-bar.js.                   */
 (function () {
   var s = document.createElement('script');
-  s.src = '/offer-bar.js?v=1'; s.defer = true;
+  s.src = '/offer-bar.js?v=2'; s.defer = true;
   (document.head || document.documentElement).appendChild(s);
 })();

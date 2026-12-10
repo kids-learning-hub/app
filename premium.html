@@ -70,7 +70,35 @@ h1,h2,h3{font-family:"Baloo 2",sans-serif}
 .thanks{max-width:560px;margin:16px auto 0;padding:14px 18px;border-radius:18px;background:#EAF3DE;color:#27500A;border:3px solid #97C459;font-weight:800;text-align:center}
 .thanks[hidden]{display:none}
 button.buy{font-family:"Nunito",sans-serif}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:18px 0 0;padding:0;list-style:none}
+.trust li{background:var(--card);border:2px solid var(--line);border-radius:999px;padding:7px 14px;font-weight:800;font-size:14px;color:var(--ink2)}
+.save{margin:6px auto 0;max-width:560px;text-align:center;font-weight:900;color:#854F0B;background:#FAEEDA;border-radius:14px;padding:8px 12px}
+.passbox{position:relative}
+.passbox .ribbon{position:absolute;top:-15px;left:50%;transform:translateX(-50%);background:#E24B4A;color:#fff;font-weight:900;font-size:14px;padding:5px 16px;border-radius:20px;white-space:nowrap;box-shadow:0 3px 0 #A32D2D}
+.promo{margin:16px auto 0;max-width:640px}
+.promo video{width:100%;border-radius:20px;border:3px solid var(--line);background:#000;display:block}
+.promo[hidden]{display:none}
+.cmp{width:100%;border-collapse:separate;border-spacing:0;margin-top:14px;background:var(--card);border:3px solid var(--line);border-radius:20px;overflow:hidden}
+.cmp th,.cmp td{padding:12px 10px;text-align:center;border-bottom:2px solid var(--line);font-weight:700}
+.cmp tr:last-child td{border-bottom:0}
+.cmp th{font-family:"Baloo 2",sans-serif;font-size:18px;background:var(--card2)}
+.cmp th.pr,.cmp td.pr{background:#FAEEDA;color:#633806}
+.cmp td:first-child,.cmp th:first-child{text-align:start;font-weight:800;color:var(--ink)}
+.cmp td.no{color:var(--muted)}
+.guar{display:flex;gap:14px;align-items:center;margin-top:20px;background:#EAF3DE;border:3px solid #97C459;border-radius:24px;padding:18px 20px;color:#27500A}
+.guar .g{flex:none;font-size:40px}
+.guar h2{margin:0 0 4px;font-size:22px}
+.guar p{margin:0;font-weight:700}
+.guar a{color:#27500A;font-weight:900}
+.faqp details{background:var(--card);border:3px solid var(--line);border-radius:18px;padding:12px 16px;margin-top:10px}
+.faqp summary{font-weight:900;cursor:pointer;color:var(--ink)}
+.faqp details p{margin:8px 0 0;color:var(--ink2);line-height:1.7}
+.maker{display:flex;gap:14px;align-items:center;margin-top:20px;background:var(--card);border:3px solid var(--line);border-radius:24px;padding:16px 18px}
+.maker img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
+.maker p{margin:0;color:var(--ink2);font-weight:700;line-height:1.6}
+@media(max-width:560px){.cmp th,.cmp td{padding:9px 6px;font-size:14px}.guar{flex-direction:column;text-align:center}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is it a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Every plan is a single payment and nothing renews automatically. When a monthly or yearly plan ends, you simply choose whether to buy again."}}, {"@type": "Question", "name": "How do I get my code?", "acceptedAnswer": {"@type": "Answer", "text": "By email, at the address you give when paying — usually within minutes, always within 24 hours. In the app, open Settings → Premium code and paste it."}}, {"@type": "Question", "name": "On which devices does it work?", "acceptedAnswer": {"@type": "Answer", "text": "On the Android app downloaded from this website, on the web version (iPhone, iPad, Mac, PC, Chromebook) and on Windows. The Google Play versions stay free with ads."}}, {"@type": "Question", "name": "Why do Lifetime plans need a device code?", "acceptedAnswer": {"@type": "Answer", "text": "A Lifetime code is made for one device. The 8-character device code is shown on the first screen of the Premium app or web version; copy it into the box above before paying."}}, {"@type": "Question", "name": "Should I take the Pass or one app?", "acceptedAnswer": {"@type": "Answer", "text": "If your child uses only one app, one app is enough. As soon as you want two or three — for example maths and a language — the Pass costs less and also opens all the other apps."}}, {"@type": "Question", "name": "Is it safe for my child?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Purchases are made by an adult on this website, never inside the children's apps, and Premium versions show no ads."}}, {"@type": "Question", "name": "And for a whole class or school?", "acceptedAnswer": {"@type": "Answer", "text": "A school licence covers all your pupils for a year, with a free one-month trial. See the schools page."}}]}</script>
 <script src="/analytics.js" defer></script>
 </head>
 <body>
@@ -115,14 +143,22 @@ button.buy{font-family:"Nunito",sans-serif}
       <small data-t="devHint">Shown on the first screen of the Premium app or web version (8 characters). Required for Lifetime plans.</small>
     </div>
     <p class="thanks" id="thanks" role="status" data-t="thanks" hidden>Thank you! Payment received. Your Premium code will arrive by email within 24 hours.</p>
+    <ul class="trust">
+      <li data-t="tr1">✅ 30-day money-back guarantee</li>
+      <li data-t="tr2">🔁 No automatic renewal</li>
+      <li data-t="tr3">🚫 No ads in Premium</li>
+      <li data-t="tr4">🔒 Secure payment: card, PayPal, Apple Pay</li>
+    </ul>
   </div>
 
   <!-- ── Pass toutes applis ── -->
   <div class="section">
     <div class="passbox">
+      <span class="ribbon" data-t="ribbon">⭐ Best value: 10 apps</span>
       <h2 style="text-align:center;margin:0" data-t="passTitle">Kids Learning Hub Pass</h2>
       <p class="lead" style="text-align:center;color:var(--ink2);margin:4px 0 8px" data-t="passSub">One code opens Premium in all 10 apps.</p>
       <div class="passlogos" id="passLogos"></div>
+      <p class="save" data-t="passSave">$4.99 a month for all 10 apps — about $0.50 per app, 75% less than buying them one by one.</p>
       <div class="plans" data-group="pass"></div>
     </div>
   </div>
@@ -133,7 +169,28 @@ button.buy{font-family:"Nunito",sans-serif}
     <p class="lead" data-t="oneSub">Choose the app:</p>
     <div class="apps" id="apps"></div>
     <div class="unlocks" id="unlocks"></div>
+    <div class="promo" id="promo" hidden><video id="promoVid" controls muted playsinline preload="none"></video></div>
     <div class="plans" data-group="app"></div>
+  </div>
+
+  <div class="section">
+    <h2 data-t="cmpTitle">Free or Premium?</h2>
+    <table class="cmp">
+      <thead><tr><th></th><th data-t="cmpFree">Free</th><th class="pr">Premium ✨</th></tr></thead>
+      <tbody>
+        <tr><td data-t="c1">Lessons, games and stories</td><td class="no" data-t="c1f">Part of them</td><td class="pr" data-t="c1p">All of them</td></tr>
+        <tr><td data-t="c2">School programme, years 1–6, with graded tests to print</td><td class="no" data-t="c2f">A taste</td><td class="pr" data-t="c2p">The whole programme</td></tr>
+        <tr><td data-t="c3">Certificates and badges</td><td class="no" data-t="c3f">Some</td><td class="pr" data-t="c3p">All of them</td></tr>
+        <tr><td data-t="c4">Advertising</td><td class="no" data-t="c4f">Yes</td><td class="pr" data-t="c4p">None</td></tr>
+        <tr><td data-t="c5">Price</td><td class="no" data-t="c5f">Free</td><td class="pr" data-t="c5p">From $1.99</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="guar">
+    <div class="g">🛡️</div>
+    <div><h2 data-t="gTitle">30-day money-back guarantee</h2>
+    <p><span data-t="gText">Not happy? Ask for a full refund within 30 days of payment — no questions asked, on every plan.</span> <a href="/refund.html" data-t="gLink">Refund policy →</a></p></div>
   </div>
 
   <div class="c-card">
@@ -148,6 +205,22 @@ button.buy{font-family:"Nunito",sans-serif}
     <p class="note">📲 <a href="/ecoles-apps.html" data-t="dlLink">Download the site version of the apps (Android) →</a></p>
     <p class="note">🏫 <a href="/schools.html" data-t="schoolsLink">Schools: licence for all your pupils →</a></p>
     <p class="note">✉️ <a href="mailto:vs.media.ste@gmail.com">vs.media.ste@gmail.com</a></p>
+  </div>
+
+  <div class="section faqp">
+    <h2 data-t="faqTitle">Questions parents ask</h2>
+    <details><summary data-t="q1">Is it a subscription?</summary><p data-t="a1">No. Every plan is a single payment and nothing renews automatically. When a monthly or yearly plan ends, you simply choose whether to buy again.</p></details>
+    <details><summary data-t="q2">How do I get my code?</summary><p data-t="a2">By email, at the address you give when paying — usually within minutes, always within 24 hours. In the app, open Settings → Premium code and paste it.</p></details>
+    <details><summary data-t="q3">On which devices does it work?</summary><p data-t="a3">On the Android app downloaded from this website, on the web version (iPhone, iPad, Mac, PC, Chromebook) and on Windows. The Google Play versions stay free with ads.</p></details>
+    <details><summary data-t="q4">Why do Lifetime plans need a device code?</summary><p data-t="a4">A Lifetime code is made for one device. The 8-character device code is shown on the first screen of the Premium app or web version; copy it into the box above before paying.</p></details>
+    <details><summary data-t="q5">Should I take the Pass or one app?</summary><p data-t="a5">If your child uses only one app, one app is enough. As soon as you want two or three — for example maths and a language — the Pass costs less and also opens all the other apps.</p></details>
+    <details><summary data-t="q6">Is it safe for my child?</summary><p data-t="a6">Yes. Purchases are made by an adult on this website, never inside the children's apps, and Premium versions show no ads.</p></details>
+    <details><summary data-t="q7">And for a whole class or school?</summary><p data-t="a7">A school licence covers all your pupils for a year, with a free one-month trial. See the schools page.</p></details>
+  </div>
+
+  <div class="maker">
+    <img src="/media/founder.jpg" alt="" width="72" height="72" loading="lazy">
+    <p data-t="maker">Made by a mathematics teacher in Morocco, for children aged 4 to 12 and their parents. Your purchase pays for new lessons and keeps the free versions alive. Thank you!</p>
   </div>
 </div>
 
@@ -197,6 +270,11 @@ const STR = {
   es:{home:'Inicio',title:'Premium ✨',sub:'Desbloquea todo: en una app o en todas.',passTitle:'Pase Kids Learning Hub',passSub:'Un solo código abre Premium en las 10 apps.',oneTitle:'Premium para una app',oneSub:'Elige la app:',monthly:'Mensual',yearly:'Anual',lifetime:'De por vida',perMonth:'1 mes · sin renovación automática',perYear:'1 año · todo un curso escolar',perLife:'un solo pago · para siempre',best:'Mejor precio',buy:'Comprar',soon:'Próximamente',howTitle:'🔑 Cómo funciona',how1:'Elige un plan y paga de forma segura (tarjeta, PayPal, Apple Pay…).',how2:'Tu código Premium llega por correo en pocos minutos (siempre en menos de 24 horas).',how3:'En la app: Ajustes → Código Premium (versión web o app descargada de este sitio) y pega el código.',note:'Las versiones de Google Play siguen siendo gratuitas con anuncios; los códigos son para las versiones distribuidas desde este sitio. Un código funciona en un número limitado de dispositivos. Cada plan es un pago único: nada se renueva automáticamente.',schoolsLink:'Escuelas: una licencia para todos tus alumnos →',parents:'La compra la hace un adulto en este sitio, nunca dentro de las apps infantiles. Nuestro proceso de pedido lo gestiona nuestro revendedor en línea Paddle.com, «merchant of record» de todos nuestros pedidos, que se encarga del pago, las facturas y los reembolsos.',order:'Pedir por WhatsApp',dlBtn:'Descargar {app} Premium',dlSub:'App Android · sin anuncios · se abre con tu código',dlHow:'Cómo instalarla →',dlLink:'Descargar la versión web de las apps (Android) →',mailSubj:'Pedido Premium',waDevice:'Mi código de dispositivo (app {app} Premium → primera pantalla): ',madNote:'Marruecos: pide por WhatsApp y paga por transferencia o CashPlus; enviamos tu código en cuanto llega el pago.',devLabel:'Tu código de dispositivo',devHint:'Aparece en la primera pantalla de la app Premium o de la versión web (8 caracteres). Obligatorio para los planes de por vida.',devNeed:'Los planes de por vida van ligados a un dispositivo: escribe el código que aparece en la primera pantalla de la app Premium.',thanks:'¡Gracias! Pago recibido. Tu código Premium llegará por correo en menos de 24 horas.',payErr:'No se pudo abrir la ventana de pago. Inténtalo de nuevo en un momento.',webBtn:'Jugar a {app} en el navegador',webSub:'iPhone · iPad · Mac · PC · Chromebook — sin instalar',winBtn:'Descargar {app} para Windows',winSub:'Windows 10 / 11 · funciona sin conexión · se abre con tu código',winNote:'Windows puede mostrar «Windows protegió su PC»: haz clic en «Más información» → «Ejecutar de todas formas».'},
   ar:{home:'الرئيسية',title:'Premium ✨',sub:'افتح كل شيء — في تطبيق واحد أو في كل التطبيقات.',passTitle:'البطاقة الشاملة Kids Learning Hub',passSub:'كود واحد يفتح Premium في التطبيقات العشرة.',oneTitle:'Premium لتطبيق واحد',oneSub:'اختر التطبيق:',monthly:'شهري',yearly:'سنوي',lifetime:'مدى الحياة',perMonth:'شهر واحد · بدون تجديد تلقائي',perYear:'سنة واحدة · سنة دراسية كاملة',perLife:'دفعة واحدة · إلى الأبد',best:'أفضل قيمة',buy:'اشترِ',soon:'قريبًا',howTitle:'🔑 كيف يعمل',how1:'اختر الخطة وادفع بأمان (بطاقة، PayPal، Apple Pay…).',how2:'يصلك كود Premium عبر البريد الإلكتروني خلال دقائق (ودائمًا خلال 24 ساعة).',how3:'في التطبيق: الإعدادات ← كود Premium (نسخة الويب أو التطبيق المحمَّل من هذا الموقع)، ثم الصق الكود.',note:'نسخ Google Play تبقى مجانية مع الإعلانات؛ الأكواد خاصة بالنسخ الموزَّعة من هذا الموقع. يعمل الكود على عدد محدود من الأجهزة. كل الخطط دفعة واحدة: لا شيء يتجدّد تلقائيًا.',schoolsLink:'المدارس: ترخيص لكل تلاميذكم ←',parents:'الشراء يقوم به شخص بالغ على هذا الموقع، وليس داخل تطبيقات الأطفال أبدًا. تتمّ عملية الطلب عبر موزّعنا الإلكتروني Paddle.com، وهو البائع الرسمي (Merchant of Record) لكل طلباتنا، ويتولّى الدفع والفواتير والاسترجاع.',order:'اطلب عبر واتساب',dlBtn:'حمّل {app} Premium',dlSub:'تطبيق أندرويد · بدون إعلانات · يُفتح بالكود',dlHow:'طريقة التثبيت ←',dlLink:'حمّل نسخة الموقع من التطبيقات (أندرويد) ←',mailSubj:'طلب Premium',waDevice:'رمز جهازي (تطبيق {app} Premium ← الشاشة الأولى): ',madNote:'المغرب: اطلب عبر واتساب وادفع بتحويل بنكي أو CashPlus — نرسل لك الكود فور وصول الدفع.',devLabel:'رمز جهازك',devHint:'يظهر في الشاشة الأولى لتطبيق Premium أو نسخة الويب (8 حروف وأرقام). ضروري لخطط مدى الحياة.',devNeed:'خطط مدى الحياة مرتبطة بجهاز واحد: اكتب رمز الجهاز الظاهر في الشاشة الأولى لتطبيق Premium.',thanks:'شكرًا لك! وصل الدفع. سيصلك كود Premium عبر البريد الإلكتروني خلال 24 ساعة.',payErr:'تعذّر فتح نافذة الدفع. أعد المحاولة بعد لحظات.',webBtn:'العب {app} في المتصفح',webSub:'آيفون · آيباد · ماك · حاسوب · Chromebook — بدون تثبيت',winBtn:'حمّل {app} لـ Windows',winSub:'Windows 10 / 11 · يعمل بدون إنترنت · يُفتح بالكود',winNote:'قد يظهر Windows رسالة «Windows protected your PC»: اضغط «More info» ثم «Run anyway».'}
 };
+
+/* Strings for the comparison, guarantee and FAQ blocks (English = the static HTML). */
+const STR2 = {"fr": {"tr1": "✅ Satisfait ou remboursé 30 jours", "tr2": "🔁 Sans renouvellement automatique", "tr3": "🚫 Aucune publicité en Premium", "tr4": "🔒 Paiement sécurisé : carte, PayPal, Apple Pay", "ribbon": "⭐ Meilleure affaire : 10 applis", "passSave": "4,99 $ par mois pour les 10 applis — environ 0,50 $ par appli, 75 % de moins qu’en les achetant une par une.", "cmpTitle": "Gratuit ou Premium ?", "cmpFree": "Gratuit", "c1": "Leçons, jeux et histoires", "c1f": "Une partie", "c1p": "Tout", "c2": "Programme du primaire (1re–6e année) avec contrôles notés à imprimer", "c2f": "Un aperçu", "c2p": "Tout le programme", "c3": "Certificats et badges", "c3f": "Quelques-uns", "c3p": "Tous", "c4": "Publicité", "c4f": "Oui", "c4p": "Aucune", "c5": "Prix", "c5f": "Gratuit", "c5p": "Dès 1,99 $", "gTitle": "Satisfait ou remboursé pendant 30 jours", "gText": "Pas satisfait ? Demandez un remboursement complet dans les 30 jours suivant le paiement — sans justification, pour toutes les formules.", "gLink": "Politique de remboursement →", "faqTitle": "Les questions des parents", "q1": "Est-ce un abonnement ?", "a1": "Non. Chaque formule est un paiement unique et rien ne se renouvelle automatiquement. À la fin d’une formule mensuelle ou annuelle, vous choisissez simplement de racheter ou non.", "q2": "Comment je reçois mon code ?", "a2": "Par e-mail, à l’adresse donnée lors du paiement — en général en quelques minutes, toujours sous 24 heures. Dans l’appli, ouvrez Réglages → Code Premium et collez-le.", "q3": "Sur quels appareils ça marche ?", "a3": "Sur l’appli Android téléchargée depuis ce site, sur la version web (iPhone, iPad, Mac, PC, Chromebook) et sur Windows. Les versions Google Play restent gratuites avec publicité.", "q4": "Pourquoi les formules À vie demandent-elles un code appareil ?", "a4": "Un code À vie est fait pour un appareil. Le code appareil de 8 caractères s’affiche sur le premier écran de l’appli Premium ou de la version web ; recopiez-le dans la case ci-dessus avant de payer.", "q5": "Pass ou une seule appli ?", "a5": "Si votre enfant n’utilise qu’une appli, une seule suffit. Dès que vous en voulez deux ou trois — par exemple les maths et une langue — le Pass coûte moins cher et ouvre aussi toutes les autres.", "q6": "Est-ce sûr pour mon enfant ?", "a6": "Oui. Les achats sont faits par un adulte sur ce site, jamais dans les applis des enfants, et les versions Premium n’affichent aucune publicité.", "q7": "Et pour une classe ou une école ?", "a7": "Une licence école couvre tous vos élèves pendant un an, avec un mois d’essai gratuit. Voir la page écoles.", "maker": "Conçu par un professeur de mathématiques au Maroc, pour les enfants de 4 à 12 ans et leurs parents. Votre achat finance de nouvelles leçons et fait vivre les versions gratuites. Merci !"}, "es": {"tr1": "✅ Garantía de devolución de 30 días", "tr2": "🔁 Sin renovación automática", "tr3": "🚫 Sin anuncios en Premium", "tr4": "🔒 Pago seguro: tarjeta, PayPal, Apple Pay", "ribbon": "⭐ Mejor opción: 10 apps", "passSave": "4,99 $ al mes por las 10 apps — unos 0,50 $ por app, un 75 % menos que comprándolas una a una.", "cmpTitle": "¿Gratis o Premium?", "cmpFree": "Gratis", "c1": "Lecciones, juegos y cuentos", "c1f": "Una parte", "c1p": "Todo", "c2": "Programa de primaria (1.º–6.º) con exámenes con nota para imprimir", "c2f": "Una muestra", "c2p": "Todo el programa", "c3": "Diplomas e insignias", "c3f": "Algunos", "c3p": "Todos", "c4": "Publicidad", "c4f": "Sí", "c4p": "Ninguna", "c5": "Precio", "c5f": "Gratis", "c5p": "Desde 1,99 $", "gTitle": "Garantía de devolución de 30 días", "gText": "¿No te convence? Pide el reembolso completo en los 30 días siguientes al pago, sin preguntas, en todos los planes.", "gLink": "Política de reembolso →", "faqTitle": "Preguntas de los padres", "q1": "¿Es una suscripción?", "a1": "No. Cada plan es un pago único y nada se renueva automáticamente. Cuando termina un plan mensual o anual, tú decides si vuelves a comprar.", "q2": "¿Cómo recibo mi código?", "a2": "Por correo, en la dirección que indiques al pagar: normalmente en minutos y siempre en menos de 24 horas. En la app, abre Ajustes → Código Premium y pégalo.", "q3": "¿En qué dispositivos funciona?", "a3": "En la app Android descargada desde esta web, en la versión web (iPhone, iPad, Mac, PC, Chromebook) y en Windows. Las versiones de Google Play siguen gratis con anuncios.", "q4": "¿Por qué los planes De por vida piden un código de dispositivo?", "a4": "Un código De por vida es para un dispositivo. El código de 8 caracteres aparece en la primera pantalla de la app Premium o de la versión web; cópialo en la casilla de arriba antes de pagar.", "q5": "¿Pase o una sola app?", "a5": "Si tu hijo usa solo una app, basta con una. En cuanto quieras dos o tres —por ejemplo matemáticas y un idioma— el Pase cuesta menos y abre además todas las demás.", "q6": "¿Es seguro para mi hijo?", "a6": "Sí. Las compras las hace un adulto en esta web, nunca dentro de las apps infantiles, y las versiones Premium no muestran anuncios.", "q7": "¿Y para una clase o un colegio?", "a7": "Una licencia escolar cubre a todos tus alumnos durante un año, con un mes de prueba gratis. Mira la página de escuelas.", "maker": "Creado por un profesor de matemáticas en Marruecos, para niños de 4 a 12 años y sus familias. Tu compra paga nuevas lecciones y mantiene vivas las versiones gratis. ¡Gracias!"}, "ar": {"tr1": "✅ ضمان استرجاع المال لمدة 30 يومًا", "tr2": "🔁 بدون تجديد تلقائي", "tr3": "🚫 بدون إعلانات في Premium", "tr4": "🔒 دفع آمن: بطاقة، PayPal، Apple Pay", "ribbon": "⭐ أفضل قيمة: 10 تطبيقات", "passSave": "4.99$ في الشهر للتطبيقات العشرة — حوالي 0.50$ للتطبيق، أي أقل بـ 75٪ من شرائها واحدًا واحدًا.", "cmpTitle": "مجاني أم Premium؟", "cmpFree": "مجاني", "c1": "الدروس والألعاب والقصص", "c1f": "جزء منها", "c1p": "كلها", "c2": "برنامج الابتدائي (من السنة 1 إلى 6) مع فروض منقّطة للطباعة", "c2f": "نموذج منه", "c2p": "البرنامج كاملًا", "c3": "الشهادات والشارات", "c3f": "بعضها", "c3p": "كلها", "c4": "الإعلانات", "c4f": "نعم", "c4p": "لا توجد", "c5": "الثمن", "c5f": "مجاني", "c5p": "ابتداءً من 1.99$", "gTitle": "ضمان استرجاع المال لمدة 30 يومًا", "gText": "لم يعجبك؟ اطلب استرجاع المبلغ كاملًا خلال 30 يومًا من الدفع — دون أسئلة، في كل الخطط.", "gLink": "سياسة الاسترجاع ←", "faqTitle": "أسئلة الآباء", "q1": "هل هو اشتراك يتجدّد؟", "a1": "لا. كل خطة دفعة واحدة ولا شيء يتجدّد تلقائيًا. عند انتهاء الخطة الشهرية أو السنوية تختار أنت هل تشتري من جديد أم لا.", "q2": "كيف أحصل على الكود؟", "a2": "بالبريد الإلكتروني على العنوان الذي تكتبه عند الدفع — غالبًا خلال دقائق، ودائمًا خلال 24 ساعة. في التطبيق افتح الإعدادات ← كود Premium والصقه.", "q3": "على أي أجهزة يعمل؟", "a3": "على تطبيق أندرويد المحمَّل من هذا الموقع، وعلى نسخة الويب (آيفون، آيباد، ماك، حاسوب، Chromebook)، وعلى Windows. نسخ Google Play تبقى مجانية مع إعلانات.", "q4": "لماذا تحتاج خطط مدى الحياة إلى رمز الجهاز؟", "a4": "كود مدى الحياة مخصّص لجهاز واحد. رمز الجهاز (8 حروف وأرقام) يظهر في الشاشة الأولى لتطبيق Premium أو نسخة الويب؛ انسخه في الخانة أعلاه قبل الدفع.", "q5": "البطاقة الشاملة أم تطبيق واحد؟", "a5": "إذا كان طفلك يستعمل تطبيقًا واحدًا فقط فتطبيق واحد يكفي. وإذا أردت تطبيقين أو ثلاثة — مثلًا الرياضيات ولغة — فالبطاقة الشاملة أرخص وتفتح كل التطبيقات الأخرى أيضًا.", "q6": "هل هو آمن لطفلي؟", "a6": "نعم. الشراء يتم من طرف شخص بالغ على هذا الموقع، وليس داخل تطبيقات الأطفال أبدًا، ونسخ Premium بدون إعلانات.", "q7": "وماذا عن قسم كامل أو مدرسة؟", "a7": "ترخيص المدرسة يغطي كل تلاميذكم لمدة سنة، مع تجربة مجانية لمدة شهر. انظر صفحة المدارس.", "maker": "صمّمه أستاذ رياضيات في المغرب، للأطفال من 4 إلى 12 سنة ولآبائهم. شراؤك يموّل دروسًا جديدة ويُبقي النسخ المجانية متاحة. شكرًا لك!"}};
+for (const l in STR2) Object.assign(STR[l], STR2[l]);
+document.querySelectorAll('[data-t]').forEach(el => { const k = el.dataset.t; if (!(k in STR.en)) STR.en[k] = el.textContent; });
 
 const WEB = Object.fromEntries(['mathokids', 'francokids', 'arabikids', 'englokids', 'spanokids', 'germokids', 'chinokids', 'scienkids', 'codokids', 'geokids'].map(a => [a, `/${a}/`]));
 // Installateurs Windows (GitHub Releases, tag apk-latest).
@@ -255,6 +333,14 @@ function render() {
     document.getElementById('winLogo').src = `/logos/${app}.png`;
     wn.querySelector('b').textContent = s.winBtn.replace('{app}', NAMES[app]);
   }
+  const PROMO = ['mathokids','francokids','arabikids','englokids','spanokids','chinokids','scienkids'];
+  const pr = document.getElementById('promo'), pv = document.getElementById('promoVid');
+  pr.hidden = !PROMO.includes(app);
+  if (!pr.hidden && pv.dataset.app !== app) {
+    pv.dataset.app = app;
+    pv.poster = `/media/${app}-promo.webp`;
+    pv.src = `/media/${app}-promo.mp4`;
+  }
   const u = UNLOCKS[FAMILY(app)];
   document.getElementById('unlocks').textContent = `${NAMES[app]} Premium : ${u[lang] || u.en}`;
 }
@@ -271,7 +357,13 @@ function loadPaddle() {
         Paddle.Initialize({ token: PADDLE_TOKEN, eventCallback: ev => {
           if (ev && ev.name === 'checkout.completed') {
             document.getElementById('thanks').hidden = false;
-            try { gtag('event', 'purchase_paddle', { value: ev.data && ev.data.totals && ev.data.totals.total }); } catch (e) {}
+            try {
+              const d = ev.data || {}, t = d.totals || {}, it = (d.items || [])[0] || {};
+              gtag('event', 'purchase', {
+                transaction_id: d.transaction_id, currency: d.currency_code || 'USD', value: Number(t.total) || 0,
+                items: [{ item_id: (it.price && it.price.id) || it.price_id || '', item_name: (it.product && it.product.name) || '' }]
+              });
+            } catch (e) {}
           }
         }});
         ok();
@@ -294,6 +386,7 @@ function buy(b) {
     return;
   }
   b.disabled = true;
+  try { gtag('event', 'begin_checkout', { currency: 'USD', items: [{ item_id: b.dataset.price, item_name: group + ' ' + plan, item_category: group === 'pass' ? 'pass' : app }] }); } catch (e) {}
   loadPaddle().then(() => {
     Paddle.Checkout.open({
       items: [{ priceId: b.dataset.price, quantity: 1 }],
@@ -306,6 +399,10 @@ function buy(b) {
 {
   const d = (new URLSearchParams(location.search).get('device') || '').toUpperCase().replace(/[^0-9A-F]/g, '').slice(0, 8);
   if (d.length === 8) document.getElementById('devCode').value = d;
+}
+// Visite venue de la barre d'offres (?from=bar) : compter l'arrivée.
+if (new URLSearchParams(location.search).get('from') === 'bar') {
+  setTimeout(() => { try { gtag('event', 'offer_bar_arrival', { app }); } catch (e) {} }, 2000);
 }
 // Précharge Paddle.js quand l'acheteur paie en USD (pas au Maroc).
 setTimeout(loadPaddle, 1500);

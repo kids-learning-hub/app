@@ -16,25 +16,25 @@
   if (window.__klhKidbar) return; window.__klhKidbar = true;
 
   var L = {
-    en: { home: 'Home', games: 'Games', sheets: 'Print', stories: 'Stories', kids: 'Kids corner', apps: 'Apps', blog: 'Parents',
+    en: { home: 'Home', today: 'Today', games: 'Games', sheets: 'Print', stories: 'Stories', kids: 'Kids corner', apps: 'Apps', blog: 'Parents',
           menu: 'Main menu',
           w: [ { e: '👋', t: 'Welcome to Kids Learning Hub!', p: 'A free place to learn by playing — made by a maths teacher for children aged 3 to 12 and their parents.' },
                { e: '🎮', t: 'Play, print and read', p: '24 games in your browser, hundreds of printable worksheets and paper games, and bedtime stories — in English, French, Spanish and Arabic.' },
                { e: '⭐', t: 'Earn stars and badges', p: 'Every game gives up to 3 stars. Collect them, unlock badges and print your own certificates! Parents will find guides and tips in the Parents section.' } ],
           next: 'Next', start: 'Let’s go!', skip: 'Skip', close: 'Close' },
-    fr: { home: 'Accueil', games: 'Jeux', sheets: 'Imprimer', stories: 'Histoires', kids: 'Coin enfants', apps: 'Applis', blog: 'Parents',
+    fr: { home: 'Accueil', today: 'Aujourd’hui', games: 'Jeux', sheets: 'Imprimer', stories: 'Histoires', kids: 'Coin enfants', apps: 'Applis', blog: 'Parents',
           menu: 'Menu principal',
           w: [ { e: '👋', t: 'Bienvenue sur Kids Learning Hub !', p: 'Un espace gratuit pour apprendre en jouant — créé par un professeur de maths pour les enfants de 3 à 12 ans et leurs parents.' },
                { e: '🎮', t: 'Joue, imprime et lis', p: '24 jeux dans le navigateur, des centaines de fiches et de jeux à imprimer, et des histoires du soir — en français, anglais, espagnol et arabe.' },
                { e: '⭐', t: 'Gagne des étoiles et des badges', p: 'Chaque jeu rapporte jusqu’à 3 étoiles. Collectionne-les, débloque des badges et imprime tes diplômes ! Les parents trouveront guides et conseils dans l’espace Parents.' } ],
           next: 'Suivant', start: 'C’est parti !', skip: 'Passer', close: 'Fermer' },
-    es: { home: 'Inicio', games: 'Juegos', sheets: 'Imprimir', stories: 'Cuentos', kids: 'Rincón infantil', apps: 'Apps', blog: 'Padres',
+    es: { home: 'Inicio', today: 'Hoy', games: 'Juegos', sheets: 'Imprimir', stories: 'Cuentos', kids: 'Rincón infantil', apps: 'Apps', blog: 'Padres',
           menu: 'Menú principal',
           w: [ { e: '👋', t: '¡Bienvenido a Kids Learning Hub!', p: 'Un lugar gratuito para aprender jugando, creado por un profesor de matemáticas para niños de 3 a 12 años y sus familias.' },
                { e: '🎮', t: 'Juega, imprime y lee', p: '24 juegos en el navegador, cientos de fichas y juegos para imprimir, y cuentos para dormir — en español, inglés, francés y árabe.' },
                { e: '⭐', t: 'Gana estrellas e insignias', p: 'Cada juego da hasta 3 estrellas. ¡Colecciónalas, desbloquea insignias e imprime tus diplomas! Los padres encontrarán guías y consejos en la sección Padres.' } ],
           next: 'Siguiente', start: '¡Vamos!', skip: 'Saltar', close: 'Cerrar' },
-    ar: { home: 'الرئيسية', games: 'ألعاب', sheets: 'للطباعة', stories: 'قصص', kids: 'ركن الأطفال', apps: 'تطبيقات', blog: 'للآباء',
+    ar: { home: 'الرئيسية', today: 'اليوم', games: 'ألعاب', sheets: 'للطباعة', stories: 'قصص', kids: 'ركن الأطفال', apps: 'تطبيقات', blog: 'للآباء',
           menu: 'القائمة الرئيسية',
           w: [ { e: '👋', t: 'مرحبًا بك في Kids Learning Hub!', p: 'فضاء مجاني للتعلّم باللعب — صمّمه أستاذ رياضيات للأطفال من 3 إلى 12 سنة ولآبائهم.' },
                { e: '🎮', t: 'العب واطبع واقرأ', p: '24 لعبة في المتصفح، ومئات أوراق العمل والألعاب للطباعة، وقصص قبل النوم — بالعربية والفرنسية والإنجليزية والإسبانية.' },
@@ -46,6 +46,7 @@
   var p = function (l) { return l === 'en' ? '' : l + '/'; };
   var ITEMS = [
     ['home',    '🏠', '#1E5BFF', function (l) { return '/' + p(l); }],
+    ['today',   '🌞', '#F5A300', function () { return '/today.html'; }],
     ['games',   '🎮', '#FF4FA3', function (l) { return '/play/' + p(l); }],
     ['sheets',  '🖨️', '#42C85A', function (l) { return '/worksheets/' + p(l); }],
     ['stories', '📖', '#7A4DFF', function (l) { return '/stories/' + p(l); }],
@@ -59,6 +60,7 @@
   /* which section are we in? */
   function current() {
     var s = location.pathname.replace(/^\/(fr|es|ar)\//, '/');
+    if (s === '/today.html') return 'today';
     if (/^\/play\//.test(s)) return 'games';
     if (/^\/worksheets\//.test(s)) return 'sheets';
     if (/^\/stories\//.test(s)) return 'stories';

@@ -20,7 +20,7 @@ const { execFileSync } = require('child_process');
 const path = require('path');
 
 const TOOLS = __dirname;
-const steps = ['build.js', 'build-apps.js', 'build-worksheets.js', 'build-langs.js', 'link-ws-hubs.js', 'build-games.js', 'build-grades.js',
+const steps = ['build.js', 'build-apps.js', 'build-worksheets.js', 'build-langs.js', 'link-ws-hubs.js', 'build-hub-guides.js', 'build-games.js', 'build-grades.js', 'build-today.js',
                'prerender-home.js', 'build-quality.js'];   // keep these two last
 
 for (const step of steps) {

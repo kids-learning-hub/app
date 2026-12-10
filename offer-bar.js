@@ -99,7 +99,7 @@
     bar.className = 'klh-ob';
     bar.setAttribute('role', 'region');
     var m = p.match(/\/apps\/(?:[a-z]{2}\/)?([a-z]+kids)\.html/);
-    var href = '/premium.html' + (m ? '?app=' + m[1] : '');
+    var href = '/premium.html?' + (m ? 'app=' + m[1] + '&' : '') + 'from=bar';
     tag = document.createElement('span'); tag.className = 'klh-ob-tag';
     var view = document.createElement('span'); view.className = 'klh-ob-view';
     track = document.createElement('span'); track.className = 'klh-ob-track';
