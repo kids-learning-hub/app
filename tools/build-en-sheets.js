@@ -17,34 +17,62 @@ const J0 = '<!-- EN_GUIDE_LD -->';
 const J1 = '<!-- /EN_GUIDE_LD -->';
 const between = (a, b) => new RegExp('\\s*' + a.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '[\\s\\S]*?' + b.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
 
-function guide(d) {
-  const li = arr => arr.map(x => `      <li>${esc(x)}</li>`).join('\n');
-  return `${G0}
-  <section class="ws-guide" lang="en">
-    <p class="ws-lede">${esc(d.lede)}</p>
-    <p class="ws-ages"><span aria-hidden="true">🎯</span> Best for ages <strong>${esc(d.ages)}</strong></p>
+const NL = String.fromCharCode(10);
+const LANGS = {
+  en: { data: DATA, how: 'How to get the most from these sheets', learn: 'What your child practises', mistakes: 'Common mistakes and how to help',
+        offline: 'Away from the screen', faq: 'Frequently asked questions', ages: a => `Best for ages <strong>${a}</strong>` },
+  fr: { data: require('./en-sheets-data-fr.js'), how: 'Comment tirer le meilleur de ces fiches', learn: 'Ce que votre enfant travaille',
+        mistakes: 'Erreurs fréquentes et comment aider', offline: 'Loin de l’écran', faq: 'Questions fréquentes', ages: a => `Conseillé de <strong>${a} ans</strong>` },
+  es: { data: require('./en-sheets-data-es.js'), how: 'Cómo aprovechar mejor estas fichas', learn: 'Lo que practica tu hijo',
+        mistakes: 'Errores frecuentes y cómo ayudar', offline: 'Lejos de la pantalla', faq: 'Preguntas frecuentes', ages: a => `Recomendado de <strong>${a} años</strong>` },
+  ar: { data: require('./en-sheets-data-ar.js'), how: 'كيف تستفيد أكثر من هذه الأوراق', learn: 'ما يتدرّب عليه طفلك',
+        mistakes: 'أخطاء شائعة وكيف تساعده', offline: 'بعيدًا عن الشاشة', faq: 'أسئلة شائعة', ages: a => `الأنسب لأعمار <strong>${a} سنوات</strong>` },
+};
 
-    <h2>How to get the most from these sheets</h2>
+/* One section per language; English is shown by default (static HTML for search engines),
+   and the small script shows the section matching <html lang>, which play.js sets. */
+function section(slug, base, lang) {
+  const L = LANGS[lang], t = L.data[slug];
+  if (!t) return '';
+  const d = Object.assign({}, base, t);           // ages comes from the English entry
+  const li = arr => arr.map(x => `      <li>${esc(x)}</li>`).join(NL);
+  return `  <section class="ws-guide" lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''} data-guide="${lang}"${lang === 'en' ? '' : ' hidden'}>
+    <p class="ws-lede">${esc(d.lede)}</p>
+    <p class="ws-ages"><span aria-hidden="true">🎯</span> ${L.ages(esc(d.ages))}</p>
+
+    <h2>${L.how}</h2>
     <ul class="ws-tips">
 ${li(d.how)}
     </ul>
 
-    <h2>What your child practises</h2>
+    <h2>${L.learn}</h2>
     <ul class="ws-tips">
 ${li(d.learn)}
     </ul>
 
-    <h2>Common mistakes and how to help</h2>
+    <h2>${L.mistakes}</h2>
     <ul class="ws-tips">
-${d.mistakes.map(([m, f]) => `      <li><strong>${esc(m)}</strong> ${esc(f)}</li>`).join('\n')}
+${d.mistakes.map(([m, f]) => `      <li><strong>${esc(m)}</strong> ${esc(f)}</li>`).join(NL)}
     </ul>
 
-    <h2>Away from the screen</h2>
+    <h2>${L.offline}</h2>
     <p class="ws-lede">${esc(d.offline)}</p>
 
-    <h2>Frequently asked questions</h2>
-${d.faq.map(([q, a]) => `    <details class="faq"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
-  </section>
+    <h2>${L.faq}</h2>
+${d.faq.map(([q, a]) => `    <details class="faq"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join(NL)}
+  </section>`;
+}
+
+const SWITCH = `  <style>.ws-guide[hidden]{display:none!important}</style>
+  <script>(function(){var h=document.documentElement;function show(){var l=h.lang||'en',g=document.querySelectorAll('[data-guide]'),has=false;
+  g.forEach(function(s){if(s.getAttribute('data-guide')===l)has=true;});if(!has)l='en';
+  g.forEach(function(s){s.hidden=s.getAttribute('data-guide')!==l;});}
+  show();new MutationObserver(show).observe(h,{attributes:true,attributeFilter:['lang']});})();</script>`;
+
+function guide(slug, d) {
+  return `${G0}
+${Object.keys(LANGS).map(l => section(slug, d, l)).filter(Boolean).join(NL)}
+${SWITCH}
   ${G1}`;
 }
 
@@ -62,7 +90,7 @@ for (const [slug, d] of Object.entries(DATA)) {
   h = h.replace(between(G0, G1), '').replace(between(J0, J1), '');
   const at = h.indexOf('<div class="appcta">');
   if (at < 0) { console.warn('  ! no appcta in', slug); continue; }
-  h = h.slice(0, at) + guide(d) + '\n  ' + h.slice(at);
+  h = h.slice(0, at) + guide(slug, d) + '\n  ' + h.slice(at);
   h = h.replace(/<\/head>/i, ld(d) + '\n</head>');
   fs.writeFileSync(file, h);
   n++;
