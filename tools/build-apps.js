@@ -11,6 +11,15 @@
    the content is in the HTML, not rendered by JavaScript, so it indexes.
    ═══════════════════════════════════════════════════════════════════════ */
 'use strict';
+
+/* Every app also plays in the browser (web build at /<slug>/, Premium code) — 2026-12 */
+const WEB = {
+  en: { btn: '🌐 Play in your browser', note: '🌐 iPhone, iPad, Mac or PC — no install. Every app also plays in the browser (Premium code).' },
+  fr: { btn: '🌐 Jouer dans le navigateur', note: '🌐 iPhone, iPad, Mac ou PC, sans installation : chaque appli se joue aussi dans le navigateur (code Premium).' },
+  es: { btn: '🌐 Jugar en el navegador', note: '🌐 iPhone, iPad, Mac o PC, sin instalar: cada app también se juega en el navegador (código Premium).' },
+  ar: { btn: '🌐 العب في المتصفح', note: '🌐 آيفون أو آيباد أو ماك أو حاسوب، بدون تثبيت: كل تطبيق يُلعب أيضًا في المتصفح (بكود Premium).' },
+};
+
 const SEO = require('./seo-meta.js');
 const fs = require('fs');
 const path = require('path');
@@ -155,7 +164,7 @@ ${hreflangBlock(o.slug, o.self)}<meta name="theme-color" content="#1E5BFF" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="${root}blog/article.css" />
-<link rel="stylesheet" href="${appsRoot}apps.css?v=3" />
+<link rel="stylesheet" href="${appsRoot}apps.css?v=4" />
 <script src="${root}analytics.js" defer></script>
 <script>(function(){try{var t=localStorage.getItem('vsm_theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}})();</script>
 
@@ -412,6 +421,7 @@ for (const app of APPS) {
       <div class="app-actions">
         ${playBadge(app.pkg, S.getOn)}
         <a class="prem-btn" href="${root}premium.html?app=${app.slug}">${esc(PROMO[lang].premBtn)}</a>
+        <a class="web-btn" href="/${app.slug}/" target="_blank" rel="noopener">${esc(WEB[lang].btn)}</a>
         <span class="free-note">${esc(S.free)}</span>
       </div>
     </div>
@@ -501,6 +511,7 @@ for (const lang of ORDER) {
 
   <h1>${esc(S.idxH1)}</h1>
   <p class="lede">${esc(S.idxLede)}</p>
+  <p class="web-note">${esc(WEB[lang].note)}</p>
 
   <div class="grid">
 ${cards}
