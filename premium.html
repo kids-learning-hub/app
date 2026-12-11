@@ -163,7 +163,7 @@ button.buy{font-family:"Nunito",sans-serif}
   </div>
 
   <!-- ── Pass toutes applis ── -->
-  <div class="section">
+  <div class="section" id="passSec">
     <div class="passbox">
       <span class="ribbon" data-t="ribbon">⭐ Best value: 10 apps</span>
       <h2 style="text-align:center;margin:0" data-t="passTitle">Kids Learning Hub Pass</h2>
@@ -176,9 +176,9 @@ button.buy{font-family:"Nunito",sans-serif}
   </div>
 
   <!-- ── Premium d'une seule appli ── -->
-  <div class="section">
-    <h2 data-t="oneTitle">Premium for one app</h2>
-    <p class="lead" data-t="oneSub">Choose the app:</p>
+  <div class="section" id="oneSec">
+    <h2 id="oneH" data-t="oneTitle">Premium for one app</h2>
+    <p class="lead" id="oneSub" data-t="oneSub">Choose the app:</p>
     <div class="apps" id="apps"></div>
     <div class="unlocks" id="unlocks"></div>
     <div class="promo" id="promo" hidden><video id="promoVid" controls muted playsinline preload="none"></video></div>
@@ -314,7 +314,14 @@ const TRIALSTR = {
 };
 const cur = 'usd';
 let app = new URLSearchParams(location.search).get('app');
-if (!APPS.includes(app)) app = 'mathokids';
+/* Lien d'une appli précise (?app=…, publicités) : ses prix d'abord, le Pass ensuite. */
+const APP_FIRST = APPS.includes(app);
+if (!APP_FIRST) app = 'mathokids';
+if (APP_FIRST) {
+  const one = document.getElementById('oneSec');
+  document.getElementById('passSec').before(one);
+  one.append(document.getElementById('promo'), document.getElementById('oneSub'), document.getElementById('apps'));
+}
 
 function plansHtml(group, links, prices, s) {
   return ['monthly','yearly','lifetime'].map(p => {
@@ -350,6 +357,7 @@ function render() {
   btn.setAttribute('download', `${NAMES[dl]}-Premium.apk`);
   document.getElementById('dlLogo').src = `/logos/${dl}.png`;
   btn.querySelector('b').textContent = s.dlBtn.replace('{app}', NAMES[dl]);
+  if (APP_FIRST) document.getElementById('oneH').textContent = `${NAMES[app]} Premium`;
   const tr = TRIAL.includes(app), ts = TRIALSTR[lang] || TRIALSTR.en;
   document.getElementById('trialBox').hidden = !tr;
   document.getElementById('trialTitle').textContent = ts[0].replace('{app}', NAMES[app]);
