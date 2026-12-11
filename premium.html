@@ -55,6 +55,11 @@ h1,h2,h3{font-family:"Baloo 2",sans-serif}
 .c-card a{color:var(--blue);font-weight:800}
 .note{font-size:14px;color:var(--muted)}
 .dlbtn{display:flex;align-items:center;gap:12px;max-width:420px;margin:18px auto 4px;padding:12px 18px;border-radius:20px;background:#639922;box-shadow:0 5px 0 #3B6D11;color:#fff;text-decoration:none;text-align:start}
+.trialbox{display:flex;align-items:center;gap:12px;max-width:420px;margin:18px auto 4px;padding:14px 18px;border-radius:20px;background:#FFF4D6;border:3px solid #F5A623;color:#4A2F00;text-align:start}
+.trialbox[hidden]{display:none}
+.trial-ico{font-size:38px;line-height:1;flex:none}
+.trialbox b{display:block;font:900 19px/1.35 "Nunito","Baloo Bhaijaan 2",sans-serif}
+.trialbox small{display:block;margin-top:3px;font-size:15px;line-height:1.5;font-weight:700}
 .dlbtn:active{transform:translateY(4px);box-shadow:0 1px 0 #3B6D11}
 .dlbtn.web{background:#185FA5;box-shadow:0 5px 0 #0C447C}
 .dlbtn.web:active{box-shadow:0 1px 0 #0C447C}
@@ -125,6 +130,10 @@ button.buy{font-family:"Nunito",sans-serif}
   <div class="hero">
     <h1 data-t="title">Premium ✨</h1>
     <p data-t="sub">Unlock everything — in one app, or in all of them.</p>
+    <div class="trialbox" id="trialBox">
+      <span class="trial-ico" aria-hidden="true">🎁</span>
+      <span><b id="trialTitle">Try MathoKids free for 24 hours</b><small id="trialText">Download the app, then tap “Free 24-hour trial”. No code, no card.</small></span>
+    </div>
     <a class="dlbtn" id="dlBtn" href="https://github.com/kids-learning-hub/app/releases/download/apk-latest/mathokids.apk" download="MathoKids-Premium.apk">
       <img id="dlLogo" src="/logos/mathokids.png" alt="">
       <span><b data-t="dlBtn">Download MathoKids Premium</b><small data-t="dlSub">Android app · no ads · opens with your code</small></span>
@@ -295,6 +304,14 @@ const WEB = Object.fromEntries(['mathokids', 'francokids', 'arabikids', 'engloki
 // Installateurs Windows (GitHub Releases, tag apk-latest).
 const WIN = Object.fromEntries(Object.entries({ mathokids: 'MathoKids', francokids: 'FrancoKids', arabikids: 'ArabiKids', englokids: 'EngloKids', spanokids: 'SpanoKids', germokids: 'GermoKids', chinokids: 'ChinoKids', scienkids: 'ScienKids', codokids: 'CodoKids', geokids: 'GeoKids' }).map(([a, n]) => [a, `https://github.com/kids-learning-hub/app/releases/download/apk-latest/${n}-Setup.exe`]));
 let lang = 'en';
+/* 🎁 Essai gratuit de 24 h, ouvert dans l'appli (une fois par appareil). */
+const TRIAL = ['mathokids'];
+const TRIALSTR = {
+  en: ['Try {app} free for 24 hours', 'Open the app and tap “Free 24-hour trial”. No code, no bank card.', 'Android app · no ads · free 24-hour trial', 'Windows 10 / 11 · works offline · free 24-hour trial'],
+  fr: ['Essayez {app} gratuitement pendant 24 h', 'Ouvrez l’appli et touchez « Essai gratuit 24 h ». Sans code, sans carte bancaire.', 'Appli Android · sans pub · essai gratuit 24 h', 'Windows 10 / 11 · fonctionne hors ligne · essai gratuit 24 h'],
+  es: ['Prueba {app} gratis durante 24 horas', 'Abre la app y toca «Prueba gratis 24 h». Sin código y sin tarjeta.', 'App Android · sin anuncios · prueba gratis 24 h', 'Windows 10 / 11 · funciona sin conexión · prueba gratis 24 h'],
+  ar: ['جرّب {app} مجانًا لمدة 24 ساعة', 'افتح التطبيق واضغط «تجربة مجانية 24 ساعة». بدون كود وبدون بطاقة بنكية.', 'تطبيق أندرويد · بدون إعلانات · تجربة مجانية 24 ساعة', 'Windows 10 / 11 · يعمل بدون إنترنت · تجربة مجانية 24 ساعة'],
+};
 const cur = 'usd';
 let app = new URLSearchParams(location.search).get('app');
 if (!APPS.includes(app)) app = 'mathokids';
@@ -333,6 +350,12 @@ function render() {
   btn.setAttribute('download', `${NAMES[dl]}-Premium.apk`);
   document.getElementById('dlLogo').src = `/logos/${dl}.png`;
   btn.querySelector('b').textContent = s.dlBtn.replace('{app}', NAMES[dl]);
+  const tr = TRIAL.includes(app), ts = TRIALSTR[lang] || TRIALSTR.en;
+  document.getElementById('trialBox').hidden = !tr;
+  document.getElementById('trialTitle').textContent = ts[0].replace('{app}', NAMES[app]);
+  document.getElementById('trialText').textContent = ts[1];
+  btn.querySelector('small').textContent = tr ? ts[2] : s.dlSub;
+  document.querySelector('#winBtn small').textContent = tr ? ts[3] : s.winSub;
   // Version web (iPhone, iPad, Mac, PC) : seulement si elle existe pour l'appli.
   const wb = document.getElementById('webBtn');
   wb.hidden = !WEB[app];
