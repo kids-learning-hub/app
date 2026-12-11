@@ -305,7 +305,7 @@ const WEB = Object.fromEntries(['mathokids', 'francokids', 'arabikids', 'engloki
 const WIN = Object.fromEntries(Object.entries({ mathokids: 'MathoKids', francokids: 'FrancoKids', arabikids: 'ArabiKids', englokids: 'EngloKids', spanokids: 'SpanoKids', germokids: 'GermoKids', chinokids: 'ChinoKids', scienkids: 'ScienKids', codokids: 'CodoKids', geokids: 'GeoKids' }).map(([a, n]) => [a, `https://github.com/kids-learning-hub/app/releases/download/apk-latest/${n}-Setup.exe`]));
 let lang = 'en';
 /* 🎁 Essai gratuit de 24 h, ouvert dans l'appli (une fois par appareil). */
-const TRIAL = APPS;
+const TRIAL = ['mathokids'];
 const TRIALSTR = {
   en: ['Try {app} free for 24 hours', 'Open the app and tap “Free 24-hour trial”. No code, no bank card.', 'Android app · no ads · free 24-hour trial', 'Windows 10 / 11 · works offline · free 24-hour trial'],
   fr: ['Essayez {app} gratuitement pendant 24 h', 'Ouvrez l’appli et touchez « Essai gratuit 24 h ». Sans code, sans carte bancaire.', 'Appli Android · sans pub · essai gratuit 24 h', 'Windows 10 / 11 · fonctionne hors ligne · essai gratuit 24 h'],
