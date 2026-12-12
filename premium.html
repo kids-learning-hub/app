@@ -402,6 +402,8 @@ function loadPaddle() {
     sc.onload = () => {
       try {
         Paddle.Initialize({ token: PADDLE_TOKEN, eventCallback: ev => {
+          const STEP = { 'checkout.loaded': 'checkout_opened', 'checkout.customer.created': 'checkout_email', 'checkout.payment.selected': 'checkout_pay_method', 'checkout.payment.initiated': 'checkout_pay_try', 'checkout.payment.failed': 'checkout_pay_failed', 'checkout.closed': 'checkout_closed' };
+          if (ev && STEP[ev.name]) track(STEP[ev.name], { app, pay_method: (ev.data && ev.data.payment && ev.data.payment.method_details && ev.data.payment.method_details.type) || '' });
           if (ev && ev.name === 'checkout.completed') {
             document.getElementById('thanks').hidden = false;
             try {
@@ -448,6 +450,23 @@ function buy(b) {
   if (d.length === 8) document.getElementById('devCode').value = d;
 }
 // Visite venue de la barre d'offres (?from=bar) : compter l'arrivée.
+/* Mesure du parcours (Google Analytics) : où les visiteurs s'arrêtent-ils ? */
+var FROM_AD = /fbclid|utm_/.test(location.search) ? 'yes' : 'no';
+function track(name, p) { try { gtag('event', name, Object.assign({ from_ad: FROM_AD }, p || {})); } catch (e) {} }
+[['dlBtn', 'android'], ['webBtn', 'web'], ['winBtn', 'windows']].forEach(([id, kind]) =>
+  document.getElementById(id).addEventListener('click', () => track('premium_download', { app, kind })));
+document.getElementById('apps').addEventListener('click', e => { if (e.target.closest('button,a')) setTimeout(() => track('premium_app_pick', { app }), 0); });
+document.getElementById('promoVid').addEventListener('play', () => track('premium_video_play', { app }), { once: true });
+{
+  const seen = new Set();
+  const io = new IntersectionObserver(es => es.forEach(x => {
+    const g = x.target.dataset.group;
+    if (x.isIntersecting && !seen.has(g)) { seen.add(g); track('premium_prices_seen', { app, group: g }); }
+  }), { threshold: 0.3 });
+  document.querySelectorAll('.plans').forEach(p => io.observe(p));
+}
+setTimeout(() => track('premium_stay_30s', { app }), 30000);
+
 if (new URLSearchParams(location.search).get('from') === 'bar') {
   setTimeout(() => { try { gtag('event', 'offer_bar_arrival', { app }); } catch (e) {} }, 2000);
 }
