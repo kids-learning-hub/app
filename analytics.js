@@ -132,6 +132,7 @@
 /* ── Site-wide background and buttons (2026-11): loaded here so that every
    page gets it, after each page's own stylesheets.                       */
 (function () {
+  if (window.KLH_LANDING) return;   // ad landing pages: no menu, bars or site styles
   var l = document.createElement('link');
   l.rel = 'stylesheet'; l.href = '/ui.css?v=1';
   document.head.appendChild(l);
@@ -141,6 +142,7 @@
    Every page loads this file, so it also loads the site-wide kids' menu
    from here. All the code lives in /kidbar.js.                          */
 (function () {
+  if (window.KLH_LANDING) return;   // ad landing pages: no menu, bars or site styles
   var s = document.createElement('script');
   s.src = '/kidbar.js?v=4'; s.defer = true;
   (document.head || document.documentElement).appendChild(s);
@@ -149,6 +151,7 @@
 /* ── "My space": favourites + optional parent account (2026-11) ─────────
    Header button, ♡ save buttons and account sync all live in /account.js. */
 (function () {
+  if (window.KLH_LANDING) return;   // ad landing pages: no menu, bars or site styles
   var s = document.createElement('script');
   s.src = '/account.js?v=3'; s.defer = true;
   (document.head || document.documentElement).appendChild(s);
@@ -156,6 +159,7 @@
 /* ── Moving Premium offers bar at the top of every page (2026-12).
    All the code and the prices live in /offer-bar.js.                   */
 (function () {
+  if (window.KLH_LANDING) return;   // ad landing pages: no menu, bars or site styles
   /* mad.js first: approximate dirham prices for visitors in Morocco */
   (window.KLH_MAD ? [] : ['/mad.js?v=1']).concat('/offer-bar.js?v=3').forEach(function (src) {
     var s = document.createElement('script');
