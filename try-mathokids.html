@@ -30,8 +30,27 @@ header.top{background:linear-gradient(160deg,var(--m),var(--m2));color:#fff;padd
 h1{font-size:clamp(28px,8vw,40px);line-height:1.2;margin:4px 0 6px}
 h1 b{color:var(--gold)}
 .sub{font-size:18px;margin:0 0 14px;opacity:.95}
-.vid{position:relative;width:100%;max-width:230px;margin:14px auto 0;border-radius:22px;overflow:hidden;border:4px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);background:#000;aspect-ratio:9/16}
-.vid video{width:100%;height:100%;display:block;object-fit:cover}
+/* Publicité animée (CSS seul, sans vidéo) : 6 scènes de 3 s en boucle. */
+.ad{position:relative;width:100%;max-width:290px;height:480px;margin:16px auto 0;border-radius:26px;overflow:hidden;border:4px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.35);background:radial-gradient(circle at 50% 45%,#c2355f,#8a1538 55%,#5c0d24)}
+.ad::before{content:"";position:absolute;inset:-50%;background:repeating-conic-gradient(rgba(255,255,255,.07) 0 12deg,transparent 12deg 24deg);animation:adspin 40s linear infinite}
+.sym{position:absolute;font-weight:800;font-size:34px;opacity:.55;animation:adfloat 3.4s ease-in-out infinite alternate}
+.sc{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;opacity:0;animation:adscene 18s infinite both;animation-delay:calc(var(--i)*3s)}
+.sc .cap{background:#fff;color:var(--m2);border-radius:16px;padding:6px 14px;margin:16px 10px 12px;font-size:19px;font-weight:800;line-height:1.35;box-shadow:0 5px 0 rgba(0,0,0,.2);animation:adcap 3s ease-in-out infinite}
+.sc .ph{width:184px;height:372px;border:6px solid #1b1a2e;border-radius:24px;overflow:hidden;background:#eef3ff;box-shadow:0 12px 24px rgba(0,0,0,.4);animation:adtilt 3s ease-in-out infinite alternate}
+.sc .ph img{width:100%;height:auto;display:block;animation:adpan 3s ease-in-out infinite alternate}
+.sc.mid{justify-content:center;text-align:center;font-weight:800;gap:12px}
+.sc.mid .big{font-size:38px;line-height:1.2;color:var(--gold)}
+.sc.mid img{width:130px;height:130px;border-radius:32px;background:#fff;box-shadow:0 8px 0 rgba(0,0,0,.25);animation:adcap 1.5s ease-in-out infinite}
+.gift{font-size:84px;line-height:1;animation:adcap 1.2s ease-in-out infinite}
+.star{position:absolute;bottom:60px;right:calc(var(--x)*1%);font-size:32px;animation:adstar 3s ease-out infinite;animation-delay:calc(var(--d)*1s)}
+@keyframes adspin{to{transform:rotate(360deg)}}
+@keyframes adfloat{to{transform:translateY(-18px) rotate(14deg)}}
+@keyframes adscene{0%{opacity:0;transform:translateX(-70px) scale(.9)}2.5%,14.6%{opacity:1;transform:none}16.8%,100%{opacity:0;transform:translateX(70px) scale(.9)}}
+@keyframes adcap{50%{transform:scale(1.06)}}
+@keyframes adtilt{from{transform:rotate(-2.5deg)}to{transform:rotate(2.5deg)}}
+@keyframes adpan{from{transform:translateY(0)}to{transform:translateY(-7%)}}
+@keyframes adstar{0%{transform:translateY(0) scale(.3);opacity:0}20%{opacity:1}100%{transform:translateY(-330px) rotate(200deg) scale(1.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){.ad *,.ad::before{animation:none}.sc:first-of-type{opacity:1}}
 .cta{display:block;width:100%;max-width:440px;margin:18px auto 6px;padding:16px 18px;border:0;border-radius:22px;background:var(--gold);color:var(--m2);font:800 22px "Baloo Bhaijaan 2",sans-serif;text-decoration:none;text-align:center;box-shadow:0 6px 0 #c99400;cursor:pointer}
 .cta small{display:block;font-size:15px;font-weight:700;opacity:.85}
 .cta:active{transform:translateY(4px);box-shadow:0 2px 0 #c99400}
@@ -82,7 +101,15 @@ footer a{margin:0 6px}
     <p class="sub">دروس بالفيديو · مسائل خطوة بخطوة · حساب ذهني · بدون إعلانات</p>
     <a class="cta" id="cta" href="/mathokids/"><span id="ctaT">🎁 جرّب مجانًا 24 ساعة</span><small id="ctaS">بدون بطاقة · بدون التزام</small></a>
     <a class="alt" id="alt" href="/mathokids/"></a>
-    <div class="vid"><video id="vid" src="/media/try/mathokids-gulf.mp4" poster="/media/try/poster.jpg" muted playsinline loop preload="auto" controls></video></div>
+    <div class="ad" role="img" aria-label="إعلان متحرك لتطبيق MathoKids">
+      <span class="sym" style="top:14%;right:6%;color:#7ee2a0">+</span><span class="sym" style="top:42%;left:5%;color:#9cc8ff;animation-delay:-1s">×</span><span class="sym" style="top:72%;right:5%;color:#ffd95a;animation-delay:-2s">÷</span><span class="sym" style="top:84%;left:8%;color:#ffb27a;animation-delay:-3s">5</span>
+      <div class="sc mid" style="--i:0"><img src="/logos/mathokids.png" alt="" /><div class="big" dir="ltr">MathoKids</div><div style="font-size:23px">يتعلّم وهو يلعب!</div></div>
+      <div class="sc" style="--i:1"><div class="cap">🎬 دروس قصيرة بالفيديو</div><div class="ph"><img src="/media/try/video.jpg" alt="" width="360" height="780" decoding="async" /></div></div>
+      <div class="sc" style="--i:2"><div class="cap">🧩 مسائل خطوة بخطوة</div><div class="ph"><img src="/media/try/understand.jpg" alt="" width="360" height="780" decoding="async" /></div></div>
+      <div class="sc" style="--i:3"><div class="cap">🧠 حساب ذهني وعمودي</div><div class="ph"><img src="/media/try/mental.jpg" alt="" width="360" height="780" decoding="async" /></div></div>
+      <div class="sc" style="--i:4"><div class="cap">🗺️ مغامرات ونجوم</div><div class="ph"><img src="/media/try/adventures.jpg" alt="" width="360" height="780" decoding="async" /></div><span class="star" style="--x:8;--d:0">⭐</span><span class="star" style="--x:30;--d:0.6">⭐</span><span class="star" style="--x:55;--d:0.3">⭐</span><span class="star" style="--x:80;--d:0.9">⭐</span></div>
+      <div class="sc mid" style="--i:5"><div class="gift">🎁</div><div class="big">24 ساعة مجانًا</div><div style="font-size:22px">بدون بطاقة بنكية</div></div>
+    </div>
     <ul class="badges"><li>🚫 بدون إعلانات</li><li>🔊 الأسئلة بالصوت</li><li>⭐ نجوم وشهادات</li></ul>
   </div>
 </header>
@@ -176,11 +203,6 @@ if (isAndroid) {
 [cta, cta2].forEach((a, i) => a.addEventListener('click', () => track('try_download', { kind, button: i ? 'sticky' : 'top' })));
 alt.addEventListener('click', () => { if (alt.href) track('try_download', { kind: 'web', button: 'alt' }); });
 document.getElementById('buy').addEventListener('click', () => track('try_buy_click'));
-const vid = document.getElementById('vid');
-vid.addEventListener('play', () => track('try_video_play'), { once: true });
-// Lecture automatique (muette) quand la vidéo est visible.
-new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) vid.play().catch(() => {}); else vid.pause(); }), { threshold: .5 }).observe(vid);
-
 // Bouton collant une fois le premier bouton sorti de l'écran.
 const sticky = document.getElementById('sticky');
 new IntersectionObserver(es => es.forEach(e => sticky.classList.toggle('on', !e.isIntersecting && e.boundingClientRect.top < 0)), { threshold: 0 }).observe(cta);
@@ -188,7 +210,8 @@ new IntersectionObserver(es => es.forEach(e => sticky.classList.toggle('on', !e.
 let seen = false;
 new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting && !seen) { seen = true; track('try_prices_seen'); } }), { threshold: .3 }).observe(document.getElementById('prices'));
 setTimeout(() => track('try_stay_30s'), 30000);
-window.addEventListener('load', () => track('try_view'));
+// Dès que la page est lisible, sans attendre les images (analytics.js est « defer »).
+document.addEventListener('DOMContentLoaded', () => track('try_view'));
 </script>
 </body>
 </html>
